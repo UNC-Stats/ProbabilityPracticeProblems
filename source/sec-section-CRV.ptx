@@ -6,28 +6,29 @@
 
 <introduction>
  <p> 
-    By completing the problems provided below, you will gain practice with: 
+    By completing the problems provided below, you will gain practice using the properties and formulas associated with continuous random variables. This includes:    
     <ul>
       <li>
         <p>
-          
+          Probability Density Functions  
+        </p>
+      </li>
+       <li>
+        <p>
+          Cumulative Distribution Functions
         </p>
       </li>
       <li>
         <p>
-         
+         Expected Value 
         </p>
       </li>
-      <li>
+       <li>
         <p>
-          
+        Variance
         </p>
       </li>
-      <li>
-        <p>
-          
-        </p>
-      </li>
+
     </ul>
   </p>
 </introduction>
@@ -40,12 +41,12 @@
 
 
 <exercise label="ex-continuous-pdf-all-mc">
-    <title>Properties of Continuous Density Functions</title>
+    <title>Partial Continuous Probability Density Function</title>
     <introduction>
         <p>
             Consider a continuous random variable <m>Y</m> defined by the probability density function (PDF):
             <me>f_Y(y) = ky^2, \quad \text{for } 0 \le y \le 2</me>,
-            where <m>k</m> is a constant. 
+            where <m>k</m> is a proportionality constant. 
         </p>
     </introduction>
 
@@ -53,17 +54,19 @@
     <task xml:id="task-mc-solve-k">
         <statement>
             <p>
-                What must the value of the constant <m>k</m> equal for <m>f_Y(y)</m> to be a mathematically valid probability density function?
+                What must the value of <m>k</m> equal for <m>f_Y(y)</m> to be a valid probability density function?
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice><statement><p><m>k = 1/2</m></p></statement>
                 <feedback><p>Incorrect. Remember that the total area under the curve from <m>y=0</m> to <m>y=2</m> must integrate to exactly 1.</p></feedback></choice>
+                 <choice><statement><p><m>k = 7/3</m></p></statement>
+                <feedback><p>Incorrect. Double-check your calculation when evaluating <m>y^3</m> at the lower bound of 0.</p></feedback></choice>
             <choice><statement><p><m>k = 1/8</m></p></statement>
                 <feedback><p>Incorrect. It looks like you evaluated the anti-derivative boundaries but forgot to incorporate the denominator from the power rule integration.</p></feedback></choice>
             <choice correct="yes"><statement><p><m>k = 3/8</m></p></statement>
                 <feedback>
-                    <p>Correct! Using the total area property:</p>
+                    <p>Correct! The total area under the curve from <m>y=0</m> to <m>y=2</m> must integrate to exactly 1. So, we have:</p>
                     <p><me>\int_{0}^{2} ky^2 \, dy = \left[ \frac{k y^3}{3} \right]_{0}^{2} = \frac{8k}{3} - 0 = 1 \implies k = \frac{3}{8}</me></p>
                 </feedback></choice>
             <choice><statement><p><m>k = 3/4</m></p></statement>
@@ -75,10 +78,10 @@
     <task xml:id="task-mc-expected-value">
         <statement>
             <p>
-                 Compute the expected value <m>E(Y)</m>.
+                 Compute the expected value of <m>Y</m>.
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice><statement><p><m>E(Y) = 1.00</m></p></statement>
                 <feedback><p>Incorrect. Remember that for a continuous variable, <m>E(Y) = \int y \cdot f_Y(y) \, dy</m>, which shifts the integrand power to <m>y^3</m>.</p></feedback></choice>
             <choice correct="yes"><statement><p><m>E(Y) = 1.50</m></p></statement>
@@ -86,10 +89,12 @@
                     <p>Correct! Setting up the expectation integral:</p>
                     <p><me>E(Y) = \int_{0}^{2} y \cdot \left(\frac{3}{8}y^2\right) \, dy = \frac{3}{8} \int_{0}^{2} y^3 \, dy = \frac{3}{8} \left[ \frac{y^4}{4} \right]_{0}^{2} = \frac{3}{8} \left(\frac{16}{4}\right) = 1.5</me></p>
                 </feedback></choice>
-            <choice><statement><p><m>E(Y) = 1.33</m></p></statement>
+            <choice><statement><p><m>E(Y) = 4.00</m></p></statement>
                 <feedback><p>Incorrect. This looks like the result of calculating the anti-derivative without scaling by the constant factor <m>k = 3/8</m>.</p></feedback></choice>
             <choice><statement><p><m>E(Y) = 1.75</m></p></statement>
-                <feedback><p>Incorrect. Double-check your evaluation steps when raising the upper bound to the 4th power.</p></feedback></choice>
+                <feedback><p>Incorrect. Double-check your evaluation steps.</p></feedback></choice>
+                <choice><statement><p><m>E(Y) = 2.00</m></p></statement>
+                <feedback><p>Incorrect. Double-check your antiderivative.</p></feedback></choice>
         </choices>
     </task>
 
@@ -97,23 +102,25 @@
     <task xml:id="task-mc-variance">
         <statement>
             <p>
-                 Compute the variance <m>V(Y)</m> for this random variable.
+                 Compute the variance for this random variable.
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice correct="yes"><statement><p><m>V(Y) = 0.15</m></p></statement>
                 <feedback>
                     <p>Correct! First, compute the intermediate term <m>E(Y^2)</m>:</p>
                     <p><me>E(Y^2) = \int_{0}^{2} y^2 \cdot \left(\frac{3}{8}y^2\right) \, dy = \frac{3}{8} \left[ \frac{y^5}{5} \right]_{0}^{2} = \frac{3}{8} \left(\frac{32}{5}\right) = \frac{12}{5} = 2.4</me></p>
-                    <p>Now, use the variance identity <m>V(Y) = E(Y^2) - [E(Y)]^2</m>:</p>
-                    <p><me>V(Y) = 2.4 - (1.5)^2 = 2.4 - 2.25 = 0.15</me></p>
+                    <p>Now, use the variance short-cut formula: <me>V(Y) = E(Y^2) - [E(Y)]^2</me>:</p>
+                    <p><me>V(Y) = 2.4 - (1.5)^2 = 0.15</me></p>
                 </feedback></choice>
             <choice><statement><p><m>V(Y) = 2.40</m></p></statement>
-                <feedback><p>Incorrect. This is the value of <m>E(Y^2)</m> before subtracting the squared mean.</p></feedback></choice>
-            <choice><statement><p><m>V(Y) = 0.25</m></p></statement>
-                <feedback><p>Incorrect. Make sure to square the mean (<m>1.5^2 = 2.25</m>) when applying the variance formula subtraction step.</p></feedback></choice>
+                <feedback><p>Incorrect. This is the value of <m>E(Y^2)</m>. Now apply the variance short-cut formula.</p></feedback></choice>
+                <choice><statement><p><m>V(Y) = 0.39</m></p></statement>
+                <feedback><p>Incorrect. This is the standard deviation for <m>Y</m>, rather than the variance.</p></feedback></choice>
             <choice><statement><p><m>V(Y) = 0.90</m></p></statement>
-                <feedback><p>Incorrect. Ensure you use the formula <m>E(Y^2) - [E(Y)]^2</m> instead of subtracting the raw mean value from <m>E(Y^2)</m>.</p></feedback></choice>
+                <feedback><p>Incorrect. Make sure to square <m>E(Y)</m> when applying the variance short-cut formula.</p></feedback></choice>
+            <choice><statement><p><m>V(Y) = 0.75</m></p></statement>
+                <feedback><p>Incorrect. You most likely need to double check your antiderivative when computing <m>E(Y^2)</m>.</p></feedback></choice>
         </choices>
     </task>
 
@@ -124,18 +131,20 @@
                  Find the probability <m>P(1 \le Y \le 2)</m>.
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice><statement><p><m>0.500</m></p></statement>
                 <feedback><p>Incorrect. Remember that the distribution is skewed toward higher values because of the quadratic weight, so the upper half of the range contains a larger share of the probability.</p></feedback></choice>
             <choice><statement><p><m>0.125</m></p></statement>
-                <feedback><p>Incorrect. This is the lower tail probability <m>P(0 \le Y \le 1)</m>. Subtract this value from 1 to find the correct upper tail area.</p></feedback></choice>
+                <feedback><p>Incorrect. This is <m>P(0 \le Y \le 1)</m>. Subtract this value from 1 to find the correct answer.</p></feedback></choice>
             <choice correct="yes"><statement><p><m>0.875</m></p></statement>
                 <feedback>
                     <p>Correct! Integrating between the specified boundaries:</p>
                     <p><me>P(1 \le Y \le 2) = \int_{1}^{2} \frac{3}{8}y^2 \, dy = \left[ \frac{y^3}{8} \right]_{1}^{2} = \frac{2^3}{8} - \frac{1^3}{8} = 1 - \frac{1}{8} = 0.875</me></p>
                 </feedback></choice>
             <choice><statement><p><m>0.750</m></p></statement>
-                <feedback><p>Incorrect. Double-check your subtraction arithmetic when plugging the lower bound into your anti-derivative tool.</p></feedback></choice>
+                <feedback><p>Incorrect. Double-check your arithmetic when evaluating your anti-derivative.</p></feedback></choice>
+                <choice><statement><p><m>1.000</m></p></statement>
+                <feedback><p>Incorrect. Integrate over only the specified interval.</p></feedback></choice>
         </choices>
     </task>
 
@@ -146,27 +155,28 @@
                  Find the cumulative distribution function (CDF), <m>F_Y(y)</m>, for the interval <m>0 \le y \le 2</m>. 
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice><statement><p><m>F_Y(y) = \frac{y^3}{3}</m></p></statement>
                 <feedback><p>Incorrect. You integrated <m>y^2</m> correctly to get <m>\frac{y^3}{3}</m>, but you forgot to multiply by the constant multiplier <m>k = \frac{3}{8}</m>.</p></feedback></choice>
             <choice correct="yes"><statement><p><m>F_Y(y) = \frac{y^3}{8}</m></p></statement>
                 <feedback>
-                    <p>Correct! To find the general cumulative distribution function, integrate the PDF from the lower limit 0 up to an arbitrary point <m>y</m>:</p>
+                    <p>Correct! To find the cumulative distribution function, integrate the PDF from the lower limit 0 up to an arbitrary point <m>y</m>:</p>
                     <p><me>F_Y(y) = \int_{0}^{y} \frac{3}{8}t^2 \, dt = \left[ \frac{t^3}{8} \right]_{0}^{y} = \frac{y^3}{8}</me></p>
-                    <p>Evaluating this function at the boundaries confirms the probability from Part D: <m>F_Y(2) - F_Y(1) = \frac{8}{8} - \frac{1}{8} = 0.875</m>.</p>
                 </feedback></choice>
             <choice><statement><p><m>F_Y(y) = \frac{3y^3}{8}</m></p></statement>
-                <feedback><p>Incorrect. It looks like you forgot to apply the power rule integration denominator (<m>3</m>) to cancel out the numerator coefficient when taking the anti-derivative.</p></feedback></choice>
-            <choice><statement><p><m>F_Y(y) = \frac{y^2}{4}</m></p></statement>
-                <feedback><p>Incorrect. Remember that integrating a function increases the polynomial power by 1 (<m>y^2 \rightarrow y^3</m>).</p></feedback></choice>
+                <feedback><p>Incorrect. Double check your anti-derivative.</p></feedback></choice>
+            <choice><statement><p><m>F_Y(y) = \frac{3y}{4}</m></p></statement>
+                <feedback><p>Incorrect. You took the derivative, instead of integrating.</p></feedback></choice>
+                     <choice><statement><p><m>F_Y(y) = 1-\frac{3y^2}{8}</m></p></statement>
+                <feedback><p>Incorrect. To find the cumulative distribution function, integrate the PDF from the lower limit 0 up to an arbitrary point <m>y</m>.</p></feedback></choice>
         </choices>
     </task>
 
-        <!-- Part F: First Quartile Calculation -->
+        <!-- Part F: First Quartile Calculation 
     <task xml:id="task-unique-first-quartile">
         <statement>
             <p>
-                 Find the first quartile (<m>Q_1</m>) of this distribution. <m>Q_1</m> is the value below which exactly 25% of the probability mass lies.
+                 Find the first quartile, <m>Q_1</m>, of this distribution. Recall: <m>Q_1</m> is the same as the 25th percentile.
             </p>
         </statement>
         <choices>
@@ -191,9 +201,9 @@
                     <p>Incorrect. This value matches the distribution mean <m>E(Y)</m> from Part B. For a highly left-skewed curve like this one, the mean is pulled right, so <m>Q_1 \lt E(Y)</m>.</p>
                 </feedback></choice>
         </choices>
-    </task>
+    </task> -->
 
-    <!-- Part G: Expected Value of a Function E(sqrt(Y)) -->
+    <!-- Part G: Expected Value of a Function E(sqrt(Y)) 
     <task xml:id="task-unique-expected-sqrt">
         <statement>
             <p>
@@ -224,7 +234,7 @@
                     <p>Incorrect. Double-check your fractional division hierarchy steps. Remember that dividing by <m>\frac{7}{2}</m> requires multiplying your integrated bracket by its flipped parameter form, <m>\frac{2}{7}</m>.</p>
                 </feedback></choice>
         </choices>
-    </task>
+    </task>-->
 
 </exercise>
 
@@ -233,7 +243,7 @@
 
 
 <exercise xml:id="sec-continuous-pdf-geometry-unique">
-    <title>Continuous Distributions: Interpreting PDF Geometry</title>
+    <title>Interpreting PDF Geometry</title>
     <introduction>
     <p>
         The graph below displays the probability density function (PDF), denoted as <m>f_X(x)</m>, for a random variable <m>X</m>. Use the graph (and your  understanding of continuous random variables) to to answer the following questions.
@@ -308,26 +318,29 @@
         <task xml:id="task-pdf-point-probability-shifted">
             <statement>
                 <p>
-                     Compare the  probabilities at the two local features. Which is larger: <m>P(X = 3)</m> or <m>P(X = 8)</m>?
+                     Compare two probabilities - which is larger:
+                </p>
+                <p>
+                     <m>P(X = 3)</m> or <m>P(X = 8)</m>?
                 </p>
             </statement>
             <choices>
                 <choice>
                     <statement><p> <m>P(X = 3)</m></p></statement>
                     <feedback>
-                        <p>Incorrect. Remember that for any continuous random variable, the probability of the variable equaling an exact single real-numbered point value is always zero, regardless of the height of the density graph at that coordinate.</p>
+                        <p>Incorrect. Remember that for any continuous random variable, the probability that the variable equals a single value is always zero.</p>
                     </feedback>
                 </choice>
                 <choice>
                     <statement><p> <m>P(X = 8)</m></p></statement>
                     <feedback>
-                        <p>Incorrect. While the spike around <m>x = 8</m> is much higher vertically, the probability at an exact single infinitely thin point coordinate is still zero.</p>
+                        <p>Incorrect. Remember that for any continuous random variable, the probability that the variable equals a single value is always zero, regardless of the height of the density at that value.</p>
                     </feedback>
                 </choice>
                 <choice correct="yes">
-                    <statement><p> They are about the same.</p></statement>
+                    <statement><p> They are the same.</p></statement>
                     <feedback>
-                        <p>Correct! Because <m>X</m> is a continuous random variable, the probability at any single exact coordinate is defined mathematically by an integral over an interval of width zero. Therefore, <m>P(X = 3) = 0</m> and <m>P(X = 8) = 0</m>, making them exactly equal.</p>
+                        <p>Correct! Because <m>X</m> is a continuous random variable,  <m>P(X = 3) = 0</m> and <m>P(X = 8) = 0</m>, making them exactly equal.</p>
                     </feedback>
                 </choice>
             </choices>
@@ -337,26 +350,33 @@
         <task xml:id="task-pdf-micro-interval-shifted">
             <statement>
                 <p>
-                     Consider two tiny intervals of equal narrow width (<m>\Delta x = 0.02</m>). Which probability is larger: <m>P(2.99 \le X \le 3.01)</m> or <m>P(7.99 \le X \le 8.01)</m>?
+                     Consider two narrow intervals of equal width - which probability is larger:
+                </p>
+                <p>
+                     <m>P(2.99 \le X \le 3.01)</m> or <m>P(7.99 \le X \le 8.01)</m>?
                 </p>
             </statement>
             <choices>
                 <choice>
                     <statement><p> <m>P(2.99 \le X \le 3.01)</m></p></statement>
                     <feedback>
-                        <p>Incorrect. The height of the density function determines the concentration of probability per unit width. Since the function is much lower at <m>x=3</m> than at the peak of the spike, a narrow interval here captures less area.</p>
+                        <p>Incorrect. The density is shorter in this interval, and therefore the area under the curve will be smaller.</p>
+                        <p>Think about approximating the area under the curve with a rectangle whose height is equal to the density function at the midpoint of the interval (call this <m>c</m>). Then we have: <me>P(c - \epsilon \le X \le c + \epsilon) \approx f_X(c) \cdot 2\epsilon</me>. In our case, both intervals have the same width (<m>2\epsilon</m>)!</p>
                     </feedback>
                 </choice>
                 <choice correct="yes">
-                    <statement><p>B. <m>P(7.99 \le X \le 8.01)</m></p></statement>
+                    <statement><p> <m>P(7.99 \le X \le 8.01)</m></p></statement>
                     <feedback>
-                        <p>Correct! For an extremely narrow window centered around a point <m>c</m>, the area under the curve can be approximated by a rectangle whose height is the density function value: <m>P(c - \epsilon \le X \le c + \epsilon) \approx f_X(c) \cdot \Delta x</m>. Reading our new shifted graph, the density height at the sharp peak is <m>f_X(8) \approx 0.76</m>, while the height of the plateau is <m>f_X(3) = 0.15</m>. Because the curve is much higher at <m>x = 8</m>, this tiny window traps significantly more area.</p>
+                        <p>Correct! The density is taller in this interval, and therefore the area under the curve will be larger.</p>
+                        <p>Think about approximating the area under the curve with a rectangle whose height is equal to the density function at the midpoint of the interval (call this <m>c</m>). Then we have: <me>P(c - \epsilon \le X \le c + \epsilon) \approx f_X(c) \cdot 2\epsilon</me>. In our case, both intervals have the same width (<m>2\epsilon</m>)!</p>
                     </feedback>
                 </choice>
                 <choice>
-                    <statement><p>C. They are about the same.</p></statement>
+                    <statement><p> They are about the same.</p></statement>
                     <feedback>
-                        <p>Incorrect. Since the density heights at <m>x=3</m> and <m>x=8</m> are completely different, equal narrow intervals will contain different area allocations.</p>
+                        <p>Incorrect. Think about approximating the area under the curve with a rectangle whose height is equal to the density function at the midpoint of the interval (call this <m>c</m>). Then we have: <me>P(c - \epsilon \le X \le c + \epsilon) \approx f_X(c) \cdot 2\epsilon</me>.</p>
+        
+                        <p> In our case, both intervals have the same width (<m>2\epsilon</m>), but the density heights at <m>x=3</m> and <m>x=8</m> are completely different.</p>
                     </feedback>
                 </choice>
             </choices>
@@ -366,32 +386,42 @@
         <task xml:id="task-pdf-macro-interval-shifted">
             <statement>
                 <p>
-                     Now look at wider intervals of equal width. Which probability is larger: <m>P(1 \le X \le 3)</m> or <m>P(7 \le X \le 9)</m>?
+                     Now consider two wider intervals of equal width - which probability is larger:
+                </p>
+                <p>
+                     <m>P(1 \le X \le 3)</m> or <m>P(7 \le X \le 9)</m>?
                 </p>
             </statement>
             <choices>
                 <choice correct="yes">
                     <statement><p> <m>P(1 \le X \le 3)</m></p></statement>
                     <feedback>
-                        <p>Correct! Probability corresponds to the total area under the density curve over the specified interval. Let us evaluate our new layout's regions:
+                        <p>Correct! Probability corresponds to the area under the density curve for the specified interval. 
                             <ul>
-                                <li><p>The interval <m>1 \le X \le 3</m> spans a width of 2 units over the plateau with a constant height of 0.15. This rectangular area evaluates to: <m>2 \times 0.15 = 0.30</m>.</p></li>
-                                <li><p>The interval <m>7 \le X \le 9</m> captures the entire sharp spike centered at <m>x = 8</m>. Because this spike is extremely narrow, the entire feature contains only about <m>0.125</m> of total area.</p></li>
+                                <li><p>The interval <m>1 \le X \le 3</m> spans a width of 2 units and the density appears to have a constant height of 0.15 in this region. This rectangular area evaluates to: <m>2 \times 0.15 = 0.30</m>.</p></li>
+
+                                <li><p>The interval <m>7 \le X \le 9</m> captures the entire sharp spike centered at <m>x = 8</m>. But because this spike is extremely narrow, the entire feature contains only about <m>0.125</m> of total area.</p></li>
                             </ul>
-                            Because an area of <m>0.30</m> is significantly larger than <m>0.125</m>, the plateau interval on the left contains far more probability mass than the tall spike on the right.
                         </p>
                     </feedback>
                 </choice>
                 <choice>
                     <statement><p> <m>P(7 \le X \le 9)</m></p></statement>
                     <feedback>
-                        <p>Incorrect. Do not let the maximum height of the spike mislead you. The spike at <m>x=8</m> is so narrow that it contains less total area than a 2-unit slice of our low, wide plateau structure.</p>
+                        <p>Incorrect. Do not let the height of the spike mislead you. The spike at <m>x=8</m> is so narrow that it contains less total area than a 2-unit slice of our low, wide plateau area.</p>
                     </feedback>
                 </choice>
+<choice>
+                    <statement><p> They are about the same.</p></statement>
+                    <feedback>
+                        <p>Incorrect. Remember - Probability corresponds to the area under the density curve for the specified interval. </p>
+                    </feedback>
+                </choice>
+                
                 </choices>
                 </task>
 
-                    <!-- Part D: Evaluating Median Position (Multiple Choice) -->
+                    <!-- Part D: Evaluating Median Position (Multiple Choice) 
     <task xml:id="task-pdf-unique-median-position">
         <statement>
             <p>
@@ -424,9 +454,9 @@
                 </feedback>
             </choice>
         </choices>
-    </task>
+    </task> -->
 
-                </exercise>
+                </exercise> 
 
 
 
@@ -438,47 +468,60 @@
   <!-- EXERCISE 2: CONTINUOUS PROBABILITY SYSTEM                            -->
   <!-- ==================================================================== -->
   <exercise xml:id="ex-int-continuous-prob">
-    <title>Interactive Analysis: Continuous Asset Metrics</title>
+    <title>Patent Life - Continuous Case</title>
     <introduction>
       <p>
-        While the data in <xref ref="ex-int-discrete-prob"/> aggregates timelines into integers, true regulatory pipeline terminations happen continuously down to the exact day. Analysts use a continuous random variable <m>X</m> (measured in years) to evaluate precision biological hardware lifelines spanning an operational domain from 8 to 20 years.
+In <xref ref="ex-int-discrete-prob"/> (Patent Life), we rounded the remaining commercial patent life, <m>Y</m>, to the nearest whole
+year.
+In reality, regulatory delays end and patents expire down to the exact day.
+Because of this, analysts prefer to use a continuous random variable, say <m>X</m> (measured in
+years), to model the exact remaining patent life for medical software systems.
       </p>
       <p>
-        The probability density function (PDF) for <m>X</m> is defined as:
+        Define the probability density function (PDF) for <m>X</m> to be:
         <me>
-          f(x) = \begin{cases} \frac{1}{72}(20 - x) \amp \text{for } 8 \le x \le 20 \\ 0 \amp \text{elsewhere} \end{cases}
+          f(x) =\frac{1}{18}(10 - x) \text{  for } 4 \le x \le 10 
         </me>
       </p>
     </introduction>
     
-    <introduction>
-      <p>Analyze the continuous density behavior to answer the following problems.</p>
-    </introduction>
 
     <!-- Part A: Interactive CDF Identification -->
     <task>
       <statement>
         <p>
-          Determine the correct mathematical structure of the Cumulative Distribution Function (CDF), <m>F(x) = P(X \le x)</m>, across the active operational interval <m>8 \le x \le 20</m>.
+          Find the cumulative distribution function (CDF) for <m>X</m> on the interval <m>4 \le x \le 10</m>.
         </p>
       </statement>
       <choices>
         <choice>
-          <statement><p><m>F(x) = \frac{1}{72}(20x - \frac{x^2}{2})</m></p></statement>
+          <statement><p><m>F(x) = \frac{1}{18}(10x - \frac{x^2}{2})</m></p></statement>
           <feedback>
-            <p>Incorrect. This expression forgets to subtract the definite lower-bound accumulation constant evaluated at the start point <m>x = 8</m>.</p>
+            <p>Incorrect. This expression forgets to subtract the lower-bound when evaluating the antiderivative.</p>
           </feedback>
         </choice>
         <choice correct="yes">
-          <statement><p><m>F(x) = 1 - \frac{(20 - x)^2}{144}</m></p></statement>
+          <statement><p><m>F(x) = 1 - \frac{(10 - x)^2}{36}</m></p></statement>
           <feedback>
-            <p>Correct! Integrating <m>\int_{8}^{x} \frac{1}{72}(20-t)\,dt</m> and evaluating terms yields <m>1 - \frac{(20-x)^2}{144}</m>. Note that evaluating at <m>x=8</m> returns 0, and <m>x=20</m> returns 1, matching boundary standards perfectly.</p>
+            <p>Correct! Integrating <m>\int_{4}^{x} \frac{1}{18}(10-x)\,dx</m>   yields <m>1 - \frac{(10 - x)^2}{36}</m>. </p>
           </feedback>
         </choice>
         <choice>
-          <statement><p><m>F(x) = \frac{(20 - x)^2}{144}</m></p></statement>
+          <statement><p><m>F(x) = \frac{(10 - x)^2}{36}</m></p></statement>
           <feedback>
-            <p>Incorrect. This expression evaluates to the survival probability function <m>P(X \gt x)</m> rather than the left-tailed cumulative distribution probability.</p>
+            <p>Incorrect. This expression evaluates to the survival probability function <m>P(X \gt x)</m> rather than the cumulative distribution probability.</p>
+          </feedback>
+        </choice>
+        <choice>
+          <statement><p><m>F(x) = -\frac{1}{18}x</m></p></statement>
+          <feedback>
+            <p>Incorrect. To find the cumulative distribution function, integrate the PDF from the lower limit 4 up to an arbitrary point <m>x</m>.</p>
+          </feedback>
+        </choice>
+        <choice>
+          <statement><p><m>F(x) = \frac{1}{9}(4 - \frac{x^2}{4})</m></p></statement>
+          <feedback>
+            <p>Incorrect. Check your antiderivative.</p>
           </feedback>
         </choice>
       </choices>
@@ -488,10 +531,10 @@
     <task>
       <statement>
         <p>
-          Using the structural CDF established above, compute the probability that a random continuous bio-hardware patent line operates for <strong>more than 12 years</strong>: <m>P(X \gt 12)</m>. Express your response as a fraction or a decimal rounded to four places.
+          Use the  CDF found above to compute the probability that the remaining patent life for a medical software system is less than 5 years. Write  your answer as a decimal rounded to three decimal places.
         </p>
             <p>
-        <fillin width="8" answer="0.4444"/>
+        Probability = <fillin width="8" answer="0.306"/>
       </p>
     </statement>
   
@@ -501,7 +544,31 @@
           <numcmp use-answer="yes"/>
           <feedback>
             <p>
-              Splendid! Using the complement rule with our CDF framework: <m>P(X \gt 12) = 1 - F(12) = 1 - [1 - \frac{(20-12)^2}{144}] = \frac{8^2}{144} = \frac{64}{144} = \frac{4}{9} \approx 0.4444</m>.</p>
+              Correct! Using the CDF: <m>P(X \lt 5) = F(5) = 1 - \frac{(10-5)^2}{36} \approx 0.306</m>.</p>
+          </feedback>
+        </test>
+        </evaluate>
+      </evaluation>
+    </task>
+
+        <!-- Part B: Interactive Decimal Calculation Verification -->
+    <task>
+      <statement>
+        <p>
+          Use the  CDF to compute the probability that the remaining patent life for a medical software system is between 6.5 and 8.5 years. Write  your answer as a decimal rounded to three decimal places.
+        </p>
+            <p>
+        Probability = <fillin width="8" answer="0.278"/>
+      </p>
+    </statement>
+  
+    <evaluation>
+      <evaluate>
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct! Using the CDF: <me>P(6.5 \le X \le 8.5) = F(8.5)- F(6.5) = [1 - \frac{(10-8.5)^2}{36}] - [1 - \frac{(10-6.5)^2}{36}] </me>.</p>
           </feedback>
         </test>
         </evaluate>
@@ -511,12 +578,12 @@
 
 
 <exercise label="ex-continuous-drone-battery">
-    <title>Reliability Engineering: Drone Battery Lifespans</title>
+    <title>Reliability - Battery Lifespans</title>
     <introduction>
         <p>
-            The continuous operational lifespan before failure (measured in hundreds of hours) for a high-performance drone battery pack is modeled by a continuous random variable <m>Y</m> with the cumulative distribution function (CDF):
-            <me>F_Y(y) = 1 - e^{-y^2}, \quad y \le 0</me>
-            Complete the multiple-choice tasks below to analyze the reliability profile of these battery components.
+            The operational lifespan before failure (measured in hundreds of hours) for high-performance battery packs is modeled by a continuous random variable <m>Y</m> with cumulative distribution function (CDF):
+            <me>F_Y(y) = 1 - e^{-y^2}, \quad y \gt 0</me>
+            
         </p>
     </introduction>
 
@@ -524,12 +591,12 @@
     <task xml:id="task-drone-at-least-200">
         <statement>
             <p>
-                 Find the probability that a randomly selected drone battery pack operates continuously for at least 200 hours.
+                 Find the probability that a randomly selected battery pack operates  for at least 200 hours before failing.
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice><statement><p><m>0.9817</m></p></statement>
-                <feedback><p>Incorrect. This is the probability that the battery fails <em>before</em> 200 hours, <m>P(Y \le 2) = F_Y(2)</m>. You need the complement for "at least".</p></feedback></choice>
+                <feedback><p>Incorrect. This is the probability that the battery fails <em>before</em> 200 hours, <m>P(Y \le 2) = F_Y(2)</m>. Apply the complement rule to get the correct answer.</p></feedback></choice>
             <choice correct="yes"><statement><p><m>0.0183</m></p></statement>
                 <feedback>
                     <p>Correct! Since the time unit is in hundreds of hours, 200 hours corresponds to <m>y = 2</m>.</p>
@@ -537,9 +604,11 @@
                     <me>P(Y \ge 2) = 1 - F_Y(2) = 1 - (1 - e^{-2^2}) = e^{-4} \approx 0.0183</me></p>
                 </feedback></choice>
             <choice><statement><p><m>0.1353</m></p></statement>
-                <feedback><p>Incorrect. It looks like you forgot to square the time parameter in the exponent, computing <m>e^{-2}</m> instead of <m>e^{-4}</m>.</p></feedback></choice>
+                <feedback><p>Incorrect. It looks like you forgot to square <m>y</m> in the CDF, computing <m>e^{-2}</m> instead of <m>e^{-4}</m>.</p></feedback></choice>
             <choice><statement><p><m>0.3679</m></p></statement>
-                <feedback><p>Incorrect. This is the probability of lasting at least 100 hours (<m>y=1</m>). Recompute using the target boundary for 200 hours.</p></feedback></choice>
+                <feedback><p>Incorrect. This is the probability of lasting at least 100 hours, instead of 200 hours.</p></feedback></choice>
+        <choice><statement><p><m>0.8647</m></p></statement>
+                <feedback><p>Incorrect. It looks like you forgot to square <m>y</m> in the cdf. The next step after this would be applying the complement rule.</p></feedback></choice>
         </choices>
     </task>
 
@@ -552,10 +621,12 @@
         </statement>
         <choices>
             <choice><statement><p><m>0.3496</m></p></statement>
-                <feedback><p>Incorrect. This is only the numerator value, which is the unconditional interval probability <m>P(1 \lt Y \le 2)</m>. You must divide this by the condition space <m>P(Y \le 2)</m>.</p></feedback></choice>
+                <feedback><p>Incorrect. This is only the numerator value, which is the unconditional probability <m>P(1 \lt Y \le 2)</m>. You must divide this by  <m>P(Y \le 2)</m>.</p></feedback></choice>
+                <choice><statement><p><m>0.3679</m></p></statement>
+                <feedback><p>Incorrect. This is unconditional probability <m>P( Y \gt 1)</m>. Use the conditional probability formula to complete this problem.</p></feedback></choice>
             <choice correct="yes"><statement><p><m>0.3561</m> </p></statement>
                 <feedback>
-                    <p>Correct! Using the conditional probability identity:</p>
+                    <p>Correct! Using the conditional probability formula:</p>
                     <p><me>P(Y \gt 1 \mid Y \le 2) = \frac{P(1 \lt Y \le 2)}{P(Y \le 2)} = \frac{F_Y(2) - F_Y(1)}{F_Y(2)}</me></p>
                     <p>Evaluating the individual components:
                     <md>
@@ -563,12 +634,12 @@
                         <mrow>F_Y(2) \amp = 1 - e^{-4} \approx 0.9817</mrow>
                     </md>
                     Substituting back into the formula:
-                    <me>\frac{0.9817 - 0.6321}{0.9817} = \frac{0.3496}{0.9817} \approx 0.3561 \approx 0.36</me></p>
+                    <me>\frac{0.9817 - 0.6321}{0.9817} = \frac{0.3496}{0.9817} \approx 0.3561 </me></p>
                 </feedback></choice>
             <choice><statement><p><m>0.6321</m></p></statement>
-                <feedback><p>Incorrect. This is the baseline probability of failure occurring within the first 100 hours, <m>F_Y(1)</m>.</p></feedback></choice>
+                <feedback><p>Incorrect. This is the  probability of failure occurring within the first 100 hours, <m>F_Y(1)</m>.</p></feedback></choice>
             <choice><statement><p><m>0.5000</m></p></statement>
-                <feedback><p>Incorrect. Review the conditional division rules for non-linear exponential distribution subsets.</p></feedback></choice>
+                <feedback><p>Incorrect. Use the conditional probability formula to complete this problem.</p></feedback></choice>
         </choices>
     </task>
 
@@ -576,35 +647,37 @@
     <task xml:id="task-drone-pdf-id">
         <statement>
             <p>
-                 Which of the following expressions represents the mathematically valid probability density function (PDF), <m>f_Y(y)</m>, derived from the baseline battery model?
+                 Which of the following expressions represents the probability density function (PDF), <m>f_Y(y)</m>?
             </p>
         </statement>
-        <choices>
-            <choice><statement><p><m>f_Y(y) = e^{-y^2}, \quad y \le 0</m></p></statement>
-                <feedback><p>Incorrect. This leaves out the necessary chain rule derivative multiplier when dealing with the variable inside the exponent.</p></feedback></choice>
-            <choice correct="yes"><statement><p><m>f_Y(y) = 2ye^{-y^2}, \quad y \le 0</m></p></statement>
+        <choices randomize="yes">
+            <choice><statement><p><m>f_Y(y) = -e^{-y^2}, \quad y \gt 0</m></p></statement>
+                <feedback><p>Incorrect. Use the chain rule when taking the derivative.</p></feedback></choice>
+            <choice correct="yes"><statement><p><m>f_Y(y) = 2ye^{-y^2}, \quad y \gt 0</m></p></statement>
                 <feedback>
-                    <p>Correct! To obtain the probability density function <m>f_Y(y)</m> from the cumulative distribution function <m>F_Y(y)</m>, apply the first derivative with respect to <m>y</m> using the chain rule:</p>
+                    <p>Correct!  <m>f_Y(y) = F_Y'(y)</m>:</p>
                     <p><me>f_Y(y) = \frac{d}{dy}[1 - e^{-y^2}] = 0 - e^{-y^2} \cdot \left(\frac{d}{dy}[-y^2]\right) = -e^{-y^2} \cdot (-2y) = 2ye^{-y^2}</me></p>
                 </feedback></choice>
-            <choice><statement><p><m>f_Y(y) = -2ye^{-y^2}, \quad y \le 0</m></p></statement>
-                <feedback><p>Incorrect. A valid probability density function cannot evaluate to negative values over its valid domain support. Watch your signs when subtracting the internal derivative.</p></feedback></choice>
-            <choice><statement><p><m>f_Y(y) = y^2 e^{-y^2}, \quad y \le 0</m></p></statement>
-                <feedback><p>Incorrect. Remember that the power rule derivative of <m>y^2</m> yields <m>2y</m>, not <m>y^2</m>.</p></feedback></choice>
+            <choice><statement><p><m>f_Y(y) = -2ye^{-y^2}, \quad y \gt 0</m></p></statement>
+                <feedback><p>Incorrect. Check your work. Be careful with signs.</p></feedback></choice>
+            <choice><statement><p><m>f_Y(y) = y^2 e^{-y^2}, \quad y \gt 0</m></p></statement>
+                <feedback><p>Incorrect.  Using the chain rule, you need to multiply by the derivative of  <m>-y^2</m>.</p></feedback></choice>
+                <choice><statement><p><m>f_Y(y) = y(1+2e^{-y^2}), \quad y \gt 0</m></p></statement>
+                <feedback><p>Incorrect. Be careful with your treatment of the constant when taking the derivative.</p></feedback></choice>
         </choices>
-    </task>
+    </task> 
 </exercise>
 
 
 
 
 <exercise label="ex-continuous-adhesive-matching-mc" xmlns:pi="http://pretextbook.org">
-    <title>Materials Engineering: Adhesive Curing Time Analysis</title>
+    <title>Adhesive Curing Time</title>
     <introduction>
         <p>
-            The curing time (in hours) of a specialized aerospace structural adhesive sealant is modeled by a continuous random variable <m>Y</m> with the probability density function (PDF):
+            The curing time in hours for a specialized structural adhesive is modeled by a continuous random variable <m>Y</m> with the probability density function:
             <me>f_Y(y) = \frac{3}{8}(7-y)^2, \quad \text{for } 5 \le y \le 7</me>
-            and <m>f_Y(y) = 0</m> elsewhere. Complete the interactive tasks below to evaluate this material.
+            
         </p>
     </introduction>
 
@@ -612,28 +685,40 @@
     <task xml:id="task-curing-matching">
         <statement>
             <p>
-                Match the requested statistical metric for the adhesive curing time  with its correct numerical calculation. 
+                Match the expected value and standard deviation to their correct numerical values. 
             </p>
  </statement>
                 <cardsort>
+                
+                      <match>
+                        <response><p><m>5.25 </m> hours</p></response>
+                    </match>
+                     <match>
+                        
+                        <response><p><m>0.15</m> hours</p></response>
+                    </match>
                     <match>
                         <premise><p> <m>\mu_Y</m></p></premise>
-                        <response><p><m>5.5</m></p></response>
+                        <response><p><m>5.50</m> hours</p></response>
+                    </match>
+                    <match>
+                        <response><p><m>0.28 </m> hours</p></response>
+                   </match>
+                     <match>
+                        <response><p><m>5.75 </m> hours</p></response>
                     </match>
                     <match>
                         <premise><p><m>\sigma_Y</m></p></premise>
-                        <response><p><m>0.34</m></p></response>
+                        <response><p><m>0.39</m> hours</p></response>
+                    </match>
+                    
+                    <match>
+                        <response><p><m>6.00 </m> hours</p></response>
                     </match>
                     <match>
-                        
-                        <response><p><m>0.15</m></p></response>
-                    </match>
-                    <match>
-                        <response><p><m>6.0 </m></p></response>
-                    </match>
-                    <match>
-                        <response><p><m>5.75 </m></p></response>
-                    </match>
+                        <response><p><m>0.44 </m> hours</p></response>
+                   </match>
+                   
                 </cardsort>
          
     
@@ -649,7 +734,7 @@
         </solution>-->
     </task>
 
-    <!-- Part C: Contextual Interpretation (Multiple Choice) -->
+    <!-- Part C: Contextual Interpretation (Multiple Choice) 
     <task xml:id="task-curing-interpretation-mc">
         <statement>
             <p>
@@ -691,19 +776,19 @@
                     </feedback>
                 </choice>
 </choices>>
-    </task>
+    </task>-->
 </exercise>
 
 <exercise label="ex-gem-purity-pdf-moments" exercise-customization="matching">
-    <title>Continuous Distributions: Differentiating CDFs and Linear Transformations</title>
+    <title>Gemstone Impurities</title>
     <introduction>
         <p>
-            An archival geological dataset establishes that the random proportion <m>Y</m> of internal structural impurities per raw gemstone sample collected follows a continuous distribution with Cumulative Distribution Function (CDF) given by: 
-            <me>F(y) = \frac{1}{2}y^3 + \frac{1}{2}y^2,  0 \lt y \lt 1</me>
+            A geological dataset establishes that the proportion <m>Y</m> of internal structural impurities per raw gemstone sample collected follows a continuous distribution with CDF given by: 
+            <me>F(y) = \frac{1}{2}y^3 + \frac{1}{2}y^2,  0 \le y \le 1</me>
         </p>
         <p>
-            Furthermore, a mineral processing laboratory calculates the net commercial dollar value of each processed gem sample using the linear transformation function:
-            <me>W = 5 - 0.5Y</me>
+            Furthermore, a mineral processing laboratory calculates the net commercial dollar value of each processed gem sample using the function:
+            <me>W = 15 - 12Y</me>
         </p>
        
     </introduction>
@@ -713,63 +798,127 @@
         <statement>
 
             <p>
-                Which of the following expressions represents the correct probability density function (PDF), <m>f(y)</m>, on the interval <m>0 \lt y \lt 1</m>?
+                Which of the following  represents the probability density function (PDF) for <m>Y</m>  on the interval <m>0 \le y \le 1</m>?
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice><statement><p><m>f(y) = \frac{1}{8}y^4 + \frac{1}{6}y^3</m></p></statement>
                 <feedback>
-                    <p>Incorrect. This looks like the result of anti-differentiation (integration) rather than differentiation. To recover a PDF from a known CDF, you must take the first derivative: <m>f(y) = \frac{d}{dy}F(y)</m>.</p>
+                    <p>Incorrect. This looks like the result of anti-differentiation rather than differentiation! </p>
                 </feedback></choice>
             <choice correct="yes"><statement><p><m>f(y) = \frac{3}{2}y^2 + y</m></p></statement>
                 <feedback>
-                    <p>Correct! By the Fundamental Theorem of Calculus, the density function is the first derivative of the cumulative distribution function:</p>
+                    <p>Correct! The PDF is the first derivative of the CDF:</p>
                     <me>f(y) = \frac{d}{dy}\left(\frac{1}{2}y^3 + \frac{1}{2}y^2\right) = \frac{3}{2}y^2 + 2\left(\frac{1}{2}\right)y = \frac{3}{2}y^2 + y</me>
                 </feedback></choice>
             <choice><statement><p><m>f(y) = \frac{1}{2}y^2 + \frac{1}{2}y</m></p></statement>
                 <feedback>
-                    <p>Incorrect. Remember to bring down the original polynomial exponents to the front as multipliers when applying the calculus power rule for derivatives.</p>
+                    <p>Incorrect. Remember to bring down the original polynomial exponents to the front as multipliers when applying the  power rule for derivatives.</p>
                 </feedback></choice>
             <choice><statement><p><m>f(y) = 3y^2 + 2y</m></p></statement>
                 <feedback>
-                    <p>Incorrect. It looks like you took the derivative of the polynomial terms but forgot to multiply them by the baseline constant fractions of <m>\frac{1}{2}</m> already sitting in front of the terms.</p>
+                    <p>Incorrect. It looks like you took the derivative of the polynomial terms but forgot to multiply them by their original coefficients (<m>\frac{1}{2}</m>).</p>
+                </feedback></choice>
+                     <choice><statement><p><m>f(y) = y^2 + \dfrac{1}{2}y</m></p></statement>
+                <feedback>
+                    <p>Incorrect. It looks like you applied the power rule for derivatives incorrectly.</p>
                 </feedback></choice>
         </choices>
     </task>
+
+ <task>
+      <statement>
+        <p>
+         Compute the expected proportion of internal structural impurities for a raw gemstone sample. Round your answer to two decimal places.
+        </p>
+            <p>
+        <m>E(Y)=</m> <fillin width="8" answer="0.71"/>
+      </p>
+    </statement>
+  
+    <evaluation>
+      <evaluate>
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct!  </p>
+          </feedback>
+        </test>
+        </evaluate>
+      </evaluation>
+    </task>
+
+     <task>
+      <statement>
+        <p>
+           Compute the variance for the expected proportion of internal structural impurities for a raw gemstone sample. Round your answer to two decimal places.
+        </p>
+            <p>
+         <m>V(Y)=</m> <fillin width="8" answer="0.05"/>
+      </p>
+    </statement>
+  
+    <evaluation>
+      <evaluate>
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct! </p>
+          </feedback>
+        </test>
+        </evaluate>
+      </evaluation>
+    </task>
+
 
     <!-- Part 2: Matching - Find Mean and Standard Deviation of W -->
     <task xml:id="task-gems-moments-matching">
         <statement>
             <p>
-                Evaluating Financial Performance Indicators:
-            </p>
-            <p>
-                Connect each target operational metric for the gem sample dollar value (<m>W</m>) to its correct rounded decimal calculation value.
-            </p>
+                Now, consider the net commercial dollar value of each <em>processed</em> gem sample, <m>W</m>. Match the expected value and standard deviation of <m>W</m> to their approximate numerical values.
+    </p>
             
         </statement>
         <feedback>
             <p>Excellent job! You successfully used the derivative to find the PDF and applied linear transformation properties to calculate the gemstone valuation metrics.</p>
         </feedback>
-        <matching>
-            <!-- Match 1: Mean of W -->
-           
-                <premise xml:id="gem1">The expected long-run mean value of the processed gem sample, <m>E(W)</m></premise>
-                <response ref="gem1"><m>4.65</m> </response>
-            
-            
+
+       <cardsort>
+                
+                     <match>
+             <response><m>$0.20</m> </response>
+              </match>
+
+ <match>
+             <response><m>$1.50</m> </response>
+             </match>
             <!-- Match 2: Standard Deviation of W -->
-          
-                <premise xml:id="gem2">The standard deviation of the processed gem sample value, <m>\sigma_W</m></premise>
-                <response ref="gem2"><m>0.11</m> </response>
-            
-
-
-                <response><m>0.71</m> </response>
-
-                <response><m>0.01</m> </response>
+           <match>
+                <premise xml:id="gem2">Standard deviation for the expected net value, <m>\sigma_W</m></premise>
+                <response ref="gem2"><m>$2.70</m> </response>
+             </match>
+              <match>
+ <response><m>$3.80</m> </response>
+ </match>
+    <match>
+   <premise xml:id="gem1"> Expected net value of the processed gem sample, <m>\mu_W</m></premise>
+                <response ref="gem1"><m>$6.50</m> </response>
+ </match>
+                
+ <match>
+                <response><m>$7.20</m> </response>
+ </match>
+  <match>
+               <response><m>$14.40</m> </response>
+ </match>
+  <match>
+               <response><m>$32.30</m> </response>
+ </match>
+               
   
-        </matching>
+        </cardsort>
 
        <!-- <solution>
             <p>
@@ -813,14 +962,14 @@
         <statement>
             
             <p>
-                A jewelry manufacturer establishes a quality threshold rule: any processed gemstone sample with a net commercial value strictly below <m>\$4.60</m> is flagged as too highly flawed for premium retail display.
+                A jewelry manufacturer establishes a quality threshold rule: any processed gemstone sample with a net commercial value strictly below <m>\$4.80</m> is flagged as too highly flawed for premium retail display.
             </p>
             <p>
-                Calculate the exact probability that a randomly selected gemstone sample will be flagged by this quality rule.
+                Calculate the exact probability that a randomly selected raw gemstone sample will be flagged by this quality rule. Round your answer to three decimals.
             </p>
 
             <p>
-                Probability = <fillin  answer="0.424" width="8"/>
+                Probability = <fillin  answer="0.332" width="8"/>
             </p>
         </statement>
         <evaluation>
@@ -862,13 +1011,13 @@
 
 
     <exercise label="ex-continuous-fiber-strength">
-        <title>Breaking Strength Analysis</title>
+        <title>Breaking Strength </title>
         <introduction>
           <p>
 
         The breaking strength (in Newtons) of a new grade of advanced structural carbon fiber cables is modeled by a continuous random variable <m>X</m> with the cumulative distribution function:
         <me>F_X(x) = 1 - kx^{-3}, \quad x \gt 44000</me>
-        where <m>k</m> is a positive proportionality constant. Complete the analytical derivations below to evaluate this structural model.
+        where <m>k</m> is a positive proportionality constant. 
 
           </p>
         </introduction>
@@ -949,7 +1098,7 @@
         <task xml:id="task-fiber-proportion">
             <statement>
                 <p>
-                     Show that the theoretical proportion of structural cables possessing a breaking strength less than the calculated mean is approximately 70%.
+                     Show that the  proportion of structural cables possessing a breaking strength less than the calculated mean is approximately 70%.
                 </p>
             </statement>
             <!--<solution>
@@ -1009,7 +1158,7 @@
         <task xml:id="task-butterfly-survival-threshold">
             <statement>
                 <p>
-                    If a large number of butterflies emerges on the same day, after how many days would you expect only <m>6\%</m> to remain alive?
+                    If a large number of butterflies emerge on the same day, after how many days would you expect only <m>6\%</m> to remain alive?
                 </p>
             </statement>
           <!--  <solution>
@@ -1034,7 +1183,7 @@
         <task xml:id="task-butterfly-mean-lifetime">
             <statement>
                 <p>
-                    Find the mean (expected) lifetime of a butterfly after emerging from its chrysalis.
+                    Find the expected (average) lifetime of a butterfly after emerging from its chrysalis.
                 </p>
             </statement>
            <!-- <solution>
