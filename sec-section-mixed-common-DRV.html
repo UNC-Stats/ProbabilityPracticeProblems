@@ -22,7 +22,6 @@
 <style>
 @counter-style ptx-marker-1 { system: extends lower-roman; prefix: ''; suffix: ' '; }
 @counter-style ptx-marker-2 { system: extends decimal; prefix: ''; suffix: ' '; }
-@counter-style ptx-marker-3 { system: extends upper-roman; prefix: ''; suffix: ' '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -63,14 +62,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.1';
+eBookConfig.runestone_version = '8.4.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.82b21a4699b89209.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.35a40fea06647cf2.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7062ede5334282a6.css">
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -117,7 +116,7 @@ eBookConfig.enable_chatcodes =  false;
 <legend>Assistive technologies</legend>
 <label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
 </fieldset>
-<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-section-poisson-DRV.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-chapter-Common-Discrete-RVs.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="backmatter.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-section-poisson-DRV.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-chapter-Common-Discrete-RVs.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ch-chapter-Continuous-RVs.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
 </div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
@@ -258,7 +257,6 @@ eBookConfig.enable_chatcodes =  false;
 <ul id="ptx-toc-group-sec-section-hypergeometric-DRV" class="structural toc-item-list">
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-hypergeometric-DRV.html#hw-hyper-rv" class="internal"><span class="codenumber">5.5</span> <span class="title">Interactive Exercises</span></a></div></li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-hypergeometric-DRV.html#hw-hyper-rv-turn-in" class="internal"><span class="codenumber">5.5</span> <span class="title">Written Exercises</span></a></div></li>
-<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-hypergeometric-DRV.html#binomial-approximation-mixed" class="internal"><span class="codenumber">5.5</span> <span class="title">Binomial Approximation to the Hypergeometric Distribution</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
@@ -277,6 +275,80 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 </ul>
 </li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-chapter-Continuous-RVs.html" class="internal"><span class="codenumber">6</span> <span class="title">Continuous Random Variables</span></a></div>
+<ul id="ptx-toc-group-ch-chapter-Continuous-RVs" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-chapter-Continuous-RVs-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-CRV.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Continuous RVs</span></a></div>
+<ul id="ptx-toc-group-sec-section-CRV" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-CRV.html#hw-cont-rv" class="internal"><span class="codenumber">6.1</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-CRV.html#hw-cont-rv-turn-in" class="internal"><span class="codenumber">6.1</span> <span class="title">Written Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-chapter-Common-Continuous-RVs.html" class="internal"><span class="codenumber">7</span> <span class="title">Common Continuous Random Variables</span></a></div>
+<ul id="ptx-toc-group-ch-chapter-Common-Continuous-RVs" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-chapter-Common-Continuous-RVs-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-uniform-CRV.html" class="internal"><span class="codenumber">7.1</span> <span class="title">Uniform Random Variable</span></a></div>
+<ul id="ptx-toc-group-sec-section-uniform-CRV" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-uniform-CRV.html#hw-uniform-cont-rv" class="internal"><span class="codenumber">7.1</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-uniform-CRV.html#hw-uniform-cont-rv-turn-in" class="internal"><span class="codenumber">7.1</span> <span class="title">Written Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-exponential-CRV.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Exponential Random Variable</span></a></div>
+<ul id="ptx-toc-group-sec-section-exponential-CRV" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-exponential-CRV.html#hw-exponential-rv" class="internal"><span class="codenumber">7.2</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-exponential-CRV.html#hw-exponential-rv-turn-in" class="internal"><span class="codenumber">7.2</span> <span class="title">Written Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-normal-CRV.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Normal Random Variable</span></a></div>
+<ul id="ptx-toc-group-sec-section-normal-CRV" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-normal-CRV.html#hw-normal-rv" class="internal"><span class="codenumber">7.3</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises">
+<div class="toc-title-box"><a href="sec-section-normal-CRV.html#hw-normal-rv-turn-in" class="internal"><span class="codenumber">7.3</span> <span class="title">Written Exercises</span></a></div>
+<ul id="ptx-toc-group-hw-normal-rv-turn-in" class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-normal-CRV.html#sec-distribution-selection" class="internal"><span class="codenumber">7.3.1</span> <span class="title">Identifying and Selecting Probability Models</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-gamma-CRV.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Gamma Random Variable</span></a></div>
+<ul id="ptx-toc-group-sec-section-gamma-CRV" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-gamma-CRV.html#hw-gamma-rv" class="internal"><span class="codenumber">7.4</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-gamma-CRV.html#hw-gamma-rv-turn-in" class="internal"><span class="codenumber">7.4</span> <span class="title">Written Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-beta-CRV.html" class="internal"><span class="codenumber">7.5</span> <span class="title">Beta Random Variable</span></a></div>
+<ul id="ptx-toc-group-sec-section-beta-CRV" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-beta-CRV.html#hw-beta-rv" class="internal"><span class="codenumber">7.5</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-beta-CRV.html#hw-beta-rv-turn-in" class="internal"><span class="codenumber">7.5</span> <span class="title">Written Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-chapter-Joint-RVs.html" class="internal"><span class="codenumber">8</span> <span class="title">Jointly Distributed Random Variables</span></a></div>
+<ul id="ptx-toc-group-ch-chapter-Joint-RVs" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-chapter-Joint-RVs-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-discrete-joint.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Joint Discrete Random Variables</span></a></div>
+<ul id="ptx-toc-group-sec-section-discrete-joint" class="structural toc-item-list">
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-discrete-joint.html#hw-joint-rv" class="internal"><span class="codenumber">8.1</span> <span class="title">Interactive Exercises</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-discrete-joint.html#hw-joint-rv-turn-in" class="internal"><span class="codenumber">8.1</span> <span class="title">Written Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-section-continuous-joint.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Joint Continuous Random Variables</span></a></div>
+<ul id="ptx-toc-group-sec-section-continuous-joint" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-section-continuous-joint.html#hw-joint-ctns-rv" class="internal"><span class="codenumber">8.2</span> <span class="title">Interactive Exercises</span></a></div></li></ul>
+</li>
+</ul>
+</li>
 <li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
 </ul></nav></div>
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
@@ -285,60 +357,48 @@ eBookConfig.enable_chatcodes =  false;
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Mixed Bag Practice</span>
 </h1>
 <section class="introduction" id="sec-section-mixed-common-DRV-2">
-<div class="para logical" id="sec-section-mixed-common-DRV-2-1">
-<div class="para">By completing the problems provided below, you will gain practice with:</div>
-<ul class="disc" id="sec-section-mixed-common-DRV-2-1-1">
-<li id="sec-section-mixed-common-DRV-2-1-1-1">
-<div class="para" id="sec-section-mixed-common-DRV-2-1-1-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="sec-section-mixed-common-DRV-2-1-1-2">
-<div class="para" id="sec-section-mixed-common-DRV-2-1-1-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="sec-section-mixed-common-DRV-2-1-1-3">
-<div class="para" id="sec-section-mixed-common-DRV-2-1-1-3-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="sec-section-mixed-common-DRV-2-1-1-4">
-<div class="para" id="sec-section-mixed-common-DRV-2-1-1-4-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-</ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-section-mixed-common-DRV-2-1">By completing the problems provided below, you will gain additional practice with the common discrete random variables. In this section, you will also practice determining which random variable is the most appropriate to use for given scenarios.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-section-mixed-common-DRV-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section>
 <section class="exercises" id="hw-common-discrete-rv-mixed">
 <h2 class="heading hide-type">
 <span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Interactive Exercises</span>
 </h2>
 <article class="exercise exercise-like" id="ex-negative-binomial-prediabetes"><h3 class="heading">
-<span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Wellness Program Prediabetes Screening.</span>
+<span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Wellness Program - Prediabetes Screening.</span>
 </h3>
 <div class="introduction" id="ex-negative-binomial-prediabetes-2">
-<div class="para" id="ex-negative-binomial-prediabetes-2-1">As part of a corporate wellness program, employees at a large firm are being screened for indicators of prediabetes using an HbA1c blood test. Human Resources has been requested to identify and refer exactly three employees who show positive indicators of prediabetes to an onsite health coach for preventative tracking. According to national health statistics, approximately 40% of the adult employee population possesses positive indicators for prediabetes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-negative-binomial-prediabetes-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-negative-binomial-prediabetes-2-1">As part of a corporate wellness program, employees at a large firm are being screened for indicators of prediabetes using an HbA1c blood test. According to national health statistics, approximately 40% of the adult employee population possess positive indicators for prediabetes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-negative-binomial-prediabetes-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-negative-binomial-prediabetes-2-2">Human Resources has been tasked with finding and referring three employees who show positive indicators of prediabetes to an onsite health coach for preventative tracking.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-negative-binomial-prediabetes-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="ex-negative-binomial-prediabetes-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone cardsort_section"><ul data-component="dragndrop" data-question_label="" style="visibility: hidden;">
 <span data-subcomponent="question">
-<div class="para" id="ex-negative-binomial-prediabetes-3-1-1">Match each question with its correct numeric answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-negative-binomial-prediabetes-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-negative-binomial-prediabetes-3-1-1">Match each probability question with its correct numeric answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-negative-binomial-prediabetes-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></span><li data-subcomponent="draggable" id="_drag1" data-category="1">
-<div class="para" id="ex-negative-binomial-prediabetes-3-2-1-1-1">What is the probability that exactly 6 employees must be tested in order to identify the 3 required positive individuals?</div>
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-1-1-1">What is the probability that <em class="emphasis">exactly</em> 6 employees must be tested in order to identify the 3 required positive individuals?</div>
 </li>
 <li data-subcomponent="dropzone" for="_drag1" data-category="1">
 <div class="para" id="ex-negative-binomial-prediabetes-3-2-1-2-1"><span class="process-math">\(0.138\)</span></div>
 </li>
 <li data-subcomponent="draggable" id="_drag2" data-category="2">
-<div class="para" id="ex-negative-binomial-prediabetes-3-2-2-1-1">What is the probability that at most 6 employees must be tested in order to identify the 3 required positive individuals?</div>
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-2-1-1">What is the probability that the team tests exactly 2 negative employees before successfully locating the first positive individual.</div>
 </li>
 <li data-subcomponent="dropzone" for="_drag2" data-category="2">
-<div class="para" id="ex-negative-binomial-prediabetes-3-2-2-2-1"><span class="process-math">\(0.455\)</span></div>
-</li>
-<li data-subcomponent="draggable" id="_drag3" data-category="3">
-<div class="para" id="ex-negative-binomial-prediabetes-3-2-3-1-1">What is the probability that the team tests exactly 2 negative employees before successfully locating the first positive individual.</div>
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-2-2-1"><span class="process-math">\(0.144\)</span></div>
 </li>
 <li data-subcomponent="dropzone" for="_drag3" data-category="3">
-<div class="para" id="ex-negative-binomial-prediabetes-3-2-3-2-1"><span class="process-math">\(0.144\)</span></div>
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-3-1-1"><span class="process-math">\(0.276\)</span></div>
+</li>
+<li data-subcomponent="draggable" id="_drag3" data-category="4">
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-4-1-1">What is the probability that <em class="emphasis">less than</em> 6 employees must be tested in order to identify the 3 required positive individuals?</div>
+</li>
+<li data-subcomponent="dropzone" for="_drag4" data-category="4">
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-4-2-1"><span class="process-math">\(0.317\)</span></div>
+</li>
+<li data-subcomponent="dropzone" for="_drag5" data-category="5">
+<div class="para" id="ex-negative-binomial-prediabetes-3-2-5-1-1"><span class="process-math">\(0.456\)</span></div>
 </li>
 </ul></div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.1.a"><a tabindex="-1" href="#ex-negative-binomial-prediabetes-3" title="Copy heading and permalink for Task 5.7.1.a" aria-label="Copy heading and permalink for Task 5.7.1.a">🔗</a></div>
@@ -346,95 +406,53 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="task-prediabetes-cost"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone">
 <div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-prediabetes-cost"><script type="application/json">{
-"problemHtml": "\n<div class=\"para\" id=\"task-prediabetes-cost-1-1\">If each HbA1c blood test costs $20 to process, find the expected value and standard deviation for the total cost of conducting the tests necessary to successfully locate the three positive employees. Write your answers rounded to the nearest dollar.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-cost-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-prediabetes-cost-1-2\">Expected Cost = <input type=\"text\" id=\"ex-negative-binomial-prediabetes-firstD\" name=\"firstD\" size=\"8\"\/> and Standard Deviation = <input type=\"text\" id=\"ex-negative-binomial-prediabetes-secondD\" name=\"secondD\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-cost-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"problemHtml": "\n<div class=\"para\" id=\"task-prediabetes-cost-1-1\">If each HbA1c blood test costs $20 to process, find the expected value and standard deviation for the total cost of conducting the tests necessary, one at a time, until successfully locating the three positive employees. Write your answers rounded to the nearest dollar amount.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-cost-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-prediabetes-cost-1-2\">Expected Cost = <input type=\"text\" id=\"ex-negative-binomial-prediabetes-firstD\" name=\"firstD\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-cost-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-prediabetes-cost-1-3\">Standard Deviation =   <input type=\"text\" id=\"ex-negative-binomial-prediabetes-secondD\" name=\"secondD\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-cost-1-3\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
 "solutionHtml": "",
 "blankNames": {"firstD": 0, "secondD": 1},
-"feedbackArray": [[{"solution_code": "function() {\n    var testResults = new Array();\n    testResults[0] = _mobjs.compareExpressions(UNDEFINED, ans);\n    return (testResults[0]);\n}()", "feedback": "Correct!"}, {"feedback": "Incorrect."}], [{"solution_code": "function() {\n    var testResults = new Array();\n    testResults[0] = _mobjs.compareExpressions(UNDEFINED, ans);\n    return (testResults[0]);\n}()", "feedback": "Correct!"}, {"feedback": "Incorrect."}]]
+"feedbackArray": [[{"number": [150,150], "feedback": "Correct!"}, {"feedback": "Incorrect."}], [{"number": [67,67], "feedback": "Correct!"}, {"feedback": "Incorrect."}]]
 }</script></div>
 </div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.1.b"><a tabindex="-1" href="#task-prediabetes-cost" title="Copy heading and permalink for Task 5.7.1.b" aria-label="Copy heading and permalink for Task 5.7.1.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="task-prediabetes-binomial"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="task-prediabetes-binomial-1-1">Suppose that instead of testing sequentially, the team decides to just randomly select a group of ten employees from the company database and test them all simultaneously. What is the probability that they find at least three positive results?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-prediabetes-binomial-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-prediabetes-binomial" data-multipleanswers="false">
-<li data-component="answer" id="rs-task-prediabetes-binomial_opt_a">
-<div class="para" id="task-prediabetes-binomial-2-1-1-1"><span class="process-math">\(0.121\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-prediabetes-binomial_opt_a">
-<div class="para" id="task-prediabetes-binomial-2-1-2-1">Incorrect. This is only the probability of finding <em class="emphasis">exactly</em> two positive results, <span class="process-math">\(P(X = 2)\text{.}\)</span> The question asks for <em class="emphasis">at least</em> three positives.</div>
-</li>
-<li data-component="answer" id="rs-task-prediabetes-binomial_opt_b">
-<div class="para" id="task-prediabetes-binomial-2-2-1-1"><span class="process-math">\(0.167\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-prediabetes-binomial_opt_b">
-<div class="para" id="task-prediabetes-binomial-2-2-2-1">Incorrect. This is the cumulative probability of finding two or fewer positives, <span class="process-math">\(P(X \le 2)\text{.}\)</span> You need to subtract this value from 1 to find the complement.</div>
-</li>
-<li data-component="answer" id="rs-task-prediabetes-binomial_opt_c" data-correct="">
-<div class="para" id="task-prediabetes-binomial-2-3-1-1"><span class="process-math">\(0.833\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-prediabetes-binomial_opt_c">
-<div class="para logical" id="task-prediabetes-binomial-2-3-2-1">
-<div class="para">Correct! Because the sample size is fixed at <span class="process-math">\(n = 10\text{,}\)</span> this follows a Binomial distribution. To find <span class="process-math">\(P(X \ge 3)\text{,}\)</span> use the complement rule:</div>
-<div class="displaymath process-math" id="task-prediabetes-binomial-2-3-2-1-3">
-\begin{equation*}
-P(X \ge 3) = 1 - P(X \le 2) = 1 - [P(X=0) + P(X=1) + P(X=2)]
-\end{equation*}
-</div>
-</div> 
-<div class="para logical" id="task-prediabetes-binomial-2-3-2-2">
-<div class="para">Calculating individual baseline probabilities:</div>
-<div class="displaymath process-math" id="task-prediabetes-binomial-2-3-2-2-1">
-\begin{align*}
-P(X=0) \amp = \binom{10}{0}(0.40)^0(0.60)^{10} \approx 0.006\\
-P(X=1) \amp = \binom{10}{1}(0.40)^1(0.60)^9 \approx 0.040\\
-P(X=2) \amp = \binom{10}{2}(0.40)^2(0.60)^8 \approx 0.121
-\end{align*}
-</div>
-<div class="para">Subtract the sum of these probabilities from 1:</div>
-<div class="displaymath process-math" id="task-prediabetes-binomial-2-3-2-2-2">
-\begin{equation*}
-P(X \ge 3) = 1 - (0.006 + 0.040 + 0.121) = 1 - 0.167 = 0.833
-\end{equation*}
-</div>
-</div>
-</li>
-<li data-component="answer" id="rs-task-prediabetes-binomial_opt_d">
-<div class="para" id="task-prediabetes-binomial-2-4-1-1"><span class="process-math">\(0.215\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-prediabetes-binomial_opt_d">
-<div class="para" id="task-prediabetes-binomial-2-4-2-1">Incorrect. This is the probability of finding <em class="emphasis">exactly</em> three positive results, <span class="process-math">\(P(X = 3)\text{.}\)</span> Remember that "at least three" means you must include the probabilities for 3, 4, 5, ..., up to 10 successes.</div>
-</li>
-<li data-component="answer" id="rs-task-prediabetes-binomial_opt_e">
-<div class="para" id="task-prediabetes-binomial-2-5-1-1"><span class="process-math">\(0.785\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-prediabetes-binomial_opt_e">
-<div class="para" id="task-prediabetes-binomial-2-5-2-1">Incorrect. This is the complement of finding <em class="emphasis">exactly</em> three positive results, <span class="process-math">\(1-P(X = 3)\text{.}\)</span> Remember that "at least three" means you must include the probabilities for 3, 4, 5, ..., up to 10 successes. Your computation removes 3 and adds 0,1,2.</div>
-</li>
-</ul>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-prediabetes-binomial"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"task-prediabetes-binomial-1-1\">Suppose that instead of testing sequentially, the team decides to just randomly select a group of ten employees from the company database and test them all simultaneously. How many positive results should they expect to find?<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-binomial-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-prediabetes-binomial-1-2\">Expected Value = <input type=\"text\" id=\"ex-negative-binomial-prediabetes-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-binomial-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"blank1": 0},
+"feedbackArray": [[{"number": [4,4], "feedback": "\n<div class=\"para logical\" id=\"task-prediabetes-binomial-2-1-1-2-1\"><div class=\"para\">Because the sample size is fixed at <span class=\"process-math\">\\(n = 10\\text{,}\\)<\/span> this means we need to use a Binomial distribution with <span class=\"process-math\">\\(n = 10\\)<\/span> and <span class=\"process-math\">\\(p = 0.40\\text{.}\\)<\/span> Calculate the expected value using the binomial formula:<\/div><div class=\"displaymath process-math\" id=\"task-prediabetes-binomial-2-1-1-2-1-4\">\n\\begin{equation*}\nE(X)=np=10(0.4)=4\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
+}</script></div>
 </div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.1.c"><a tabindex="-1" href="#task-prediabetes-binomial" title="Copy heading and permalink for Task 5.7.1.c" aria-label="Copy heading and permalink for Task 5.7.1.c">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.1: Wellness Program Prediabetes Screening"><a tabindex="-1" href="#ex-negative-binomial-prediabetes" title="Copy heading and permalink for Exercise 5.7.1: Wellness Program Prediabetes Screening" aria-label="Copy heading and permalink for Exercise 5.7.1: Wellness Program Prediabetes Screening">🔗</a></div>
+</article>
+<article class="task exercise-like" id="task-prediabetes-binomial-2"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-prediabetes-binomial-2"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"task-prediabetes-binomial-2-1-1\">Refer to part (c). If the team decides to randomly select a group of ten employees and test them all simultaneously, what is the probability that they will find at least three employees with positive indicators of prediabetes. Round your answer to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-binomial-2-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-prediabetes-binomial-2-1-2\">Probability = <input type=\"text\" id=\"ex-negative-binomial-prediabetes-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-prediabetes-binomial-2-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"blank1": 0},
+"feedbackArray": [[{"number": [0.833,0.833], "feedback": "\n<div class=\"para logical\" id=\"task-prediabetes-binomial-2-2-1-1-2-1\"><div class=\"para\">Because the sample size is fixed at <span class=\"process-math\">\\(n = 10\\text{,}\\)<\/span> this means we need to use a Binomial distribution with <span class=\"process-math\">\\(n = 10\\)<\/span> and <span class=\"process-math\">\\(p = 0.40\\text{.}\\)<\/span><\/div><div class=\"displaymath process-math\" id=\"task-prediabetes-binomial-2-2-1-1-2-1-4\">\n\\begin{equation*}\nP(X \\ge 3) = 1 - P(X \\le 2) = 1 - [P(X=0) + P(X=1) + P(X=2)]\n\\end{equation*}\n<\/div><div class=\"para\">Calculate the individual probabilities:<\/div><div class=\"displaymath process-math\" id=\"task-prediabetes-binomial-2-2-1-1-2-1-5\">\n\\begin{align*}\nP(X=0) \\amp = \\binom{10}{0}(0.40)^0(0.60)^{10} \\approx 0.0060\\\\\nP(X=1) \\amp = \\binom{10}{1}(0.40)^1(0.60)^9 \\approx 0.0403\\\\\nP(X=2) \\amp = \\binom{10}{2}(0.40)^2(0.60)^8 \\approx 0.1209\n\\end{align*}\n<\/div><div class=\"para\">Commplete the computation:<\/div><div class=\"displaymath process-math\" id=\"task-prediabetes-binomial-2-2-1-1-2-1-6\">\n\\begin{equation*}\nP(X \\ge 3) = 1 - (0.0060 + 0.0403 + 0.1209) = 1 - 0.1672 = 0.8328\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
+}</script></div>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.1.d"><a tabindex="-1" href="#task-prediabetes-binomial-2" title="Copy heading and permalink for Task 5.7.1.d" aria-label="Copy heading and permalink for Task 5.7.1.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.1: Wellness Program - Prediabetes Screening"><a tabindex="-1" href="#ex-negative-binomial-prediabetes" title="Copy heading and permalink for Exercise 5.7.1: Wellness Program - Prediabetes Screening" aria-label="Copy heading and permalink for Exercise 5.7.1: Wellness Program - Prediabetes Screening">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-cloud-load-balancer-refined"><h3 class="heading">
-<span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Discrete Distributions: Server Load Balancing Architecture.</span>
+<span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Server Load Balancing Architecture.</span>
 </h3>
 <div class="introduction" id="ex-cloud-load-balancer-refined-2">
-<div class="para" id="ex-cloud-load-balancer-refined-2-1">An enterprise cloud-computing load balancer dynamically distributes incoming requests across seven distinct backup processing servers, labeled with the unique identifiers: <code class="code-inline tex2jax_ignore">Alpha</code>, <code class="code-inline tex2jax_ignore">Beta</code>, <code class="code-inline tex2jax_ignore">Gamma</code>, <code class="code-inline tex2jax_ignore">Delta</code>, <code class="code-inline tex2jax_ignore">Epsilon</code>, <code class="code-inline tex2jax_ignore">Zeta</code>, and <code class="code-inline tex2jax_ignore">Eta</code>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-cloud-load-balancer-refined-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-cloud-load-balancer-refined-2-1">An enterprise cloud-computing load balancer dynamically distributes incoming requests across eight distinct servers, labeled with the unique identifiers: Alpha, Beta, Delta, Epsilon, Gamma, Kappa, Nu, and Zeta.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-cloud-load-balancer-refined-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ex-cloud-load-balancer-refined-2-2">Assume that at any given moment, the routing algorithm ensures all seven server nodes are equally likely to be selected, completely independent of which servers have processed previous request payloads. Let the random variable <span class="process-math">\(X\)</span> represent the specific identifier node chosen for the next single incoming transaction task.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-cloud-load-balancer-refined-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-cloud-load-balancer-refined-2-2">Assume that at any given moment, the load balancer ensures all eight servers are equally likely to be selected, independent of which servers have been previously selected. Let the random variable <span class="process-math">\(X\)</span> represent the specific identifier node chosen for the next single incoming task.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-cloud-load-balancer-refined-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="task-cloud-prob-single-numeric"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone">
 <div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-cloud-prob-single-numeric"><script type="application/json">{
-"problemHtml": "\n<div class=\"para\" id=\"task-cloud-prob-single-numeric-1-1\">What is the probability that the server labeled <code class=\"code-inline tex2jax_ignore\">Zeta<\/code> is chosen for the next incoming transaction? Enter your answer as decimal rounded to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-prob-single-numeric-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-cloud-prob-single-numeric-1-2\"><input type=\"text\" id=\"ex-cloud-load-balancer-refined-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-prob-single-numeric-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"problemHtml": "\n<div class=\"para\" id=\"task-cloud-prob-single-numeric-1-1\">What is the probability that the server labeled Zeta is chosen? Enter your answer as decimal rounded to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-prob-single-numeric-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-cloud-prob-single-numeric-1-2\"><input type=\"text\" id=\"ex-cloud-load-balancer-refined-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-prob-single-numeric-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
 "solutionHtml": "",
 "blankNames": {"blank1": 0},
-"feedbackArray": [[{"number": [0.143,0.143], "feedback": "\n<div class=\"para\" id=\"task-cloud-prob-single-numeric-2-1-1-2-1\">Correct!  Because there are exactly seven unique server outcomes in the sample space and all choices are completely symmetric and equally likely, the probability of selecting any single specific node is <span class=\"process-math\">\\(\\frac{1}{7}\\text{.}\\)<\/span><\/div>"}, {"feedback": "Incorrect."}]]
+"feedbackArray": [[{"number": [0.125,0.125], "feedback": "\n<div class=\"para\" id=\"task-cloud-prob-single-numeric-2-1-1-2-1\">Correct!  Because there are exactly eight unique servers and all choices are equally likely, the probability of selecting any single server is <span class=\"process-math\">\\(\\frac{1}{8}\\text{.}\\)<\/span><\/div>"}, {"feedback": "Incorrect."}]]
 }</script></div>
 </div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.a"><a tabindex="-1" href="#task-cloud-prob-single-numeric" title="Copy heading and permalink for Task 5.7.2.a" aria-label="Copy heading and permalink for Task 5.7.2.a">🔗</a></div>
@@ -445,171 +463,142 @@ P(X \ge 3) = 1 - (0.006 + 0.040 + 0.121) = 1 - 0.167 = 0.833
 </div>
 <li data-component="answer" id="rs-task-cloud-is-uniform-refined_opt_t" data-correct=""><p>True.</p></li>
 <li data-component="feedback" id="rs-task-cloud-is-uniform-refined_opt_t">
-<div class="para" id="task-cloud-is-uniform-refined-2-1">By definition, a random variable is discrete uniform if its distribution maps an identical, constant probability mass to every single distinct outcome in its finite set pool. Here, each of the seven options has a probability of exactly <span class="process-math">\(\frac{1}{7}\text{.}\)</span>
-</div>
+<div class="para" id="task-cloud-is-uniform-refined-2-1">
+<span class="process-math">\(X\)</span> is uniform. The discrete uniform random variable is used to model situations where there are a finite number of equally likely outcomes.</div>
 </li>
 <li data-component="answer" id="rs-task-cloud-is-uniform-refined_opt_f"><p>False.</p></li>
 <li data-component="feedback" id="rs-task-cloud-is-uniform-refined_opt_f">
-<div class="para" id="task-cloud-is-uniform-refined-2-1">By definition, a random variable is discrete uniform if its distribution maps an identical, constant probability mass to every single distinct outcome in its finite set pool. Here, each of the seven options has a probability of exactly <span class="process-math">\(\frac{1}{7}\text{.}\)</span>
-</div>
+<div class="para" id="task-cloud-is-uniform-refined-2-1">
+<span class="process-math">\(X\)</span> is uniform. The discrete uniform random variable is used to model situations where there are a finite number of equally likely outcomes.</div>
 </li>
 </ul></div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.b"><a tabindex="-1" href="#task-cloud-is-uniform-refined" title="Copy heading and permalink for Task 5.7.2.b" aria-label="Copy heading and permalink for Task 5.7.2.b">🔗</a></div>
 </article>
-<article class="task exercise-like" id="task-cloud-is-bernoulli-refined"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<article class="task exercise-like" id="task-cloud-define-distribution"><h4 class="heading"><span class="codenumber">(c)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
 <div class="exercise-statement">
-<div class="para" id="task-cloud-is-bernoulli-refined-1-1">Why would the random variable <span class="process-math">\(X\)</span> not be considered a Bernoulli random variable?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-cloud-is-bernoulli-refined-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-cloud-is-bernoulli-refined" data-multipleanswers="false" data-random="">
-<li data-component="answer" id="rs-task-cloud-is-bernoulli-refined_opt_a" data-correct="">A Bernoulli random variable is strictly limited to an outcome space containing exactly two binary values (usually coded as <span class="process-math">\(0\)</span> and <span class="process-math">\(1\)</span>), whereas <span class="process-math">\(X\)</span> has seven distinct outcomes.</li>
-<li data-component="feedback" id="rs-task-cloud-is-bernoulli-refined_opt_a">
-<div class="para" id="task-cloud-is-bernoulli-refined-2-1-2-1">Correct! A Bernoulli distribution is defined exclusively over a binary outcome trial (success or failure). Because <span class="process-math">\(X\)</span> can track seven separate target locations, it does not fit a single Bernoulli structure.</div>
-</li>
-<li data-component="answer" id="rs-task-cloud-is-bernoulli-refined_opt_b">Each transaction trial behaves independently and can be run over and over again without replacement limits.</li>
-<li data-component="feedback" id="rs-task-cloud-is-bernoulli-refined_opt_b">
-<div class="para" id="task-cloud-is-bernoulli-refined-2-2-2-1">Incorrect. While independence matches the baseline criteria for compound trials, it does not turn a multi-outcome variable into a primary binary Bernoulli variable.</div>
-</li>
-<li data-component="answer" id="rs-task-cloud-is-bernoulli-refined_opt_c">The sum of all probabilities in the uniform support pool adds up to 1.</li>
-<li data-component="feedback" id="rs-task-cloud-is-bernoulli-refined_opt_c">
-<div class="para" id="task-cloud-is-bernoulli-refined-2-3-2-1">Incorrect. Every valid probability distribution must have probabilities that sum to 1; this property is not unique to Bernoulli trials.</div>
-</li>
-<li data-component="answer" id="rs-task-cloud-is-bernoulli-refined_opt_d">No, because a Bernoulli variable requires drawing items without replacement, which forces probabilities to shift dynamically.</li>
-<li data-component="feedback" id="rs-task-cloud-is-bernoulli-refined_opt_d">
-<div class="para" id="task-cloud-is-bernoulli-refined-2-4-2-1">Incorrect. You are confusing a Bernoulli trial with a hypergeometric draw. Bernoulli trials must have independent setups with a constant probability of success across binary options.</div>
-</li>
-<li data-component="answer" id="rs-task-cloud-is-bernoulli-refined_opt_e">Yes, because any multi-categorical model can be classified as a Bernoulli variable as long as the sample space is finite.</li>
-<li data-component="feedback" id="rs-task-cloud-is-bernoulli-refined_opt_e">
-<div class="para" id="task-cloud-is-bernoulli-refined-2-5-2-1">Incorrect. A finite sample space is required for any discrete variable, but a Bernoulli distribution specifically restricts the number of categories to exactly two.</div>
-</li>
-<li data-component="answer" id="rs-task-cloud-is-bernoulli-refined_opt_f">No, because the expected value of a Bernoulli variable must always be greater than 1, which is impossible given a uniform sample size of seven.</li>
-<li data-component="feedback" id="rs-task-cloud-is-bernoulli-refined_opt_f">
-<div class="para" id="task-cloud-is-bernoulli-refined-2-6-2-1">Incorrect. The expected value of a Bernoulli random variable is simply its success probability <span class="process-math">\(p\text{,}\)</span> which must always fall strictly between 0 and 1.</div>
-</li>
-</ul>
-</div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.c"><a tabindex="-1" href="#task-cloud-is-bernoulli-refined" title="Copy heading and permalink for Task 5.7.2.c" aria-label="Copy heading and permalink for Task 5.7.2.c">🔗</a></div>
-</article>
-<article class="task exercise-like" id="task-cloud-define-distribution"><h4 class="heading"><span class="codenumber">(d)</span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="task-cloud-define-distribution-1-1">Consider a sequence of <span class="process-math">\(5\)</span> consecutive transactions observed running through the load balancer. Let a new random variable <span class="process-math">\(Y\)</span> represent the total number of times the server node <code class="code-inline tex2jax_ignore">Alpha</code> is chosen across these five trials. What kind of random variable is <span class="process-math">\(Y\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-cloud-define-distribution-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="task-cloud-define-distribution-1-1">Consider a sequence of <span class="process-math">\(5\)</span> actions taken by the load balancer. Let a new random variable <span class="process-math">\(Y\)</span> represent the total number of times the server  Alpha is chosen across these five actions. What kind of random variable is <span class="process-math">\(Y\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-cloud-define-distribution-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-cloud-define-distribution" data-multipleanswers="false" data-random="">
-<li data-component="answer" id="rs-task-cloud-define-distribution_opt_a" data-correct="">
-<dfn class="terminology">Binomial</dfn> with parameters <span class="process-math">\(n = 5\)</span> and <span class="process-math">\(p = \frac{1}{7}\text{.}\)</span>
+<li data-component="answer" id="rs-task-cloud-define-distribution_opt_a" data-correct="">Binomial with parameters <span class="process-math">\(n = 5\)</span> and <span class="process-math">\(p = \frac{1}{8}\text{.}\)</span>
 </li>
 <li data-component="feedback" id="rs-task-cloud-define-distribution_opt_a">
-<div class="para" id="task-cloud-define-distribution-2-1-2-1">Correct! We are counting the total number of successes (routing to <code class="code-inline tex2jax_ignore">Alpha</code>) across a fixed sequence of <span class="process-math">\(n = 5\)</span> independent trials, where each trial has a constant binary success probability of <span class="process-math">\(p = \frac{1}{7}\text{.}\)</span>
+<div class="para" id="task-cloud-define-distribution-2-1-2-1">Correct! We are counting the total number of successes (routing to <code class="code-inline tex2jax_ignore">Alpha</code>) across a fixed sequence of <span class="process-math">\(n = 5\)</span> independent trials, where each trial has a constant success probability of <span class="process-math">\(p = \frac{1}{8}\text{.}\)</span>
 </div>
 </li>
-<li data-component="answer" id="rs-task-cloud-define-distribution_opt_b">
-<dfn class="terminology">Geometric distribution</dfn> with parameter <span class="process-math">\(p = \frac{1}{7}\text{.}\)</span>
+<li data-component="answer" id="rs-task-cloud-define-distribution_opt_b">Geometric distribution with parameter <span class="process-math">\(p = \frac{1}{8}\text{.}\)</span>
 </li>
 <li data-component="feedback" id="rs-task-cloud-define-distribution_opt_b">
-<div class="para" id="task-cloud-define-distribution-2-2-2-1">Incorrect. A geometric model tracks the number of attempts needed to reach the *very first* success. Here, we are observing a fixed window of exactly 5 trials and counting the total accumulation of successes.</div>
+<div class="para" id="task-cloud-define-distribution-2-2-2-1">Incorrect. A geometric model tracks the number of trials needed to reach the first success. Here, we are observing a fixed number of trials and counting the total accumulation of successes.</div>
 </li>
-<li data-component="answer" id="rs-task-cloud-define-distribution_opt_c">
-<dfn class="terminology">Hypergeometric distribution</dfn> with parameters <span class="process-math">\(N = 7\text{,}\)</span> <span class="process-math">\(n = 5\text{,}\)</span> and <span class="process-math">\(k = 1\text{.}\)</span>
+<li data-component="answer" id="rs-task-cloud-define-distribution_opt_c">Hypergeometric distribution with parameters <span class="process-math">\(A = 1\text{,}\)</span> <span class="process-math">\(B = 7\text{,}\)</span> and <span class="process-math">\(n = 5\text{.}\)</span>
 </li>
 <li data-component="feedback" id="rs-task-cloud-define-distribution_opt_c">
-<div class="para" id="task-cloud-define-distribution-2-3-2-1">Incorrect. Hypergeometric distributions apply when sampling occurs *without replacement*, causing the odds to shift. Because the routing algorithm treats each choice independently, the parameters do not alter between runs.</div>
+<div class="para" id="task-cloud-define-distribution-2-3-2-1">Incorrect. Hypergeometric distributions apply when sampling occurs without replacement and the success probability therefore changes between trials. Because server choices are independent, the success probability does not change.</div>
 </li>
-<li data-component="answer" id="rs-task-cloud-define-distribution_opt_d">
-<dfn class="terminology">Negative Binomial distribution</dfn> with parameters <span class="process-math">\(r = 5\)</span> and <span class="process-math">\(p = \frac{1}{7}\text{.}\)</span>
+<li data-component="answer" id="rs-task-cloud-define-distribution_opt_d">Negative Binomial distribution with parameters <span class="process-math">\(r = 5\)</span> and <span class="process-math">\(p = \frac{1}{8}\text{.}\)</span>
 </li>
 <li data-component="feedback" id="rs-task-cloud-define-distribution_opt_d">
-<div class="para" id="task-cloud-define-distribution-2-4-2-1">Incorrect. A negative binomial distribution counts the number of failures or total trials encountered before accumulating a fixed number of target successes r, which is not the case here.</div>
+<div class="para" id="task-cloud-define-distribution-2-4-2-1">Incorrect. A negative binomial random variable counts the total trials encountered before accumulating a fixed number of target successes r, which is not the case here.</div>
 </li>
 <li data-component="answer" id="rs-task-cloud-define-distribution_opt_e">
-<div class="para" id="task-cloud-define-distribution-2-5-1-1">Discrete Uniform distribution with parameter k = 5.</div>
+<div class="para" id="task-cloud-define-distribution-2-5-1-1">Discrete Uniform distribution with parameter <span class="process-math">\(k = 5\text{.}\)</span>
+</div>
 </li>
 <li data-component="feedback" id="rs-task-cloud-define-distribution_opt_e">
-<div class="para" id="task-cloud-define-distribution-2-5-2-1">Incorrect. While the underlying single selection X is uniform, the aggregated count of occurrences Y across multiple independent trials is not equally likely across its values (e.g., getting zero successes is far more likely than getting three).</div>
+<div class="para" id="task-cloud-define-distribution-2-5-2-1">Incorrect. While the underlying single server selection is uniform, the aggregated count of occurrences across multiple independent trials is not. Outcomes will no longer be equally likely (e.g., getting one successes is far more likely than getting three).</div>
 </li>
 </ul>
 </div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.d"><a tabindex="-1" href="#task-cloud-define-distribution" title="Copy heading and permalink for Task 5.7.2.d" aria-label="Copy heading and permalink for Task 5.7.2.d">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.c"><a tabindex="-1" href="#task-cloud-define-distribution" title="Copy heading and permalink for Task 5.7.2.c" aria-label="Copy heading and permalink for Task 5.7.2.c">🔗</a></div>
 </article>
-<article class="task exercise-like" id="task-cloud-compute-probability-numeric"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<article class="task exercise-like" id="task-cloud-compute-probability-numeric"><h4 class="heading"><span class="codenumber">(d)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone">
 <div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-cloud-compute-probability-numeric"><script type="application/json">{
-"problemHtml": "\n<div class=\"para\" id=\"task-cloud-compute-probability-numeric-1-1\">Using the distribution model defined in the previous part, compute the exact probability that the sequence of <span class=\"process-math\">\\(5\\)<\/span> consecutive transactions does not contain a single transaction routed to the <code class=\"code-inline tex2jax_ignore\">Alpha<\/code> server Enter your answer as a decimal rounded to four decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-compute-probability-numeric-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-cloud-compute-probability-numeric-1-2\"><input type=\"text\" id=\"ex-cloud-load-balancer-refined-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-compute-probability-numeric-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"problemHtml": "\n<div class=\"para\" id=\"task-cloud-compute-probability-numeric-1-1\">Refer to part (c). Compute the probability that the Alpha server is not chosen during the 5 actions. Enter your answer as a decimal rounded to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-compute-probability-numeric-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-cloud-compute-probability-numeric-1-2\">Probability = <input type=\"text\" id=\"ex-cloud-load-balancer-refined-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-cloud-compute-probability-numeric-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
 "solutionHtml": "",
 "blankNames": {"blank1": 0},
-"feedbackArray": [[{"number": [0.4627,0.4627], "feedback": "\n<div class=\"para\" id=\"task-cloud-compute-probability-numeric-2-1-1-2-1\">Correct! Four out of 8 outcomes in the sample space involve the second child being female.<\/div>"}, {"feedback": "Incorrect."}]]
+"feedbackArray": [[{"number": [0.513,0.513], "feedback": "\n<div class=\"para logical\" id=\"task-cloud-compute-probability-numeric-2-1-1-2-1\"><div class=\"para\">Correct! The probability of not selecting  Alpha server during any of the five actions is:<\/div><div class=\"displaymath process-math\" id=\"task-cloud-compute-probability-numeric-2-1-1-2-1-1\">\n\\begin{equation*}\nP(Y = 0)  = \\binom{5}{0} \\left(\\frac{1}{8}\\right)^0 \\left(\\frac{7}{8}\\right)^{5} \\approx 0.513\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
 }</script></div>
 </div></div>
-<div class="solutions">
-<details id="task-cloud-compute-probability-numeric-3" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="hint solution-like knowl__content">
-<div class="para" id="task-cloud-compute-probability-numeric-3-1">The probability of *not* selecting server <code class="code-inline tex2jax_ignore">Alpha</code> on any single given turn is <span class="process-math">\(1 - \frac{1}{7} = \frac{6}{7}\text{.}\)</span> Since the trials are independent, evaluate <span class="process-math">\(\left(\frac{6}{7}\right)^3\)</span> to find the probability that this failure occurs three times in a row.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-cloud-compute-probability-numeric-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 5.7.2.e.1"><a tabindex="-1" href="#task-cloud-compute-probability-numeric-3" title="Copy heading and permalink for Hint 5.7.2.e.1" aria-label="Copy heading and permalink for Hint 5.7.2.e.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.e"><a tabindex="-1" href="#task-cloud-compute-probability-numeric" title="Copy heading and permalink for Task 5.7.2.e" aria-label="Copy heading and permalink for Task 5.7.2.e">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.2: Discrete Distributions: Server Load Balancing Architecture"><a tabindex="-1" href="#ex-cloud-load-balancer-refined" title="Copy heading and permalink for Exercise 5.7.2: Discrete Distributions: Server Load Balancing Architecture" aria-label="Copy heading and permalink for Exercise 5.7.2: Discrete Distributions: Server Load Balancing Architecture">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.2.d"><a tabindex="-1" href="#task-cloud-compute-probability-numeric" title="Copy heading and permalink for Task 5.7.2.d" aria-label="Copy heading and permalink for Task 5.7.2.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.2: Server Load Balancing Architecture"><a tabindex="-1" href="#ex-cloud-load-balancer-refined" title="Copy heading and permalink for Exercise 5.7.2: Server Load Balancing Architecture" aria-label="Copy heading and permalink for Exercise 5.7.2: Server Load Balancing Architecture">🔗</a></div>
 </article>
-<article class="exercise exercise-like" id="hypergeometric-wildlife-context"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="introduction" id="hypergeometric-wildlife-context-1">
-<div class="para" id="hypergeometric-wildlife-context-1-1">In a remote wildlife sanctuary, conservation biologists are auditing a small batch of animal tracking collars before deployment. An inventory box contains a total of <span class="process-math">\(10\)</span> tracking collars: <span class="process-math">\(6\)</span> are advanced GPS-enabled collars and <span class="process-math">\(4\)</span> are traditional VHF radio collars. A researcher randomly selects <span class="process-math">\(4\)</span> collars from the box to take into the field. Let <span class="process-math">\(Y\)</span> be the number of GPS-enabled collars selected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<article class="exercise exercise-like" id="hypergeometric-wildlife-context"><h3 class="heading">
+<span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Animal Tracking Collars.</span>
+</h3>
+<div class="introduction" id="hypergeometric-wildlife-context-2">
+<div class="para" id="hypergeometric-wildlife-context-2-1">In a remote wildlife sanctuary, conservation biologists are auditing a small batch of animal tracking collars before deployment. An inventory box contains a total of <span class="process-math">\(10\)</span> tracking collars: <span class="process-math">\(6\)</span> are advanced GPS-enabled collars and <span class="process-math">\(4\)</span> are traditional VHF radio collars.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="hypergeometric-wildlife-context-2-2">A researcher randomly selects <span class="process-math">\(4\)</span> collars from the box to take into the field. Let <span class="process-math">\(Y\)</span> be the number of GPS-enabled collars selected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
-<article class="task exercise-like" id="hypergeometric-wildlife-context-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<article class="task exercise-like" id="hypergeometric-wildlife-context-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
 <div class="exercise-statement">
-<div class="para" id="hypergeometric-wildlife-context-2-1-1">Part A: What type of random variable is <span class="process-math">\(Y\text{?}\)</span> Explain your reasoning.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="hypergeometric-wildlife-context-3-1-1">What type of random variable is <span class="process-math">\(Y\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
-<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false" data-random="">
 <li data-component="answer" id="_opt_a" data-correct="">
-<div class="para" id="hypergeometric-wildlife-context-2-2-1-1-1">Hypergeometric</div>
+<div class="para" id="hypergeometric-wildlife-context-3-2-1-1-1">Hypergeometric</div>
 </li>
 <li data-component="feedback" id="_opt_a">
-<div class="para" id="hypergeometric-wildlife-context-2-2-1-2-1">Correct! The selection is done without replacement from a finite population (<span class="process-math">\(N=10\)</span>) containing a specific number of successes (<span class="process-math">\(K=6\)</span> GPS collars). The trials are dependent.</div>
+<div class="para" id="hypergeometric-wildlife-context-3-2-1-2-1">Correct! The selection is done without replacement from a finite population (<span class="process-math">\(N=10\)</span>) containing a specific number of successes (<span class="process-math">\(A=6\)</span> GPS collars).</div>
 </li>
 <li data-component="answer" id="_opt_b">
-<div class="para" id="hypergeometric-wildlife-context-2-2-2-1-1">Binomial</div>
+<div class="para" id="hypergeometric-wildlife-context-3-2-2-1-1">Binomial</div>
 </li>
 <li data-component="feedback" id="_opt_b">
-<div class="para" id="hypergeometric-wildlife-context-2-2-2-2-1">Incorrect. Because the selection is made without replacement from a very small finite population, the probability of choosing a GPS collar changes with each pick.</div>
+<div class="para" id="hypergeometric-wildlife-context-3-2-2-2-1">Incorrect. Because the selection is made without replacement from a very small finite population, the probability of choosing a GPS collar changes with each pick.</div>
 </li>
 <li data-component="answer" id="_opt_c">
-<div class="para" id="hypergeometric-wildlife-context-2-2-3-1-1">Geometric</div>
+<div class="para" id="hypergeometric-wildlife-context-3-2-3-1-1">Uniform</div>
 </li>
 <li data-component="feedback" id="_opt_c">
-<div class="para" id="hypergeometric-wildlife-context-2-2-3-2-1">Incorrect. A geometric variable counts the number of trials until the first success occurs, whereas we have a fixed sample size of <span class="process-math">\(n=4\text{.}\)</span>
+<div class="para" id="hypergeometric-wildlife-context-3-2-3-2-1">Incorrect. Outcomes will not be equally likely to occur.</div>
+</li>
+<li data-component="answer" id="_opt_d">
+<div class="para" id="hypergeometric-wildlife-context-3-2-4-1-1">Negative Binomial</div>
+</li>
+<li data-component="feedback" id="_opt_d">
+<div class="para" id="hypergeometric-wildlife-context-3-2-4-2-1">Incorrect. A negative binomial random variable counts the number of trials until the rth success occurs, whereas we have a fixed sample size of <span class="process-math">\(n=4\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="_opt_e">
+<div class="para" id="hypergeometric-wildlife-context-3-2-5-1-1">Geometric</div>
+</li>
+<li data-component="feedback" id="_opt_e">
+<div class="para" id="hypergeometric-wildlife-context-3-2-5-2-1">Incorrect. A geometric random variable counts the number of trials until the first success occurs, whereas we have a fixed sample size of <span class="process-math">\(n=4\text{.}\)</span>
 </div>
 </li>
 </ul>
 </div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.3.a"><a tabindex="-1" href="#hypergeometric-wildlife-context-2" title="Copy heading and permalink for Task 5.7.3.a" aria-label="Copy heading and permalink for Task 5.7.3.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.3.a"><a tabindex="-1" href="#hypergeometric-wildlife-context-3" title="Copy heading and permalink for Task 5.7.3.a" aria-label="Copy heading and permalink for Task 5.7.3.a">🔗</a></div>
 </article>
-<article class="task exercise-like" id="hypergeometric-wildlife-context-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<article class="task exercise-like" id="hypergeometric-wildlife-context-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
 <div class="exercise-statement">
-<div class="para" id="hypergeometric-wildlife-context-3-1-1">Part B: Find the probability that three or more GPS-enabled collars are selected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="hypergeometric-wildlife-context-4-1-1">Find the probability that three or more GPS-enabled collars are selected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
 <li data-component="answer" id="_opt_a">
-<div class="para" id="hypergeometric-wildlife-context-3-2-1-1-1"><span class="process-math">\(0.3810\)</span></div>
+<div class="para" id="hypergeometric-wildlife-context-4-2-1-1-1"><span class="process-math">\(0.3810\)</span></div>
 </li>
 <li data-component="feedback" id="_opt_a">
-<div class="para" id="hypergeometric-wildlife-context-3-2-1-2-1">Incorrect. This is only the probability of getting exactly 3 GPS collars: <span class="process-math">\(P(Y = 3)\text{.}\)</span>
+<div class="para" id="hypergeometric-wildlife-context-4-2-1-2-1">Incorrect. This is only the probability of getting exactly 3 GPS collars: <span class="process-math">\(P(Y = 3)\text{.}\)</span>
 </div>
 </li>
 <li data-component="answer" id="_opt_b" data-correct="">
-<div class="para" id="hypergeometric-wildlife-context-3-2-2-1-1"><span class="process-math">\(0.4524\)</span></div>
+<div class="para" id="hypergeometric-wildlife-context-4-2-2-1-1"><span class="process-math">\(0.4524\)</span></div>
 </li>
 <li data-component="feedback" id="_opt_b">
-<div class="para logical" id="hypergeometric-wildlife-context-3-2-2-2-1">
+<div class="para logical" id="hypergeometric-wildlife-context-4-2-2-2-1">
 <div class="para">Correct! We sum the individual probabilities for <span class="process-math">\(Y=3\)</span> and <span class="process-math">\(Y=4\text{:}\)</span>
 </div>
-<div class="displaymath process-math" id="hypergeometric-wildlife-context-3-2-2-2-1-3">
+<div class="displaymath process-math" id="hypergeometric-wildlife-context-4-2-2-2-1-3">
 \begin{equation*}
 P(Y \ge 3) = \frac{\binom{6}{3}\binom{4}{1}}{\binom{10}{4}} + \frac{\binom{6}{4}\binom{4}{0}}{\binom{10}{4}} = \frac{80}{210} + \frac{15}{210} = \frac{95}{210} \approx 0.4524
 \end{equation*}
@@ -617,61 +606,47 @@ P(Y \ge 3) = \frac{\binom{6}{3}\binom{4}{1}}{\binom{10}{4}} + \frac{\binom{6}{4}
 </div>
 </li>
 <li data-component="answer" id="_opt_c">
-<div class="para" id="hypergeometric-wildlife-context-3-2-3-1-1"><span class="process-math">\(0.0714\)</span></div>
+<div class="para" id="hypergeometric-wildlife-context-4-2-3-1-1"><span class="process-math">\(0.0714\)</span></div>
 </li>
 <li data-component="feedback" id="_opt_c">
-<div class="para" id="hypergeometric-wildlife-context-3-2-3-2-1">Incorrect. This is only the probability of getting exactly 4 GPS collars: <span class="process-math">\(P(Y = 4)\text{.}\)</span>
+<div class="para" id="hypergeometric-wildlife-context-4-2-3-2-1">Incorrect. This is only the probability of getting exactly 4 GPS collars: <span class="process-math">\(P(Y = 4)\text{.}\)</span>
 </div>
+</li>
+<li data-component="answer" id="_opt_d">
+<div class="para" id="hypergeometric-wildlife-context-4-2-4-1-1"><span class="process-math">\(0.1190\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_d">
+<div class="para" id="hypergeometric-wildlife-context-4-2-4-2-1">Incorrect. This is the probability of getting three or more traditional VHF radio collars.</div>
+</li>
+<li data-component="answer" id="_opt_e">
+<div class="para" id="hypergeometric-wildlife-context-4-2-5-1-1"><span class="process-math">\(0.4752\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_e">
+<div class="para" id="hypergeometric-wildlife-context-4-2-5-2-1">Incorrect. It looks like you’re trying to use the binomial approximation, but the sample is too large relative to the population size for the estimation to be accurate.</div>
 </li>
 </ul>
 </div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.3.b"><a tabindex="-1" href="#hypergeometric-wildlife-context-3" title="Copy heading and permalink for Task 5.7.3.b" aria-label="Copy heading and permalink for Task 5.7.3.b">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.3.b"><a tabindex="-1" href="#hypergeometric-wildlife-context-4" title="Copy heading and permalink for Task 5.7.3.b" aria-label="Copy heading and permalink for Task 5.7.3.b">🔗</a></div>
 </article>
-<article class="task exercise-like" id="hypergeometric-wildlife-context-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="hypergeometric-wildlife-context-4-1-1">Part C: What are the mean (<span class="process-math">\(\mu\)</span>) and standard deviation (<span class="process-math">\(\sigma\)</span>) for <span class="process-math">\(Y\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#hypergeometric-wildlife-context-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
-<li data-component="answer" id="_opt_a" data-correct="">
-<div class="para" id="hypergeometric-wildlife-context-4-2-1-1-1">
-<span class="process-math">\(\mu = 2.4\text{,}\)</span> <span class="process-math">\(\sigma = 0.8000\)</span>
-</div>
-</li>
-<li data-component="feedback" id="_opt_a">
-<div class="para" id="hypergeometric-wildlife-context-4-2-1-2-1">Correct! The mean is calculated as: <span class="process-math">\(\mu = n \left(\frac{K}{N}\right) = 4 \left(\frac{6}{10}\right) = 2.4\text{.}\)</span> The variance is: <span class="process-math">\(\sigma^2 = n \left(\frac{K}{N}\right)\left(\frac{N-K}{N}\right)\left(\frac{N-n}{N-1}\right) = 4(0.6)(0.4)\left(\frac{6}{9}\right) = 0.64\text{.}\)</span> The standard deviation is: <span class="process-math">\(\sigma = \sqrt{0.64} = 0.8000\text{.}\)</span>
-</div>
-</li>
-<li data-component="answer" id="_opt_b">
-<div class="para" id="hypergeometric-wildlife-context-4-2-2-1-1">
-<span class="process-math">\(\mu = 2.4\text{,}\)</span> <span class="process-math">\(\sigma = 0.6400\)</span>
-</div>
-</li>
-<li data-component="feedback" id="_opt_b">
-<div class="para" id="hypergeometric-wildlife-context-4-2-2-2-1">Incorrect. You found the variance (<span class="process-math">\(\sigma^2\)</span>) instead of taking its square root for the standard deviation.</div>
-</li>
-<li data-component="answer" id="_opt_c">
-<div class="para" id="hypergeometric-wildlife-context-4-2-3-1-1">
-<span class="process-math">\(\mu = 2.0\text{,}\)</span> <span class="process-math">\(\sigma = 1.0000\)</span>
-</div>
-</li>
-<li data-component="feedback" id="_opt_c">
-<div class="para" id="hypergeometric-wildlife-context-4-2-3-2-1">Incorrect. Please recheck the formulas using parameters <span class="process-math">\(N=10\text{,}\)</span> <span class="process-math">\(K=6\text{,}\)</span> and <span class="process-math">\(n=4\text{.}\)</span>
-</div>
-</li>
-</ul>
+<article class="task exercise-like" id="hypergeometric-wildlife-context-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"hypergeometric-wildlife-context-5-1-1\">What are the mean  and standard deviation  for <span class=\"process-math\">\\(Y\\text{?}\\)<\/span> Use one decimal place in your answers.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#hypergeometric-wildlife-context-5-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"hypergeometric-wildlife-context-5-1-2\">Expected Cost = <input type=\"text\" id=\"hypergeometric-wildlife-context-mean\" name=\"mean\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#hypergeometric-wildlife-context-5-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"hypergeometric-wildlife-context-5-1-3\">Standard Deviation =   <input type=\"text\" id=\"hypergeometric-wildlife-context-sd\" name=\"sd\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#hypergeometric-wildlife-context-5-1-3\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"mean": 0, "sd": 1},
+"feedbackArray": [[{"number": [2.4,2.4], "feedback": "Correct!"}, {"feedback": "Incorrect."}], [{"number": [0.8,0.8], "feedback": "Correct!"}, {"feedback": "Incorrect."}]]
+}</script></div>
 </div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.3.c"><a tabindex="-1" href="#hypergeometric-wildlife-context-4" title="Copy heading and permalink for Task 5.7.3.c" aria-label="Copy heading and permalink for Task 5.7.3.c">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.3"><a tabindex="-1" href="#hypergeometric-wildlife-context" title="Copy heading and permalink for Exercise 5.7.3" aria-label="Copy heading and permalink for Exercise 5.7.3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.3.c"><a tabindex="-1" href="#hypergeometric-wildlife-context-5" title="Copy heading and permalink for Task 5.7.3.c" aria-label="Copy heading and permalink for Task 5.7.3.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.3: Animal Tracking Collars"><a tabindex="-1" href="#hypergeometric-wildlife-context" title="Copy heading and permalink for Exercise 5.7.3: Animal Tracking Collars" aria-label="Copy heading and permalink for Exercise 5.7.3: Animal Tracking Collars">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-poisson-ecoli-outbreaks"><h3 class="heading">
-<span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Epidemiology Study: E. Coli Dynamics.</span>
+<span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Epidemiology Study: E. Coli.</span>
 </h3>
 <div class="introduction" id="ex-poisson-ecoli-outbreaks-2">
 <div class="para" id="ex-poisson-ecoli-outbreaks-2-1">Increased medical research has focused on tracking severe illnesses caused by the organism <em class="emphasis">Escherichia coli</em> (O157:H7), a bacterium that can trigger intestinal hemorrhages and a critical breakdown of red blood cells. Historical epidemiology data shows that sporadic outbreaks of E.coli have occurred in Colorado at a rate of approximately 2.4 per 100,000 per year.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-poisson-ecoli-outbreaks-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ex-poisson-ecoli-outbreaks-2-2">If this rate has not changed and if 100,000 cases from Colorado are reviewed for this year, what is the probability that 5 cases of E.coli will be observed? Complete the following questions to find the answer:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-poisson-ecoli-outbreaks-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-poisson-ecoli-outbreaks-2-2">If this rate has not changed and if 100,000 cases from Colorado are reviewed for this year, what is the probability that 5 cases of E.coli will be observed? Complete the following questions to find the answer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-poisson-ecoli-outbreaks-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="task-ecoli-rv-definition"><h4 class="heading"><span class="codenumber">(a)</span></h4>
@@ -680,7 +655,7 @@ P(Y \ge 3) = \frac{\binom{6}{3}\binom{4}{1}}{\binom{10}{4}} + \frac{\binom{6}{4}
 <div class="para" id="task-ecoli-rv-definition-1-1">Define a random variable <span class="process-math">\(X\)</span> for this scenario and specify what type of random variable it is.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-ecoli-rv-definition-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
-<ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-ecoli-rv-definition" data-multipleanswers="false">
+<ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-ecoli-rv-definition" data-multipleanswers="false" data-random="">
 <li data-component="answer" id="rs-task-ecoli-rv-definition_opt_a">
 <div class="para" id="task-ecoli-rv-definition-2-1-1-1">
 <span class="process-math">\(X\)</span> represents the number of reviews required until the first E. coli case is found; it is a Geometric random variable.</div>
@@ -693,193 +668,488 @@ P(Y \ge 3) = \frac{\binom{6}{3}\binom{4}{1}}{\binom{10}{4}} + \frac{\binom{6}{4}
 <span class="process-math">\(X\)</span> represents the proportion of infected individuals out of the 100,000 screened; it is a Uniform random variable.</div>
 </li>
 <li data-component="feedback" id="rs-task-ecoli-rv-definition_opt_b">
-<div class="para" id="task-ecoli-rv-definition-2-2-2-1">Incorrect. Uniform random variables model experiments where every discrete outcome has an identical probability weight, or areas where probabilities are flat across an interval.</div>
+<div class="para" id="task-ecoli-rv-definition-2-2-2-1">Incorrect. Uniform random variables model experiments where every discrete outcome has an identical probability, which is not the case here.</div>
 </li>
 <li data-component="answer" id="rs-task-ecoli-rv-definition_opt_c" data-correct="">
 <div class="para" id="task-ecoli-rv-definition-2-3-1-1">
-<span class="process-math">\(X\)</span> represents the exact count of E. coli cases observed in the sample of 100,000 people over the year; it is a Poisson random variable.</div>
+<span class="process-math">\(X\)</span> represents the number of E. coli cases observed over the course of a year for a sample of 100,000 people; it is a Poisson random variable.</div>
 </li>
 <li data-component="feedback" id="rs-task-ecoli-rv-definition_opt_c">
-<div class="para" id="task-ecoli-rv-definition-2-3-2-1">Correct! Because we are tracking the number of occurrences of a rare event within a specified, fixed continuum of space and time (100,000 people over one year) with a known constant average rate, it is a Poisson process.</div>
+<div class="para" id="task-ecoli-rv-definition-2-3-2-1">Correct! Because we are tracking the number of occurrences of a rare, sporadically occurring  event during a continuous interval of time, with a known constant average rate of occurrence, it is a Poisson random variable.</div>
 </li>
 <li data-component="answer" id="rs-task-ecoli-rv-definition_opt_d">
 <div class="para" id="task-ecoli-rv-definition-2-4-1-1">
-<span class="process-math">\(X\)</span> represents whether a single randomly chosen case has an E. coli infection or not; it is a Binomial random variable with <span class="process-math">\(n=1\text{.}\)</span>
-</div>
+<span class="process-math">\(X\)</span> represents whether a single randomly chosen case has an E. coli infection or not; it is a Bernoulli random variable.</div>
 </li>
 <li data-component="feedback" id="rs-task-ecoli-rv-definition_opt_d">
-<div class="para" id="task-ecoli-rv-definition-2-4-2-1">Incorrect. A single binary trial would be a Bernoulli trial, but we are aggregating counts across a vast population group.</div>
+<div class="para" id="task-ecoli-rv-definition-2-4-2-1">Incorrect. A single binary trial would be a Bernoulli trial, but we are aggregating counts across a large group of people.</div>
 </li>
 <li data-component="answer" id="rs-task-ecoli-rv-definition_opt_e">
 <div class="para" id="task-ecoli-rv-definition-2-5-1-1">
-<span class="process-math">\(X\)</span> represents the number of positive E. coli cases out of exactly 5 selected files; it is a Hypergeometric random variable.</div>
+<span class="process-math">\(X\)</span> represents the number of E. coli cases in a sample of 100,000 selected files; it is a Hypergeometric random variable.</div>
 </li>
 <li data-component="feedback" id="rs-task-ecoli-rv-definition_opt_e">
-<div class="para" id="task-ecoli-rv-definition-2-5-2-1">Incorrect. While we are looking for 5 cases in the final step, <span class="process-math">\(Z\)</span> itself must be capable of tracking any count of outbreaks across the entire 100,000-person continuum.</div>
+<div class="para" id="task-ecoli-rv-definition-2-5-2-1">Incorrect. The Hypergeometric distribution requires a fixed and known number of existing "successes" (<span class="process-math">\(A\)</span>) in the total population before sampling begins.</div>
 </li>
 </ul>
 </div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.4.a"><a tabindex="-1" href="#task-ecoli-rv-definition" title="Copy heading and permalink for Task 5.7.4.a" aria-label="Copy heading and permalink for Task 5.7.4.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="task-ecoli-pmf-selection"><h4 class="heading"><span class="codenumber">(b)</span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="task-ecoli-pmf-selection-1-1">Which of the following functions correctly specifies the probability mass function (PMF) for your random variable <span class="process-math">\(X\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-ecoli-pmf-selection-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-ecoli-pmf-selection" data-multipleanswers="false">
-<li data-component="answer" id="rs-task-ecoli-pmf-selection_opt_a" data-correct="">
-<div class="para" id="task-ecoli-pmf-selection-2-1-1-1"><span class="process-math">\(p(x) = \frac{e^{-2.4} \cdot (2.4)^x}{x!}\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-ecoli-pmf-selection_opt_a">
-<div class="para" id="task-ecoli-pmf-selection-2-1-2-1">Correct! The baseline rate is 2.4 per 100,000, and our sample group matches that unit size exactly (100,000 people). Therefore, the expected value parameter is <span class="process-math">\(\lambda = 2.4\text{.}\)</span>
-</div>
-</li>
-<li data-component="answer" id="rs-task-ecoli-pmf-selection_opt_b">
-<div class="para" id="task-ecoli-pmf-selection-2-2-1-1"><span class="process-math">\(p(x) = \binom{100000}{x}(0.000024)^x(0.999976)^{100000-x}\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-ecoli-pmf-selection_opt_b">
-<div class="para" id="task-ecoli-pmf-selection-2-2-2-1">Incorrect. While a Binomial distribution can model vast population sets, evaluating a binomial expansion with an <span class="process-math">\(n\)</span> of 100,000 is mathematically inefficient and outside the scope of utilizing standard Poisson interval parameters directly.</div>
-</li>
-<li data-component="answer" id="rs-task-ecoli-pmf-selection_opt_c">
-<div class="para" id="task-ecoli-pmf-selection-2-3-1-1"><span class="process-math">\(p(x) = \frac{e^{-100000} \cdot (100000)^x}{x!}\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-ecoli-pmf-selection_opt_c">
-<div class="para" id="task-ecoli-pmf-selection-2-3-2-1">Incorrect. You used the size of the population sample (<span class="process-math">\(100,000\)</span>) as the expected arrival rate <span class="process-math">\(\lambda\text{,}\)</span> instead of the actual average number of cases (<span class="process-math">\(2.4\)</span>).</div>
-</li>
-<li data-component="answer" id="rs-task-ecoli-pmf-selection_opt_d">
-<div class="para" id="task-ecoli-pmf-selection-2-4-1-1"><span class="process-math">\(p(X) = (0.000024)(0.999976)^{x-1}\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-ecoli-pmf-selection_opt_d">
-<div class="para" id="task-ecoli-pmf-selection-2-4-2-1">Incorrect. This matches a geometric waiting distribution style rather than a Poisson count distribution function.</div>
-</li>
-<li data-component="answer" id="rs-task-ecoli-pmf-selection_opt_e">
-<div class="para" id="task-ecoli-pmf-selection-2-5-1-1"><span class="process-math">\(p(x) = \frac{e^{-5} \cdot (5)^x}{x!}\)</span></div>
-</li>
-<li data-component="feedback" id="rs-task-ecoli-pmf-selection_opt_e">
-<div class="para" id="task-ecoli-pmf-selection-2-5-2-1">Incorrect. You used the target value of interest (<span class="process-math">\(x=5\)</span> cases) as the expected mean parameter <span class="process-math">\(\lambda\text{.}\)</span> The average rate remains <span class="process-math">\(2.4\text{.}\)</span>
-</div>
-</li>
-</ul>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-ecoli-pmf-selection"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"task-ecoli-pmf-selection-1-1\">According to the given rate of occurrence, <span class=\"process-math\">\\(\\lambda\\text{,}\\)<\/span> we expect to see 2.4 cases of E. coli per 100,000 people per year. What is the variance for this?<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-ecoli-pmf-selection-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-ecoli-pmf-selection-1-2\"><span class=\"process-math\">\\(V(X)=\\)<\/span>  <input type=\"text\" id=\"ex-poisson-ecoli-outbreaks-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-ecoli-pmf-selection-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"blank1": 0},
+"feedbackArray": [[{"number": [2.4,2.4], "feedback": "\n<div class=\"para\" id=\"task-ecoli-pmf-selection-2-1-1-2-1\">Correct! The Poisson random variable has the property that <span class=\"process-math\">\\(E(X)=V(X)=\\lambda\\text{.}\\)<\/span><\/div>"}, {"feedback": "Incorrect."}]]
+}</script></div>
 </div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.4.b"><a tabindex="-1" href="#task-ecoli-pmf-selection" title="Copy heading and permalink for Task 5.7.4.b" aria-label="Copy heading and permalink for Task 5.7.4.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="task-ecoli-calculation"><h4 class="heading"><span class="codenumber">(c)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone">
 <div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-ecoli-calculation"><script type="application/json">{
-"problemHtml": "\n<div class=\"para\" id=\"task-ecoli-calculation-1-1\">Now, calculate the probability that precisely 5 cases of E. coli will be observed. Write your answer as a decimal rounded to 4 decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-ecoli-calculation-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-ecoli-calculation-1-2\"><input type=\"text\" id=\"ex-poisson-ecoli-outbreaks-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-ecoli-calculation-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"problemHtml": "\n<div class=\"para\" id=\"task-ecoli-calculation-1-1\">Now, calculate the probability that precisely 5 cases of E. coli will be observed. Write your answer as a decimal rounded to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-ecoli-calculation-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-ecoli-calculation-1-2\"><input type=\"text\" id=\"ex-poisson-ecoli-outbreaks-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-ecoli-calculation-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
 "solutionHtml": "",
 "blankNames": {"blank1": 0},
-"feedbackArray": [[{"number": [0.0602,0.0602], "feedback": "\n<div class=\"para logical\" id=\"task-ecoli-calculation-2-1-1-2-1\"><div class=\"para\">Yes!  Using the Poisson probability mass function established in Part B with a target of <span class=\"process-math\">\\(z = 5\\)<\/span> and a mean rate of <span class=\"process-math\">\\(\\lambda = 2.4\\text{:}\\)<\/span><\/div><div class=\"displaymath process-math\" id=\"task-ecoli-calculation-2-1-1-2-1-3\">\n\\begin{equation*}\nP(Z = 5) = \\frac{e^{-2.4} \\cdot (2.4)^5}{5!}\n\\end{equation*}\n<\/div><div class=\"para\">Evaluating individual components:<\/div><div class=\"displaymath process-math\" id=\"task-ecoli-calculation-2-1-1-2-1-4\">\n\\begin{align*}\ne^{-2.4} \\amp \\approx 0.090718\\\\\n(2.4)^5 \\amp = 79.62624\\\\\n5! \\amp = 120\n\\end{align*}\n<\/div><div class=\"para\">Combine terms to find the final metric:<\/div><div class=\"displaymath process-math\" id=\"task-ecoli-calculation-2-1-1-2-1-5\">\n\\begin{equation*}\nP(Z = 5) = \\frac{0.090718 \\cdot 79.62624}{120} = \\frac{7.2235}{120} \\approx 0.0602\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
+"feedbackArray": [[{"number": [0.06,0.06], "feedback": "\n<div class=\"para logical\" id=\"task-ecoli-calculation-2-1-1-2-1\"><div class=\"para\">Correct!  Using the Poisson probability distribution function with a rate parameter of <span class=\"process-math\">\\(\\lambda = 2.4\\text{:}\\)<\/span><\/div><div class=\"displaymath process-math\" id=\"task-ecoli-calculation-2-1-1-2-1-2\">\n\\begin{equation*}\nP(Z = 5) = \\frac{e^{-2.4} \\cdot (2.4)^5}{5!} \\approx 0.0602\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
 }</script></div>
 </div></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.7.4.c"><a tabindex="-1" href="#task-ecoli-calculation" title="Copy heading and permalink for Task 5.7.4.c" aria-label="Copy heading and permalink for Task 5.7.4.c">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.4: Epidemiology Study: E. Coli Dynamics"><a tabindex="-1" href="#ex-poisson-ecoli-outbreaks" title="Copy heading and permalink for Exercise 5.7.4: Epidemiology Study: E. Coli Dynamics" aria-label="Copy heading and permalink for Exercise 5.7.4: Epidemiology Study: E. Coli Dynamics">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.4: Epidemiology Study: E. Coli"><a tabindex="-1" href="#ex-poisson-ecoli-outbreaks" title="Copy heading and permalink for Exercise 5.7.4: Epidemiology Study: E. Coli" aria-label="Copy heading and permalink for Exercise 5.7.4: Epidemiology Study: E. Coli">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-medical-treatment-binomial-updated-p"><h3 class="heading">
-<span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Discrete Distributions: Clinical Trial Therapeutic Efficacy.</span>
+<span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Worthless Treatment?</span>
 </h3>
 <div class="introduction" id="ex-medical-treatment-binomial-updated-p-2">
-<div class="para" id="ex-medical-treatment-binomial-updated-p-2-1">Historical epidemiological data demonstrates that <span class="process-math">\(55\%\)</span> of all patients afflicted by a specific chronic inflammatory illness can successfully achieve temporary remission and recover naturally without any clinical intervention.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-medical-treatment-binomial-updated-p-2-1">Historical data demonstrates that <span class="process-math">\(55\%\)</span> of all patients afflicted by a specific inflammatory illness can recover naturally without any clinical intervention.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ex-medical-treatment-binomial-updated-p-2-2">A biomedical research group develops an innovative targeted therapeutic treatment. They randomly select <span class="process-math">\(10\)</span> diagnosed patients and administer the new treatment; <span class="process-math">\(9\)</span> of these patients achieve full clinical remission shortly thereafter. To analyze whether the new therapy provides a statistically significant benefit, assume the baseline hypothesis that the treatment is completely ineffective and worthless.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-medical-treatment-binomial-updated-p-2-2">A biomedical research group develops an innovative targeted therapeutic treatment for this illness. They randomly select <span class="process-math">\(10\)</span> diagnosed patients and administer the new treatment; <span class="process-math">\(9\)</span> of these patients recover shortly thereafter.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-</div>
-<article class="task exercise-like" id="task-trial-rv-type-v2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="task-trial-rv-type-v2-1-1">Let the random variable <span class="process-math">\(Y\)</span> represent the total number of patients who successfully achieve remission out of the 10 selected. Under the assumption that the new treatment is completely ineffective, what type of random variable is <span class="process-math">\(Y\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-trial-rv-type-v2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-medical-treatment-binomial-updated-p-2-3">To analyze whether the new therapy provides a statistically significant benefit, assume the baseline hypothesis that the treatment is completely ineffective and worthless.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
-<ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-trial-rv-type-v2" data-multipleanswers="false" data-random="">
-<li data-component="answer" id="rs-task-trial-rv-type-v2_opt_a" data-correct="">
-<dfn class="terminology">Binomial distribution</dfn>, because there is a fixed number of independent patient observations (<span class="process-math">\(n = 10\)</span>), each trial results in a binary outcome (recovers or fails to recover), and the baseline recovery probability remains constant at <span class="process-math">\(p = 0.55\text{.}\)</span>
-</li>
-<li data-component="feedback" id="rs-task-trial-rv-type-v2_opt_a">
-<div class="para" id="task-trial-rv-type-v2-2-1-2-1">Correct! Because we assume the treatment is worthless, the probability of recovery on each trial stays locked at the natural background rate of <span class="process-math">\(0.55\text{.}\)</span> Since the patient responses behave independently and the total sample size is fixed at <span class="process-math">\(10\text{,}\)</span> this satisfies all criteria for a binomial model.</div>
-</li>
-<li data-component="answer" id="rs-task-trial-rv-type-v2_opt_b">
-<dfn class="terminology">Geometric distribution</dfn>, because we are measuring a sequence of binary recovery outcomes across a group of clinical subjects.</li>
-<li data-component="feedback" id="rs-task-trial-rv-type-v2_opt_b">
-<div class="para" id="task-trial-rv-type-v2-2-2-2-1">Incorrect. A geometric model counts the number of separate trials required to reach the very first success. Here, the number of total trials is pre-fixed at 10, and we are counting the total accumulated successes.</div>
-</li>
-<li data-component="answer" id="rs-task-trial-rv-type-v2_opt_c">
-<dfn class="terminology">Hypergeometric distribution</dfn>, because we are selecting a subset of clinical subjects out of a specific regional medical facility pool.</li>
-<li data-component="feedback" id="rs-task-trial-rv-type-v2_opt_c">
-<div class="para" id="task-trial-rv-type-v2-2-3-2-1">Incorrect. Hypergeometric distributions apply when sampling is conducted <dfn class="terminology">without replacement</dfn> from a small, finite total population, causing probabilities to shift on each draw. The problem specifies a random selection from an overall large background patient environment.</div>
-</li>
-<li data-component="answer" id="rs-task-trial-rv-type-v2_opt_d">
-<dfn class="terminology">Poisson distribution</dfn>, because we are counting patient recoveries that occur over a fixed window of clinical observation time.</li>
-<li data-component="feedback" id="rs-task-trial-rv-type-v2_opt_d">
-<div class="para" id="task-trial-rv-type-v2-2-4-2-1">Incorrect. While time is mentioned conceptually, the mathematical support is explicitly a count of successes across a finite, bounded pool of 10 individual patient subjects.</div>
-</li>
-</ul>
-</div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.a"><a tabindex="-1" href="#task-trial-rv-type-v2" title="Copy heading and permalink for Task 5.7.5.a" aria-label="Copy heading and permalink for Task 5.7.5.a">🔗</a></div>
-</article>
-<article class="task exercise-like" id="task-trial-prob-at-least-nine-v2"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<article class="task exercise-like" id="task-trial-prob-at-least-nine-v2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone">
 <div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-trial-prob-at-least-nine-v2"><script type="application/json">{
-"problemHtml": "\n<div class=\"para\" id=\"task-trial-prob-at-least-nine-v2-1-1\">Under the assumption that the new treatment is completely ineffective, compute the exact probability that at least <span class=\"process-math\">\\(9\\)<\/span> of the ten patients successfully achieve remission. Enter your answer as a decimal rounded to four decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-prob-at-least-nine-v2-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-trial-prob-at-least-nine-v2-1-2\"><input type=\"text\" id=\"ex-medical-treatment-binomial-updated-p-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-prob-at-least-nine-v2-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"problemHtml": "\n<div class=\"para\" id=\"task-trial-prob-at-least-nine-v2-1-1\">Under the assumption that the new treatment is worthless, compute the probability that at least <span class=\"process-math\">\\(9\\)<\/span> of the ten patients will successfully recover. Enter your answer as a decimal rounded to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-prob-at-least-nine-v2-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-trial-prob-at-least-nine-v2-1-2\"><input type=\"text\" id=\"ex-medical-treatment-binomial-updated-p-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-prob-at-least-nine-v2-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
 "solutionHtml": "",
 "blankNames": {"blank1": 0},
-"feedbackArray": [[{"number": [0.0233,0.0233], "feedback": "\n<div class=\"para\" id=\"task-trial-prob-at-least-nine-v2-2-1-1-2-1\">Correct! Four out of 8 outcomes in the sample space involve the second child being female.<\/div>"}, {"feedback": "Incorrect."}]]
+"feedbackArray": [[{"number": [0.023,0.023], "feedback": "\n<div class=\"para logical\" id=\"task-trial-prob-at-least-nine-v2-2-1-1-2-1\"><div class=\"para\">Correct! Using the binomial probability distribution function with <span class=\"process-math\">\\(n=10\\)<\/span> and <span class=\"process-math\">\\(p=0.55\\text{,}\\)<\/span> we have:<\/div><div class=\"displaymath process-math\" id=\"task-trial-prob-at-least-nine-v2-2-1-1-2-1-3\">\n\\begin{equation*}\nP(Y = 9) = \\binom{10}{9} (0.55)^9 (0.45)^1   \\approx 0.02072\n\\end{equation*}\n<\/div><div class=\"displaymath process-math\" id=\"task-trial-prob-at-least-nine-v2-2-1-1-2-1-4\">\n\\begin{equation*}\nP(Y = 10) = \\binom{10}{10} (0.55)^{10} (0.45)^0  \\approx 0.00253\n\\end{equation*}\n<\/div><div class=\"para\">Summing these individual probabilities yields:<\/div><div class=\"displaymath process-math\" id=\"task-trial-prob-at-least-nine-v2-2-1-1-2-1-5\">\n\\begin{equation*}\nP(Y \\ge 9) = 0.02072 + 0.00253 = 0.02325\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
 }</script></div>
 </div></div>
-<div class="solutions">
-<details id="task-trial-prob-at-least-nine-v2-3" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="hint solution-like knowl__content">
-<div class="para" id="task-trial-prob-at-least-nine-v2-3-1">To find the probability of at least 9, calculate the sum of the two mutually exclusive target cases: <span class="process-math">\(P(Y \ge 9) = P(Y = 9) + P(Y = 10)\text{.}\)</span> Apply the binomial formula <span class="process-math">\(\binom{n}{y}p^y(1-p)^{n-y}\)</span> using <span class="process-math">\(n = 10\)</span> and <span class="process-math">\(p = 0.55\)</span> for both values.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-trial-prob-at-least-nine-v2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 5.7.5.b.1"><a tabindex="-1" href="#task-trial-prob-at-least-nine-v2-3" title="Copy heading and permalink for Hint 5.7.5.b.1" aria-label="Copy heading and permalink for Hint 5.7.5.b.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.b"><a tabindex="-1" href="#task-trial-prob-at-least-nine-v2" title="Copy heading and permalink for Task 5.7.5.b" aria-label="Copy heading and permalink for Task 5.7.5.b">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.a"><a tabindex="-1" href="#task-trial-prob-at-least-nine-v2" title="Copy heading and permalink for Task 5.7.5.a" aria-label="Copy heading and permalink for Task 5.7.5.a">🔗</a></div>
 </article>
-<article class="task exercise-like" id="task-trial-expectation-v2"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<article class="task exercise-like" id="task-trial-expectation-v2"><h4 class="heading"><span class="codenumber">(b)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone">
 <div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-task-trial-expectation-v2"><script type="application/json">{
-"problemHtml": "\n<div class=\"para\" id=\"task-trial-expectation-v2-1-1\">If the therapeutic treatment is absolutely ineffective, how many of the 10 selected patients would you expect to achieve remission naturally? Enter your answer as a decimal value.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-expectation-v2-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-trial-expectation-v2-1-2\"><input type=\"text\" id=\"ex-medical-treatment-binomial-updated-p-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-expectation-v2-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"problemHtml": "\n<div class=\"para\" id=\"task-trial-expectation-v2-1-1\">Still assuming that the new treatment is worthless, how many of the 10  patients would you expect to recover naturally? Enter your answer as a decimal value.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-expectation-v2-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"task-trial-expectation-v2-1-2\"><input type=\"text\" id=\"ex-medical-treatment-binomial-updated-p-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#task-trial-expectation-v2-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
 "solutionHtml": "",
 "blankNames": {"blank1": 0},
-"feedbackArray": [[{"number": [5.5,5.5], "feedback": "\n<div class=\"para logical\" id=\"task-trial-expectation-v2-2-1-1-2-1\"><div class=\"para\">Yes! Using the mean formula for a binomial random variable where <span class=\"process-math\">\\(n = 10\\)<\/span> and <span class=\"process-math\">\\(p = 0.55\\text{:}\\)<\/span><\/div><div class=\"displaymath process-math\" id=\"task-trial-expectation-v2-2-1-1-2-1-3\">\n\\begin{equation*}\nE(Y) = n \\cdot p = 10 \\times 0.55 = 5.5\n\\end{equation*}\n<\/div><div class=\"para\">We would expect an average of <span class=\"process-math\">\\(5.5\\)<\/span> patients to achieve remission on their own.<\/div><\/div>"}, {"feedback": "Incorrect."}]]
+"feedbackArray": [[{"number": [5.5,5.5], "feedback": "\n<div class=\"para logical\" id=\"task-trial-expectation-v2-2-1-1-2-1\"><div class=\"para\">Correct! Using the expected value formula for a binomial random variable, we get:<\/div><div class=\"displaymath process-math\" id=\"task-trial-expectation-v2-2-1-1-2-1-1\">\n\\begin{equation*}\nE(Y) = n \\cdot p = 10 \\times 0.55 = 5.5\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
 }</script></div>
 </div></div>
-<div class="solutions">
-<details id="task-trial-expectation-v2-3" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="hint solution-like knowl__content">
-<div class="para" id="task-trial-expectation-v2-3-1">The expected value (mean) of a binomial distribution simplifies down directly to the product formula: <span class="process-math">\(E(Y) = n \cdot p\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-trial-expectation-v2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 5.7.5.c.1"><a tabindex="-1" href="#task-trial-expectation-v2-3" title="Copy heading and permalink for Hint 5.7.5.c.1" aria-label="Copy heading and permalink for Hint 5.7.5.c.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.c"><a tabindex="-1" href="#task-trial-expectation-v2" title="Copy heading and permalink for Task 5.7.5.c" aria-label="Copy heading and permalink for Task 5.7.5.c">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.b"><a tabindex="-1" href="#task-trial-expectation-v2" title="Copy heading and permalink for Task 5.7.5.b" aria-label="Copy heading and permalink for Task 5.7.5.b">🔗</a></div>
 </article>
-<article class="task exercise-like" id="task-trial-statistical-conclusion-v2"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<article class="task exercise-like" id="task-trial-statistical-conclusion-v2"><h4 class="heading"><span class="codenumber">(c)</span></h4>
 <div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
 <div class="exercise-statement">
-<div class="para" id="task-trial-statistical-conclusion-v2-1-1">Based on your calculations for the expectation and tail probability, do you think it is reasonable to conclude that the new medical treatment is actually ineffective, or is that baseline assumption likely incorrect?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-trial-statistical-conclusion-v2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="task-trial-statistical-conclusion-v2-1-1">Based on your answers to parts (a) and (b), do you think it is reasonable to conclude that the new medical treatment is actually ineffective or worthless, or is that baseline assumption likely incorrect?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-trial-statistical-conclusion-v2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="task-trial-statistical-conclusion-v2-1-2">The baseline assumption that the treatment is worthless is...<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-trial-statistical-conclusion-v2-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <ul data-component="multiplechoice" class="exercise-interactives" id="rs-task-trial-statistical-conclusion-v2" data-multipleanswers="false" data-random="">
-<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_a" data-correct="">The baseline assumption that the treatment is ineffective is likely incorrect. Observing 9 patient recoveries is higher than the natural expected average of 5.5, and the probability of getting 9 or more recoveries completely by chance is low (<span class="process-math">\(P \approx 0.0233\)</span>), indicating the therapy is highly likely to be genuinely effective.</li>
+<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_a" data-correct="">...likely incorrect. Observing 9 patient recoveries is higher than the expected number of 5.5, and the probability of getting 9 or more recoveries completely by chance is low (<span class="process-math">\(P \approx 0.023\)</span>), indicating the therapy is highly likely to be genuinely effective.</li>
 <li data-component="feedback" id="rs-task-trial-statistical-conclusion-v2_opt_a">
-<div class="para" id="task-trial-statistical-conclusion-v2-2-1-2-1">Correct! This aligns with standard alpha significance testing thresholds (typically <span class="process-math">\(\alpha = 0.05\)</span>). Because a tail probability of <span class="process-math">\(2.33\%\)</span> falls below the <span class="process-math">\(5\%\)</span> significance benchmark, researchers would reject the baseline hypothesis and determine that the new treatment provides a statistically significant improvement over natural background recovery rates.</div>
+<div class="para" id="task-trial-statistical-conclusion-v2-2-1-2-1">Correct! This aligns with standard hypothesis testing practices. Because the "tail probability" of <span class="process-math">\(2.33\%\)</span> falls below the <span class="process-math">\(5\%\)</span> significance benchmark, researchers would reject the baseline hypothesis and determine that the new treatment provides a statistically significant improvement over natural background recovery rates.</div>
 </li>
-<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_b">The baseline assumption that the treatment is ineffective is correct. Since the tail probability of <span class="process-math">\(0.0233\)</span> is greater than zero, it remains entirely possible that this surge in patient recoveries was an ordinary random fluctuation.</li>
+<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_b">...correct. Since the probability of <span class="process-math">\(0.0233\)</span> is greater than zero, it remains entirely possible that this surge in patient recoveries was an ordinary random fluctuation.</li>
 <li data-component="feedback" id="rs-task-trial-statistical-conclusion-v2_opt_b">
-<div class="para" id="task-trial-statistical-conclusion-v2-2-2-2-1">Incorrect. While it is not physically impossible to get 9 or 10 recoveries by pure luck, landing below the conventional <span class="process-math">\(5\%\)</span> threshold gives enough mathematical confidence to support efficacy in medical research.</div>
+<div class="para" id="task-trial-statistical-conclusion-v2-2-2-2-1">Incorrect. While it is not impossible to get 9 or 10 recoveries by pure luck, it is very unlikely. Since the probability lands below the conventional <span class="process-math">\(5\%\)</span> significance level for hypothesis testing. It provides enough mathematical evidence to support the idea that the new treatment is an improvement over natural recovery.</div>
 </li>
-<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_c">The baseline assumption is correct, because an expected value of 5.5 naturally rounds up to 6, and an observation of 9 is close enough to 6 to be ignored as background variance.</li>
+<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_c">...correct, because an expected value of 5.5 naturally rounds up to 6, and an observation of 9 is close enough to 6 to be ignored as background variance.</li>
 <li data-component="feedback" id="rs-task-trial-statistical-conclusion-v2_opt_c">
-<li data-component="answer" id="rs-task-trial-statistical-conclusion-v2_opt_d">
-<div class="para" id="task-trial-statistical-conclusion-v2-2-4-1-1">Incorrect. A difference of several patients out of a small group of 10 creates an entirely distinct distribution profile, moving far beyond ordinary background variance limits.</div>
+<div class="para" id="task-trial-statistical-conclusion-v2-2-3-2-1">Incorrect. A difference of several patients out of a small group of 10 creates an entirely distinct distribution profile, moving far beyond ordinary background variance limits.</div>
 </li>
-<li data-component="feedback" id="rs-task-trial-statistical-conclusion-v2_opt_d">
 </ul>
 </div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.d"><a tabindex="-1" href="#task-trial-statistical-conclusion-v2" title="Copy heading and permalink for Task 5.7.5.d" aria-label="Copy heading and permalink for Task 5.7.5.d">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.5: Discrete Distributions: Clinical Trial Therapeutic Efficacy"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p" title="Copy heading and permalink for Exercise 5.7.5: Discrete Distributions: Clinical Trial Therapeutic Efficacy" aria-label="Copy heading and permalink for Exercise 5.7.5: Discrete Distributions: Clinical Trial Therapeutic Efficacy">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.5.c"><a tabindex="-1" href="#task-trial-statistical-conclusion-v2" title="Copy heading and permalink for Task 5.7.5.c" aria-label="Copy heading and permalink for Task 5.7.5.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.5: Worthless Treatment?"><a tabindex="-1" href="#ex-medical-treatment-binomial-updated-p" title="Copy heading and permalink for Exercise 5.7.5: Worthless Treatment?" aria-label="Copy heading and permalink for Exercise 5.7.5: Worthless Treatment?">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-geometric-survey-honesty"><h3 class="heading">
+<span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Cybersecurity Compliance Survey.</span>
+</h3>
+<div class="introduction" id="ex-geometric-survey-honesty-2">
+<div class="para" id="ex-geometric-survey-honesty-2-1">In responding to an anonymous workplace survey on a sensitive compliance topic (such as “Have you ever bypassed company cybersecurity protocols to save time?”), many employees prefer not to answer in the affirmative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-geometric-survey-honesty-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-geometric-survey-honesty-2-2">Suppose that 80% of employees have never bypassed the protocols, and all of those individuals will truthfully answer “no.” The remaining 20% of employees have bypassed the protocols, and 70% of those individuals will lie and answer “no.”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-geometric-survey-honesty-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-geometric-survey-honesty-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="ex-geometric-survey-honesty-3-1-1">Assuming respondents are selected independently and at random, what is the probability that four employees will say “no” before you find an affirmative response?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-geometric-survey-honesty-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false" data-random="">
+<li data-component="answer" id="_opt_a" data-correct="">
+<div class="para" id="ex-geometric-survey-honesty-3-2-1-1-1"><span class="process-math">\(0.0468\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<div class="para" id="ex-geometric-survey-honesty-3-2-1-2-1">Correct! The probability of a “no” response is <span class="process-math">\((0.8)(1)+(0.20)(0.70) = 0.94\text{,}\)</span> which means the probability of an affirmative response (a  “yes”) is <span class="process-math">\(1 - 0.94 = 0.06\text{.}\)</span>
+</div> 
+<div class="para" id="ex-geometric-survey-honesty-3-2-1-2-2">Using the geometric distribution, the probability is: <span class="process-math">\((0.94)^4(0.06) \approx 0.0468\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="_opt_b">
+<div class="para" id="ex-geometric-survey-honesty-3-2-2-1-1"><span class="process-math">\(0.0498\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_b">
+<div class="para" id="ex-geometric-survey-honesty-3-2-2-2-1">Not quite. This calculation uses <span class="process-math">\((0.94)^3(0.06)\text{,}\)</span> which finds the probability that the <em class="emphasis">fourth</em> person responds “yes” (meaning only three people said “no” beforehand).</div>
+</li>
+<li data-component="answer" id="_opt_c">
+<div class="para" id="ex-geometric-survey-honesty-3-2-3-1-1"><span class="process-math">\(0.0573\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_c">
+<div class="para" id="ex-geometric-survey-honesty-3-2-3-2-1">Check how you calculated the probability of an affirmative response. If 70% of the 20% who bypassed protocols lie, then only 30% of that group will truthfully say “yes,” giving <span class="process-math">\(p = (0.20)(0.30) = 0.06\)</span> rather than <span class="process-math">\(0.14\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="_opt_d">
+<div class="para" id="ex-geometric-survey-honesty-3-2-4-1-1"><span class="process-math">\(0.0819\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_d">
+<div class="para" id="ex-geometric-survey-honesty-3-2-4-2-1">Not quite. This uses <span class="process-math">\(p = 0.20\)</span> as the probability of a “yes” response, which ignores the fact that 70% of those who bypassed the protocols will lie and say “no.”</div>
+</li>
+<li data-component="answer" id="_opt_e">
+<div class="para" id="ex-geometric-survey-honesty-3-2-5-1-1"><span class="process-math">\(0.7807\)</span></div>
+</li>
+<li data-component="feedback" id="_opt_e">
+<div class="para" id="ex-geometric-survey-honesty-3-2-5-2-1">This value, <span class="process-math">\((0.94)^4\text{,}\)</span> is the probability that the first four respondents all say “no,” without requiring the fifth respondent to say “yes.”</div>
+</li>
+</ul>
+</div></div>
+<div class="solutions">
+<details id="ex-geometric-survey-honesty-3-3" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<div class="para" id="ex-geometric-survey-honesty-3-3-1">Use a tree diagram and the Law of Total Probability to find the overall probability that a randomly chosen employee answers “no”.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-geometric-survey-honesty-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 5.7.6.a.1"><a tabindex="-1" href="#ex-geometric-survey-honesty-3-3" title="Copy heading and permalink for Hint 5.7.6.a.1" aria-label="Copy heading and permalink for Hint 5.7.6.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.6.a"><a tabindex="-1" href="#ex-geometric-survey-honesty-3" title="Copy heading and permalink for Task 5.7.6.a" aria-label="Copy heading and permalink for Task 5.7.6.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-geometric-survey-honesty-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="ex-geometric-survey-honesty-b-1-1">On average, how many employees must be surveyed in total to obtain the first affirmative response?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-geometric-survey-honesty-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" id="rs-ex-geometric-survey-honesty-b" data-multipleanswers="false" data-random="">
+<li data-component="answer" id="rs-ex-geometric-survey-honesty-b_opt_a" data-correct="">
+<div class="para" id="ex-geometric-survey-honesty-b-2-1-1-1"><span class="process-math">\(16.67\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-geometric-survey-honesty-b_opt_a">
+<div class="para" id="ex-geometric-survey-honesty-b-2-1-2-1">Correct! With <span class="process-math">\(p = 0.06\text{,}\)</span> the expected total number of people surveyed  will be <span class="process-math">\(E(X) = \frac{1 }{p} = \frac{1}{0.06} \approx 16.67\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-geometric-survey-honesty-b_opt_b">
+<div class="para" id="ex-geometric-survey-honesty-b-2-2-1-1"><span class="process-math">\(15.67\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-geometric-survey-honesty-b_opt_b">
+<div class="para" id="ex-geometric-survey-honesty-b-2-2-2-1">Almost! This is the expected number of “no” responses <em class="emphasis">before</em> the first affirmative answer. Remember to include the respondent who gives the affirmative answer in your total count.</div>
+</li>
+<li data-component="answer" id="rs-ex-geometric-survey-honesty-b_opt_c">
+<div class="para" id="ex-geometric-survey-honesty-b-2-3-1-1"><span class="process-math">\(5.00\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-geometric-survey-honesty-b_opt_c">
+<div class="para" id="ex-geometric-survey-honesty-b-2-3-2-1">Not quite. This uses <span class="process-math">\(p = 0.20\)</span> (the true proportion of employees who bypassed protocols) rather than <span class="process-math">\(p = 0.06\)</span> (the proportion who will actually answer “yes”).</div>
+</li>
+<li data-component="answer" id="rs-ex-geometric-survey-honesty-b_opt_d">
+<div class="para" id="ex-geometric-survey-honesty-b-2-4-1-1"><span class="process-math">\(7.14\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-geometric-survey-honesty-b_opt_d">
+<div class="para" id="ex-geometric-survey-honesty-b-2-4-2-1">Check your value of <span class="process-math">\(p\text{.}\)</span> This calculation uses <span class="process-math">\(p = 0.14\text{,}\)</span> which is the proportion of employees who bypassed protocols and <em class="emphasis">lied</em>, rather than those who told the truth.</div>
+</li>
+<li data-component="answer" id="rs-ex-geometric-survey-honesty-b_opt_e">
+<div class="para" id="ex-geometric-survey-honesty-b-2-5-1-1"><span class="process-math">\(1.06\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-geometric-survey-honesty-b_opt_e">
+<div class="para" id="ex-geometric-survey-honesty-b-2-5-2-1">Check your value of <span class="process-math">\(p\text{.}\)</span> This calculation uses <span class="process-math">\(p = 0.94\text{,}\)</span> which is the proportion of employees who answer “no”, instead of “yes”.</div>
+</li>
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.6.b"><a tabindex="-1" href="#ex-geometric-survey-honesty-b" title="Copy heading and permalink for Task 5.7.6.b" aria-label="Copy heading and permalink for Task 5.7.6.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.6: Cybersecurity Compliance Survey"><a tabindex="-1" href="#ex-geometric-survey-honesty" title="Copy heading and permalink for Exercise 5.7.6: Cybersecurity Compliance Survey" aria-label="Copy heading and permalink for Exercise 5.7.6: Cybersecurity Compliance Survey">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-poisson-rocky-mountain-seedlings"><h3 class="heading">
+<span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Forest Regeneration.</span>
+</h3>
+<div class="introduction" id="ex-poisson-rocky-mountain-seedlings-2">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-2-1">Following wildfire, the heat opens the serotinous cones of lodgepole pines, releasing seeds across large montane slopes at a mean density of approximately three seedlings per square yard. Assume that seedlings establish randomly and independently across the slope.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-poisson-rocky-mountain-seedlings-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-poisson-rocky-mountain-seedlings-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-1-1">A forest ecologist randomly locates a <span class="process-math">\(1\text{-square yard}\)</span> sampling quadrat on the slope. What is the probability that there are exactly four seedlings inside this quadrat?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-poisson-rocky-mountain-seedlings-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" id="rs-ex-poisson-rocky-mountain-seedlings-a" data-multipleanswers="false" data-random="">
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_a" data-correct="">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-1-1-1"><span class="process-math">\(0.1680\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_a">
+<div class="para logical" id="ex-poisson-rocky-mountain-seedlings-a-2-1-2-1">
+<div class="para">Correct! Using the probability distribution function for a Poisson random variable with <span class="process-math">\(\lambda=3\text{,}\)</span> the probability of observing four seedlings is</div>
+<div class="displaymath process-math" id="ex-poisson-rocky-mountain-seedlings-a-2-1-2-1-2">
+\begin{equation*}
+P(Z = 4) = \frac{e^{-3} \cdot 3^4}{4!} = \approx 0.1680\text{.}
+\end{equation*}
+</div>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_b">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-2-1-1"><span class="process-math">\(0.8153\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_b">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-2-2-1">Incorrect. This is the cumulative probability <span class="process-math">\(P(Z \le 4)\)</span> (four or fewer seedlings), rather than the probability of observing <em class="emphasis">exactly</em> four seedlings.</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_c">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-3-1-1"><span class="process-math">\(0.1954\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_c">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-3-2-1">Incorrect. Check your parameters. This calculation swaps <span class="process-math">\(\lambda\)</span> and <span class="process-math">\(z\text{!}\)</span>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_d">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-4-1-1"><span class="process-math">\(0.1494\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_d">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-4-2-1">Incorrect. This is the probability of finding one seedling, instead of four.</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_e">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-5-1-1"><span class="process-math">\(0.3528\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-a_opt_e">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-a-2-5-2-1">Incorrect. This is the probability there are at least four seedlings, <span class="process-math">\(P(X \ge 4)\text{,}\)</span> rather than <span class="process-math">\(P(X = 4)\text{.}\)</span>
+</div>
+</li>
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.7.a"><a tabindex="-1" href="#ex-poisson-rocky-mountain-seedlings-a" title="Copy heading and permalink for Task 5.7.7.a" aria-label="Copy heading and permalink for Task 5.7.7.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-poisson-rocky-mountain-seedlings-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-1-1">The ecologist places three, independent, non-overlapping <span class="process-math">\(1\text{-square yard}\)</span> sampling quadrats across the slope.  What is the probability that  these three quadrats contain less than three seedlings in total?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-poisson-rocky-mountain-seedlings-b-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" id="rs-ex-poisson-rocky-mountain-seedlings-b" data-multipleanswers="false" data-random="">
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_a" data-correct="">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-1-1-1"><span class="process-math">\(0.0062\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_a">
+<div class="para logical" id="ex-poisson-rocky-mountain-seedlings-b-2-1-2-1">
+<div class="para">Correct! The rate for three square yards is <span class="process-math">\(\lambda=3\times 3=9\text{,}\)</span> so the probability that three square yards will have 0, 1, or 2 seedlings will be:</div>
+<div class="displaymath process-math" id="ex-poisson-rocky-mountain-seedlings-b-2-1-2-1-2">
+\begin{equation*}
+P(Z\lt 3) = \frac{e^{-9} 9^0}{0!} + \frac{e^{-9} 9^1}{1!} + \frac{e^{-9} 9^2}{2!}
+\end{equation*}
+</div>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_b">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-2-1-1"><span class="process-math">\(0.0212\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_b">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-2-2-1">Not quite. This is the probability that there are at most three seedlings, instead of strictly less than 3.</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_c">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-3-1-1"><span class="process-math">\(0.4232\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_c">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-3-2-1">Incorrect. This is the probability that there are less than three seedlings in a single quadrat, but we are looking at the total seedling in three quadrats for this problem.</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_d">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-4-1-1"><span class="process-math">\(0.0758\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_d">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-4-2-1">Incorrect. This is the probability that each quadrat has less than three seedlings, rather than there being less than three in total.</div>
+</li>
+<li data-component="answer" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_e">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-5-1-1"><span class="process-math">\(0.0150\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-poisson-rocky-mountain-seedlings-b_opt_e">
+<div class="para" id="ex-poisson-rocky-mountain-seedlings-b-2-5-2-1">Incorrect. This is the probability of there being exactly three seedlings, instead of less than three.</div>
+</li>
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.7.b"><a tabindex="-1" href="#ex-poisson-rocky-mountain-seedlings-b" title="Copy heading and permalink for Task 5.7.7.b" aria-label="Copy heading and permalink for Task 5.7.7.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.7: Forest Regeneration"><a tabindex="-1" href="#ex-poisson-rocky-mountain-seedlings" title="Copy heading and permalink for Exercise 5.7.7: Forest Regeneration" aria-label="Copy heading and permalink for Exercise 5.7.7: Forest Regeneration">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-hypergeometric-rubber-ducks"><h3 class="heading">
+<span class="codenumber">8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Surprise Rubber Ducks.</span>
+</h3>
+<div class="introduction" id="ex-hypergeometric-rubber-ducks-2">
+<div class="para" id="ex-hypergeometric-rubber-ducks-2-1">A quirky soap maker hides miniature squeaky rubber ducks inside a few bath bombs in every batch of <span class="process-math">\(12\text{.}\)</span> Before packaging the batch, a quality-control inspector randomly grabs <span class="process-math">\(3\)</span> bath bombs to test in a giant tub.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hypergeometric-rubber-ducks-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-hypergeometric-rubber-ducks-2-2">Suppose that the probability that exactly one of the tested bath bombs contains a rubber duck is twice the probability that none of the tested bath bombs contain a rubber duck.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hypergeometric-rubber-ducks-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-hypergeometric-rubber-ducks-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-1-1">How many of the <span class="process-math">\(12\)</span> bath bombs in the batch have rubber ducks hidden inside?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-hypergeometric-rubber-ducks-a-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" id="rs-ex-hypergeometric-rubber-ducks-a" data-multipleanswers="false" data-random="">
+<li data-component="answer" id="rs-ex-hypergeometric-rubber-ducks-a_opt_a" data-correct="">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-1-1-1"><span class="process-math">\(4\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-hypergeometric-rubber-ducks-a_opt_a">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-1-2-1">Correct!  Let <span class="process-math">\(A\)</span> denote the total number of bath bombs containing rubber ducks out of <span class="process-math">\(A+B = 12\)</span> (so <span class="process-math">\(B=12-A\)</span>), and let <span class="process-math">\(X\)</span> be the number of ducks discovered among the <span class="process-math">\(n = 3\)</span> tested bath bombs. Then <span class="process-math">\(X\)</span> is Hypergeometric.</div> 
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-1-2-2">Setting <span class="process-math">\(P(X = 1) = 2P(X = 0)\)</span> gives:</div> 
+<div class="para logical" id="ex-hypergeometric-rubber-ducks-a-2-1-2-3"><div class="displaymath process-math" id="ex-hypergeometric-rubber-ducks-a-2-1-2-3-1">
+\begin{equation*}
+\frac{\binom{A}{1}\binom{12-A}{2}}{\binom{12}{3}} = 2 \cdot \frac{\binom{A}{0}\binom{12-A}{3}}{\binom{12}{3}}\text{.}
+\end{equation*}
+</div></div> 
+<div class="para logical" id="ex-hypergeometric-rubber-ducks-a-2-1-2-4">
+<div class="para">Canceling the denominators and simplifying the numerators yields:</div>
+<div class="displaymath process-math" id="ex-hypergeometric-rubber-ducks-a-2-1-2-4-1">
+\begin{equation*}
+A \cdot \frac{(12 - A)!}{2!(10-A)!} = 2 \cdot \frac{(12 - A)!}{3!(9-A)!}.
+\end{equation*}
+</div>
+</div> 
+<div class="para logical" id="ex-hypergeometric-rubber-ducks-a-2-1-2-5">
+<div class="para">Then,</div>
+<div class="displaymath process-math" id="ex-hypergeometric-rubber-ducks-a-2-1-2-5-1">
+\begin{equation*}
+\frac{A}{2} = \frac{10 - A}{3}.
+\end{equation*}
+</div>
+</div> 
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-1-2-6">Therefore, <span class="process-math">\(A = 4\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-hypergeometric-rubber-ducks-a_opt_b">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-2-1-1"><span class="process-math">\(8\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-hypergeometric-rubber-ducks-a_opt_b">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-2-2-1">Incorrect. <span class="process-math">\(B=8\)</span> is the number of <em class="emphasis">duck-free</em> bath bombs. Check which variable you solved for in your equation.</div>
+</li>
+<li data-component="answer" id="rs-ex-hypergeometric-rubber-ducks-a_opt_c">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-3-1-1"><span class="process-math">\(6\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-hypergeometric-rubber-ducks-a_opt_c">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-3-2-1">Incorrect! If <span class="process-math">\(A = 6\text{,}\)</span> then there are <span class="process-math">\(6\)</span> bath bombs with ducks and <span class="process-math">\(6\)</span> without, which makes <span class="process-math">\(P(X = 1) \neq 2P(X = 0)\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-hypergeometric-rubber-ducks-a_opt_d">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-4-1-1"><span class="process-math">\(3\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-hypergeometric-rubber-ducks-a_opt_d">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-4-2-1">Incorrect. Check your formula for expanding <span class="process-math">\(\binom{12 - A}{2}\)</span> and <span class="process-math">\(\binom{12 - A}{3}\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-hypergeometric-rubber-ducks-a_opt_e">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-5-1-1"><span class="process-math">\(2\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-hypergeometric-rubber-ducks-a_opt_e">
+<div class="para" id="ex-hypergeometric-rubber-ducks-a-2-5-2-1">Incorrect! If <span class="process-math">\(A =2\text{,}\)</span> then there are <span class="process-math">\(2\)</span> bath bombs with ducks and <span class="process-math">\(10\)</span> without, which makes <span class="process-math">\(P(X = 1) \neq 2P(X = 0)\text{.}\)</span>
+</div>
+</li>
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.8.a"><a tabindex="-1" href="#ex-hypergeometric-rubber-ducks-a" title="Copy heading and permalink for Task 5.7.8.a" aria-label="Copy heading and permalink for Task 5.7.8.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-hypergeometric-rubber-ducks-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-ex-hypergeometric-rubber-ducks-b"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"ex-hypergeometric-rubber-ducks-b-1-1\">What is the probability that exactly <span class=\"process-math\">\\(2\\)<\/span> of the <span class=\"process-math\">\\(3\\)<\/span> tested bath bombs contain rubber ducks? Write your answer as a decimal rounded to three decimal places.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#ex-hypergeometric-rubber-ducks-b-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"ex-hypergeometric-rubber-ducks-b-1-2\"><input type=\"text\" id=\"ex-hypergeometric-rubber-ducks-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#ex-hypergeometric-rubber-ducks-b-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"blank1": 0},
+"feedbackArray": [[{"number": [0.218,0.218], "feedback": "\n<div class=\"para logical\" id=\"ex-hypergeometric-rubber-ducks-b-2-1-1-2-1\"><div class=\"para\">Correct! The probability that a random sample of <span class=\"process-math\">\\(n = 3\\)<\/span> tested bath bombs contains <span class=\"process-math\">\\(2\\)<\/span> rubber ducks is:<\/div><div class=\"displaymath process-math\" id=\"ex-hypergeometric-rubber-ducks-b-2-1-1-2-1-3\">\n\\begin{equation*}\nP(X = 2) = \\frac{\\binom{4}{2}\\binom{8}{1}}{\\binom{12}{3}} \\approx 0.2182.\n\\end{equation*}\n<\/div><\/div>"}, {"feedback": "Incorrect."}]]
+}</script></div>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.8.b"><a tabindex="-1" href="#ex-hypergeometric-rubber-ducks-b" title="Copy heading and permalink for Task 5.7.8.b" aria-label="Copy heading and permalink for Task 5.7.8.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.8: Surprise Rubber Ducks"><a tabindex="-1" href="#ex-hypergeometric-rubber-ducks" title="Copy heading and permalink for Exercise 5.7.8: Surprise Rubber Ducks" aria-label="Copy heading and permalink for Exercise 5.7.8: Surprise Rubber Ducks">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ex-binomial-expectation-health-wellness"><h3 class="heading">
+<span class="codenumber">9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Wellness Incentives.</span>
+</h3>
+<div class="introduction" id="ex-binomial-expectation-health-wellness-2">
+<div class="para" id="ex-binomial-expectation-health-wellness-2-1">A health insurance provider is implementing a new preventive wellness incentive program. In each month, if an enrolled member meets their monthly physical activity and health-tracking target, they receive a <span class="process-math">\(\$5\)</span> cash-back credit toward their deductible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-binomial-expectation-health-wellness-2-2">Based on baseline health assessments, members are grouped into two engagement tiers: active-tier members and standard-tier members. In any given month, the probability of meeting the monthly target is <span class="process-math">\(0.90\)</span> for active-tier members and <span class="process-math">\(0.70\)</span> for standard-tier members. Assume monthly outcomes are independent across the year.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-binomial-expectation-health-wellness-a"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-ex-binomial-expectation-health-wellness-a"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"ex-binomial-expectation-health-wellness-a-1-1\">Over the course of one year, in how many months would you expect an active-tier member to receive the <span class=\"process-math\">\\(\\$5\\)<\/span> wellness credit? Write your answer as a decimal rounded to one decimal place.<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#ex-binomial-expectation-health-wellness-a-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"ex-binomial-expectation-health-wellness-a-1-2\">Months = <input type=\"text\" id=\"ex-binomial-expectation-health-wellness-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#ex-binomial-expectation-health-wellness-a-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"blank1": 0},
+"feedbackArray": [[{"number": [10.8,10.8], "feedback": "\n<div class=\"para\" id=\"ex-binomial-expectation-health-wellness-a-2-1-1-2-1\">Correct! Modeling the number of qualifying months as <span class=\"process-math\">\\(X_A \\sim \\text{Binomial}(n = 12, p = 0.90)\\)<\/span> gives an expected value of <span class=\"process-math\">\\(E(X_A) = np = 12(0.90) = 10.8\\)<\/span> months. Write your answer as a decimal rounded to one decimal place.<\/div>"}, {"feedback": "Incorrect."}]]
+}</script></div>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.9.a"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness-a" title="Copy heading and permalink for Task 5.7.9.a" aria-label="Copy heading and permalink for Task 5.7.9.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-binomial-expectation-health-wellness-b"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone">
+<div data-component="fillintheblank" class="fillintheblank" style="visibility: hidden;" id="rs-ex-binomial-expectation-health-wellness-b"><script type="application/json">{
+"problemHtml": "\n<div class=\"para\" id=\"ex-binomial-expectation-health-wellness-b-1-1\">Over the course of one year (<span class=\"process-math\">\\(12\\)<\/span> months), in how many months would you expect a standard-tier member to receive the <span class=\"process-math\">\\(\\$5\\)<\/span> wellness credit?<div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#ex-binomial-expectation-health-wellness-b-1-1\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>\n<div class=\"para\" id=\"ex-binomial-expectation-health-wellness-b-1-2\">Months =  <input type=\"text\" id=\"ex-binomial-expectation-health-wellness-blank1\" size=\"8\"\/><div class=\"autopermalink\" aria-hidden=\"true\" data-description=\"Paragraph\"><a tabindex=\"-1\" href=\"#ex-binomial-expectation-health-wellness-b-1-2\" title=\"Copy heading and permalink for Paragraph\" aria-label=\"Copy heading and permalink for Paragraph\">🔗<\/a><\/div><\/div>",
+"solutionHtml": "",
+"blankNames": {"blank1": 0},
+"feedbackArray": [[{"number": [8.4,8.4], "feedback": "\n<div class=\"para\" id=\"ex-binomial-expectation-health-wellness-b-2-1-1-2-1\">Correct! Letting <span class=\"process-math\">\\(X_S \\sim \\text{Binomial}(n = 12, p = 0.70)\\text{,}\\)<\/span> the expected number of qualifying months is <span class=\"process-math\">\\(E(X_S) = np = 12(0.70) = 8.4\\)<\/span> months.<\/div>"}, {"feedback": "Incorrect."}]]
+}</script></div>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.9.b"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness-b" title="Copy heading and permalink for Task 5.7.9.b" aria-label="Copy heading and permalink for Task 5.7.9.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-binomial-expectation-health-wellness-c"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-1-1">Among <span class="process-math">\(1,000\)</span> members enrolled in this wellness program, <span class="process-math">\(200\)</span> are in the active tier and <span class="process-math">\(800\)</span> are in the standard tier. What is the insurer’s total expected wellness credit payout across all <span class="process-math">\(1,000\)</span> members in one year?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness-c-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" id="rs-ex-binomial-expectation-health-wellness-c" data-multipleanswers="false" data-random="">
+<li data-component="answer" id="rs-ex-binomial-expectation-health-wellness-c_opt_a" data-correct="">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-1-1-1"><span class="process-math">\(\$44,400\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-binomial-expectation-health-wellness-c_opt_a">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-1-2-1">Correct! Active-tier members earn an expected <span class="process-math">\(200 \times 10.8 \times \$5 = \$10,800\text{,}\)</span> and standard-tier members earn an expected <span class="process-math">\(800 \times 8.4 \times \$5 = \$33,600\text{.}\)</span> Summing the two  gives us <span class="process-math">\(\$44,400\text{.}\)</span>
+</div>
+</li>
+<li data-component="answer" id="rs-ex-binomial-expectation-health-wellness-c_opt_b">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-2-1-1"><span class="process-math">\(\$51,600\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-binomial-expectation-health-wellness-c_opt_b">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-2-2-1">Incorrect. Careful with the group sizes! It looks like you swapped the counts by assigning <span class="process-math">\(800\)</span> members to the active tier  and <span class="process-math">\(200\)</span> members to the standard tier.</div>
+</li>
+<li data-component="answer" id="rs-ex-binomial-expectation-health-wellness-c_opt_c">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-3-1-1"><span class="process-math">\(\$8,880\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-binomial-expectation-health-wellness-c_opt_c">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-3-2-1">Incorrect. This is the total expected number of months. Remember to multiply by the <span class="process-math">\(\$5\)</span> credit!</div>
+</li>
+<li data-component="answer" id="rs-ex-binomial-expectation-health-wellness-c_opt_d">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-4-1-1"><span class="process-math">\(\$48,000\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-binomial-expectation-health-wellness-c_opt_d">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-4-2-1">Incorrect. This averages the expected number of months for the two groups, giving <span class="process-math">\(9.6\)</span> months per member, rather than weighting by the <span class="process-math">\(200\)</span> active-tier and <span class="process-math">\(800\)</span> standard-tier members.</div>
+</li>
+<li data-component="answer" id="rs-ex-binomial-expectation-health-wellness-c_opt_e">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-5-1-1"><span class="process-math">\(\$10,800\)</span></div>
+</li>
+<li data-component="feedback" id="rs-ex-binomial-expectation-health-wellness-c_opt_e">
+<div class="para" id="ex-binomial-expectation-health-wellness-c-2-5-2-1">Incorrect. This is only the amount that active-tier members earned.</div>
+</li>
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.7.9.c"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness-c" title="Copy heading and permalink for Task 5.7.9.c" aria-label="Copy heading and permalink for Task 5.7.9.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5.7.9: Wellness Incentives"><a tabindex="-1" href="#ex-binomial-expectation-health-wellness" title="Copy heading and permalink for Exercise 5.7.9: Wellness Incentives" aria-label="Copy heading and permalink for Exercise 5.7.9: Wellness Incentives">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercises 5.7: Interactive Exercises"><a tabindex="-1" href="#hw-common-discrete-rv-mixed" title="Copy heading and permalink for Exercises 5.7: Interactive Exercises" aria-label="Copy heading and permalink for Exercises 5.7: Interactive Exercises">🔗</a></div>
 </section>
 <section class="exercises" id="hw-common-discrete-rv-turn-in">
@@ -891,7 +1161,7 @@ P(Y \ge 3) = \frac{\binom{6}{3}\binom{4}{1}}{\binom{10}{4}} + \frac{\binom{6}{4}
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
-<a class="previous-button button" href="sec-section-poisson-DRV.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="backmatter.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+<a class="previous-button button" href="sec-section-poisson-DRV.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ch-chapter-Continuous-RVs.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
 </div></main>
 </div>
 <div id="ptx-page-footer" class="ptx-page-footer">
