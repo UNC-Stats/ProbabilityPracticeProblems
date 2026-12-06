@@ -5,29 +5,8 @@
 
 <introduction>
  <p> 
-    By completing the problems provided below, you will gain practice with: 
-    <ul>
-      <li>
-        <p>
-          
-        </p>
-      </li>
-      <li>
-        <p>
-         
-        </p>
-      </li>
-      <li>
-        <p>
-          
-        </p>
-      </li>
-      <li>
-        <p>
-          
-        </p>
-      </li>
-    </ul>
+    By completing the problems provided below, you will gain additional practice with the common discrete random variables. In this section, you will also practice determining which random variable is the most appropriate to use for given scenarios. 
+    
   </p>
 </introduction>
 
@@ -37,18 +16,22 @@
 
 
 <exercise label="ex-negative-binomial-prediabetes">
-    <title>Wellness Program Prediabetes Screening</title>
+    <title>Wellness Program - Prediabetes Screening</title>
     <introduction>
         <p>
-            As part of a corporate wellness program, employees at a large firm are being screened for indicators of prediabetes using an HbA1c blood test. Human Resources has been requested to identify and refer exactly three employees who show positive indicators of prediabetes to an onsite health coach for preventative tracking. According to national health statistics, approximately 40% of the adult employee population possesses positive indicators for prediabetes.
+            As part of a corporate wellness program, employees at a large firm are being screened for indicators of prediabetes using an HbA1c blood test. According to national health statistics, approximately 40% of the adult employee population possess positive indicators for prediabetes.
         </p>
+        <p>
+            Human Resources has been tasked with finding and referring three employees who show positive indicators of prediabetes to an onsite health coach for preventative tracking.
+        </p>
+
     </introduction>
 
-    <task >
+    <task>
   
     <statement>
         <p>
-             Match each question with its correct numeric answer.
+             Match each probability question with its correct numeric answer.
         </p>
     </statement>
     
@@ -56,7 +39,7 @@
         <!-- Part A Match -->
         <match>
             <premise>
-                <p>What is the probability that exactly 6 employees must be tested in order to identify the 3 required positive individuals?</p>
+                <p>What is the probability that <em>exactly</em> 6 employees must be tested in order to identify the 3 required positive individuals?</p>
             </premise>
             <response>
                 <p><m>0.138</m></p>
@@ -64,14 +47,7 @@
         </match>
         
         <!-- Part B Match -->
-        <match>
-            <premise>
-                <p>What is the probability that at most 6 employees must be tested in order to identify the 3 required positive individuals?</p>
-            </premise>
-            <response>
-                <p><m>0.455</m></p>
-            </response>
-        </match>
+
         
         <!-- Part C Match -->
         <match>
@@ -80,6 +56,24 @@
             </premise>
             <response>
                 <p><m>0.144</m></p>
+            </response>
+        </match>
+        <match>
+            <response>
+                <p><m>0.276</m></p>
+            </response>
+        </match>
+                <match>
+            <premise>
+                <p>What is the probability that <em>less than</em> 6 employees must be tested in order to identify the 3 required positive individuals?</p>
+            </premise>
+            <response>
+                <p><m>0.317</m></p>
+            </response>
+        </match>
+                <match>
+            <response>
+                <p><m>0.456</m></p>
             </response>
         </match>
     </cardsort>
@@ -115,29 +109,28 @@
 
     <!-- Part D: Mean and Variance of linear cost conversion -->
     <task xml:id="task-prediabetes-cost">
+
         <statement>
             <p>
-                 If each HbA1c blood test costs $20 to process, find the expected value and standard deviation for the total cost of conducting the tests necessary to successfully locate the three positive employees. Write your answers rounded to the nearest dollar.
+                 If each HbA1c blood test costs $20 to process, find the expected value and standard deviation for the total cost of conducting the tests necessary, one at a time, until successfully locating the three positive employees. Write your answers rounded to the nearest dollar amount.
             </p>
         <p>
       Expected Cost = 
-      <fillin  width="8"  name="firstD" answer="150"/> and Standard Deviation = 
-   
-      <fillin width="8"  name="secondD" answer="67"/>
+      <fillin  width="8"  name="firstD" answer="150"/>  
+   </p>
+   <p>
+    Standard Deviation =   <fillin width="8"  name="secondD" answer="67"/>
     </p>
   </statement>
-  <evaluation>
-    <evaluate submit="firstD">
-      <test correct="yes">
-        <mathcmp use-answer="yes"/>
-      </test>
-      </evaluate>
-    <evaluate submit="secondD">
-      <test correct="yes">
-        <mathcmp use-answer="yes"/>
-      </test>
-      </evaluate>
-    </evaluation>
+  
+        <evaluation>
+            <evaluate submit="firstD"><test correct="yes">
+            <numcmp use-answer="yes"/>
+            </test></evaluate>
+             <evaluate submit="secondD"><test correct="yes">
+            <numcmp use-answer="yes"/>
+            </test></evaluate>
+        </evaluation>
        <!-- <solution>
             <p>
                 Let <m>Y</m> be the total number of tests needed to find <m>r = 3</m> positives. The cost function is a linear transformation: <m>\text{Cost} = 20Y</m>.
@@ -159,62 +152,65 @@
     <task xml:id="task-prediabetes-binomial">
         <statement>
             <p>
-                Suppose that instead of testing sequentially, the team decides to just randomly select a group of ten employees from the company database and test them all simultaneously. What is the probability that they find at least three positive results?
+                Suppose that instead of testing sequentially, the team decides to just randomly select a group of ten employees from the company database and test them all simultaneously. How many positive results should they expect to find?
             </p>
+             <p>
+      Expected Value = 
+      <fillin  width="8"  answer="4"/>  
+   </p>
         </statement>
-        <choices>
-        <choice>
-            <statement><p><m>0.121</m></p></statement>
-            <feedback>
-                <p>
-                    Incorrect. This is only the probability of finding <em>exactly</em> two positive results, <m>P(X = 2)</m>. The question asks for <em>at least</em> three positives.
-                </p>
-            </feedback>
-        </choice>
-        <choice>
-            <statement><p><m>0.167</m></p></statement>
-            <feedback>
-                <p>
-                    Incorrect. This is the cumulative probability of finding two or fewer positives, <m>P(X \le 2)</m>. You need to subtract this value from 1 to find the complement.
-                </p>
-            </feedback>
-        </choice>
-        <choice correct="yes">
-            <statement><p><m>0.833</m></p></statement>
-            <feedback>
-                <p>
-                    Correct! Because the sample size is fixed at <m>n = 10</m>, this follows a Binomial distribution. To find <m>P(X \ge 3)</m>, use the complement rule:
-                    <me>P(X \ge 3) = 1 - P(X \le 2) = 1 - [P(X=0) + P(X=1) + P(X=2)]</me>
-                </p>
-                <p>
-                    Calculating individual baseline probabilities:
-                    <md>
-                        <mrow>P(X=0) \amp = \binom{10}{0}(0.40)^0(0.60)^{10} \approx 0.006</mrow>
-                        <mrow>P(X=1) \amp = \binom{10}{1}(0.40)^1(0.60)^9 \approx 0.040</mrow>
-                        <mrow>P(X=2) \amp = \binom{10}{2}(0.40)^2(0.60)^8 \approx 0.121</mrow>
-                    </md>
-                    Subtract the sum of these probabilities from 1:
-                    <me>P(X \ge 3) = 1 - (0.006 + 0.040 + 0.121) = 1 - 0.167 = 0.833</me>
-                </p>
-            </feedback>
-        </choice>
-        <choice>
-            <statement><p><m>0.215</m></p></statement>
-            <feedback>
-                <p>
-                    Incorrect. This is the probability of finding <em>exactly</em> three positive results, <m>P(X = 3)</m>. Remember that "at least three" means you must include the probabilities for 3, 4, 5, ..., up to 10 successes.
-                </p>
-            </feedback>
-        </choice>
-                <choice>
-            <statement><p><m>0.785</m></p></statement>
-            <feedback>
-                <p>
-                    Incorrect. This is the complement of finding <em>exactly</em> three positive results, <m>1-P(X = 3)</m>. Remember that "at least three" means you must include the probabilities for 3, 4, 5, ..., up to 10 successes. Your computation removes 3 and adds 0,1,2. 
-                </p>
-            </feedback>
-        </choice>
-    </choices>
+
+        <evaluation>
+    <evaluate>
+      <test correct="yes">
+        <numcmp use-answer="yes"/>
+         <feedback>
+        <p>
+                Because the sample size is fixed at <m>n = 10</m>, this means we need to use a Binomial distribution with <m>n = 10</m> and <m>p = 0.40</m>.
+            Calculate the expected value using the binomial formula:
+                
+                <me>E(X)=np=10(0.4)=4</me>
+            </p>
+        </feedback>
+      </test>
+      </evaluate>
+
+    </evaluation>
+
+    </task>
+     <task xml:id="task-prediabetes-binomial-2">
+        <statement>
+            <p>
+                Refer to part (c). If the team decides to randomly select a group of ten employees and test them all simultaneously, what is the probability that they will find at least three employees with positive indicators of prediabetes. Round your answer to three decimal places.
+            </p>
+             <p>
+      Probability = 
+      <fillin  width="8"  answer="0.833"/>  
+   </p>
+        </statement>
+
+        <evaluation>
+    <evaluate>
+      <test correct="yes">
+        <numcmp use-answer="yes"/>
+        <feedback>
+        <p>
+                Because the sample size is fixed at <m>n = 10</m>, this means we need to use a Binomial distribution with <m>n = 10</m> and <m>p = 0.40</m>.
+                <me>P(X \ge 3) = 1 - P(X \le 2) = 1 - [P(X=0) + P(X=1) + P(X=2)]</me>
+                Calculate the individual probabilities:
+                <md>
+                    <mrow>P(X=0) \amp = \binom{10}{0}(0.40)^0(0.60)^{10} \approx 0.0060</mrow>
+                    <mrow>P(X=1) \amp = \binom{10}{1}(0.40)^1(0.60)^9 \approx 0.0403</mrow>
+                    <mrow>P(X=2) \amp = \binom{10}{2}(0.40)^2(0.60)^8 \approx 0.1209</mrow>
+                </md>
+                Commplete the computation:
+                <me>P(X \ge 3) = 1 - (0.0060 + 0.0403 + 0.1209) = 1 - 0.1672 = 0.8328</me>
+            </p>
+        </feedback>
+      </test>
+      </evaluate>
+
+    </evaluation>
        <!-- <solution>
             <p>
                 Because the sample size is fixed at <m>n = 10</m>, this shifts to a Binomial distribution setup with parameters <m>n = 10</m> and <m>p = 0.40</m>. We need to calculate <m>P(X \ge 3)</m>.
@@ -236,13 +232,13 @@
 
 
      <exercise xml:id="ex-cloud-load-balancer-refined">
-    <title>Discrete Distributions: Server Load Balancing Architecture</title>
+    <title>Server Load Balancing Architecture</title>
     <introduction>
         <p>
-            An enterprise cloud-computing load balancer dynamically distributes incoming requests across seven distinct backup processing servers, labeled with the unique identifiers: <c>Alpha</c>, <c>Beta</c>, <c>Gamma</c>, <c>Delta</c>, <c>Epsilon</c>, <c>Zeta</c>, and <c>Eta</c>. 
+            An enterprise cloud-computing load balancer dynamically distributes incoming requests across eight distinct servers, labeled with the unique identifiers: Alpha, Beta, Delta, Epsilon, Gamma, Kappa, Nu, and Zeta. 
         </p>
         <p>
-            Assume that at any given moment, the routing algorithm ensures all seven server nodes are equally likely to be selected, completely independent of which servers have processed previous request payloads. Let the random variable <m>X</m> represent the specific identifier node chosen for the next single incoming transaction task.
+            Assume that at any given moment, the load balancer ensures all eight servers are equally likely to be selected, independent of which servers have been previously selected. Let the random variable <m>X</m> represent the specific identifier node chosen for the next single incoming task.
         </p>
     </introduction>
 
@@ -250,10 +246,10 @@
     <task xml:id="task-cloud-prob-single-numeric">
         <statement>
             <p>
-                What is the probability that the server labeled <c>Zeta</c> is chosen for the next incoming transaction? Enter your answer as decimal rounded to three decimal places.
+                What is the probability that the server labeled Zeta is chosen? Enter your answer as decimal rounded to three decimal places.
             </p>
         <p>
-        <fillin width="8" answer="0.143"/>
+        <fillin width="8" answer="0.125"/>
       </p>
     </statement>
   
@@ -263,7 +259,7 @@
           <numcmp use-answer="yes"/>
           <feedback>
             <p>
-              Correct!  Because there are exactly seven unique server outcomes in the sample space and all choices are completely symmetric and equally likely, the probability of selecting any single specific node is <m>\frac{1}{7}</m>.
+              Correct!  Because there are exactly eight unique servers and all choices are equally likely, the probability of selecting any single server is <m>\frac{1}{8}</m>.
             </p>
           </feedback>
         </test>
@@ -281,13 +277,13 @@
         
                 <feedback>
                     <p>
-                        By definition, a random variable is discrete uniform if its distribution maps an identical, constant probability mass to every single distinct outcome in its finite set pool. Here, each of the seven options has a probability of exactly <m>\frac{1}{7}</m>.
+                        <m>X</m> is uniform. The discrete uniform random variable is used to model situations where there are a finite number of equally likely outcomes. 
                     </p>
                 </feedback>
 
     </task>
 
-    <!-- Part 3: Bernoulli Check (Multiple Choice) -->
+     <!--Part 3: Bernoulli Check (Multiple Choice) 
     <task xml:id="task-cloud-is-bernoulli-refined">
         <statement>
             <p>
@@ -297,11 +293,11 @@
         <choices randomize="yes">
             <choice correct="yes">
                 <statement>
-                    A Bernoulli random variable is strictly limited to an outcome space containing exactly two binary values (usually coded as <m>0</m> and <m>1</m>), whereas <m>X</m> has seven distinct outcomes.
+                    A Bernoulli random variable is strictly limited to two outcomes.
                 </statement>
                 <feedback>
                     <p>
-                        Correct! A Bernoulli distribution is defined exclusively over a binary outcome trial (success or failure). Because <m>X</m> can track seven separate target locations, it does not fit a single Bernoulli structure.
+                        Correct! A Bernoulli trial only has two possible outcomes (success or failure). Here, <m>X</m> has eight possible outcomes.
                     </p>
                 </feedback>
             </choice>
@@ -356,53 +352,53 @@
                 </feedback>
             </choice>
         </choices>
-    </task>
+    </task> --> 
 
     <!-- Part 4a: Define the Distribution (Multiple Choice) -->
     <task xml:id="task-cloud-define-distribution">
         <statement>
             <p>
-                Consider a sequence of <m>5</m> consecutive transactions observed running through the load balancer. Let a new random variable <m>Y</m> represent the total number of times the server node <c>Alpha</c> is chosen across these five trials. What kind of random variable is <m>Y</m>?
+                Consider a sequence of <m>5</m> actions taken by the load balancer. Let a new random variable <m>Y</m> represent the total number of times the server  Alpha is chosen across these five actions. What kind of random variable is <m>Y</m>?
             </p>
         </statement>
         <choices randomize="yes">
             <choice correct="yes">
                 <statement>
-                    <term>Binomial </term> with parameters <m>n = 5</m> and <m>p = \frac{1}{7}</m>.
+                    Binomial with parameters <m>n = 5</m> and <m>p = \frac{1}{8}</m>.
                 </statement>
                 <feedback>
                     <p>
-                        Correct! We are counting the total number of successes (routing to <c>Alpha</c>) across a fixed sequence of <m>n = 5</m> independent trials, where each trial has a constant binary success probability of <m>p = \frac{1}{7}</m>.
+                        Correct! We are counting the total number of successes (routing to <c>Alpha</c>) across a fixed sequence of <m>n = 5</m> independent trials, where each trial has a constant success probability of <m>p = \frac{1}{8}</m>.
                     </p>
                 </feedback>
             </choice>
             <choice>
                 <statement>
-                    <term>Geometric distribution</term> with parameter <m>p = \frac{1}{7}</m>.
+                    Geometric distribution with parameter <m>p = \frac{1}{8}</m>.
                 </statement>
                 <feedback>
                     <p>
-                        Incorrect. A geometric model tracks the number of attempts needed to reach the *very first* success. Here, we are observing a fixed window of exactly 5 trials and counting the total accumulation of successes.
+                        Incorrect. A geometric model tracks the number of trials needed to reach the first success. Here, we are observing a fixed number of trials and counting the total accumulation of successes.
                     </p>
                 </feedback>
             </choice>
             <choice>
                 <statement>
-                    <term>Hypergeometric distribution</term> with parameters <m>N = 7</m>, <m>n = 5</m>, and <m>k = 1</m>.
+                    Hypergeometric distribution with parameters <m>A = 1</m>, <m>B = 7</m>, and <m>n = 5</m>.
                 </statement>
                 <feedback>
                     <p>
-                        Incorrect. Hypergeometric distributions apply when sampling occurs *without replacement*, causing the odds to shift. Because the routing algorithm treats each choice independently, the parameters do not alter between runs.
+                        Incorrect. Hypergeometric distributions apply when sampling occurs without replacement and the success probability therefore changes between trials. Because server choices are independent, the success probability does not change.
                     </p>
                 </feedback>
             </choice>
             <choice>
                 <statement>
-                    <term>Negative Binomial distribution</term> with parameters <m>r = 5</m> and <m>p = \frac{1}{7}</m>.
+                   Negative Binomial distribution with parameters <m>r = 5</m> and <m>p = \frac{1}{8}</m>.
                 </statement>
                 <feedback>
                     <p>
-                        Incorrect. A negative binomial distribution counts the number of failures or total trials encountered before accumulating a fixed number of target successes r, which is not the case here.
+                        Incorrect. A negative binomial random variable counts the total trials encountered before accumulating a fixed number of target successes r, which is not the case here.
                         </p>
                         </feedback>
                         </choice>
@@ -410,12 +406,12 @@
                         <choice>
                             <statement>
                                 <p>
-                                   Discrete Uniform distribution with parameter k = 5. 
+                                   Discrete Uniform distribution with parameter <m>k = 5</m>. 
                                 </p>
                             </statement>
                             <feedback>
                                 <p>
-                                    Incorrect. While the underlying single selection X is uniform, the aggregated count of occurrences Y across multiple independent trials is not equally likely across its values (e.g., getting zero successes is far more likely than getting three).
+                                    Incorrect. While the underlying single server selection is uniform, the aggregated count of occurrences across multiple independent trials is not. Outcomes will no longer be equally likely (e.g., getting one successes is far more likely than getting three).
                                 </p>
                             </feedback>
 
@@ -427,10 +423,11 @@
     <task xml:id="task-cloud-compute-probability-numeric">
         <statement>
             <p>
-                Using the distribution model defined in the previous part, compute the exact probability that the sequence of <m>5</m> consecutive transactions does not contain a single transaction routed to the <c>Alpha</c> server Enter your answer as a decimal rounded to four decimal places.
+                Refer to part (c). Compute the probability that the Alpha server is not chosen during the 5 actions. Enter your answer as a decimal rounded to three decimal places.
             </p>
-            <p>
-        <fillin width="8" answer="0.4627"/>
+           
+            <p>Probability =
+        <fillin width="8" answer="0.513"/>
       </p>
     </statement>
   
@@ -440,31 +437,19 @@
           <numcmp use-answer="yes"/>
           <feedback>
             <p>
-              Correct! Four out of 8 outcomes in the sample space involve the second child being female.
+              Correct!    
+                The probability of not selecting  Alpha server during any of the five actions is: 
+                
+                <me>P(Y = 0)  = \binom{5}{0} \left(\frac{1}{8}\right)^0 \left(\frac{7}{8}\right)^{5} \approx 0.513</me>
             </p>
           </feedback>
         </test>
 </evaluate>
 </evaluation>
 
-        <hint>
-            <p>
-                The probability of *not* selecting server <c>Alpha</c> on any single given turn is <m>1 - \frac{1}{7} = \frac{6}{7}</m>. Since the trials are independent, evaluate <m>\left(\frac{6}{7}\right)^3</m> to find the probability that this failure occurs three times in a row.
-            </p>
-        </hint>
-       <!-- <solution>
-            <p>
-                To evaluate the probability of getting zero allocations to server <c>Alpha</c> across <m>5</m> trials, we apply the binomial probability mass function:
-                <me>P(Y = y) = \binom{n}{y} p^y (1-p)^{n-y}</me>
-                where the number of trials is <m>n = 5</m>, the success parameter is <m>p = \frac{1}{7}</m>, and the target number of successes is <m>y = 0</m>:
-                <md>
-                    <mrow>P(Y = 0) \amp = \binom{5}{0} \left(\frac{1}{7}\right)^0 \left(\frac{6}{7}\right)^{5-0}</mrow>
-                    <mrow>\amp = 1 \times 1 \times \left(\frac{6}{7}\right)^5</mrow>
-                    <mrow>\amp  \approx 0.462664366</mrow>
-                </md>
-                Rounding to four decimal places yields <m>0.4627</m>.
-            </p>
-        </solution>-->
+   
+         
+
     </task>
 
    </exercise>
@@ -476,24 +461,28 @@
 
 
         <exercise label="hypergeometric-wildlife-context">
+        <title>Animal Tracking Collars</title>
     <introduction>
         <p>
-            In a remote wildlife sanctuary, conservation biologists are auditing a small batch of animal tracking collars before deployment. An inventory box contains a total of <m>10</m> tracking collars: <m>6</m> are advanced GPS-enabled collars and <m>4</m> are traditional VHF radio collars. A researcher randomly selects <m>4</m> collars from the box to take into the field. Let <m>Y</m> be the number of GPS-enabled collars selected.
+            In a remote wildlife sanctuary, conservation biologists are auditing a small batch of animal tracking collars before deployment. An inventory box contains a total of <m>10</m> tracking collars: <m>6</m> are advanced GPS-enabled collars and <m>4</m> are traditional VHF radio collars.
+        </p>
+        <p>
+            A researcher randomly selects <m>4</m> collars from the box to take into the field. Let <m>Y</m> be the number of GPS-enabled collars selected.
         </p>
     </introduction>
 
     <!-- Part 1: Distribution Identification -->
     <task>
         <statement>
-            <p><strong>Part A:</strong> What type of random variable is <m>Y</m>? Explain your reasoning.</p>
+            <p> What type of random variable is <m>Y</m>? </p>
         </statement>
 
-    <choices>
+    <choices randomize="yes">
         <choice correct="yes">
             <statement><p>Hypergeometric</p></statement>
             <feedback>
                 <p>
-                    Correct! The selection is done without replacement from a finite population (<m>N=10</m>) containing a specific number of successes (<m>K=6</m> GPS collars). The trials are dependent.
+                    Correct! The selection is done without replacement from a finite population (<m>N=10</m>) containing a specific number of successes (<m>A=6</m> GPS collars). 
                 </p>
             </feedback>
         </choice>
@@ -506,10 +495,26 @@
             </feedback>
         </choice>
         <choice>
+            <statement><p>Uniform</p></statement>
+            <feedback>
+                <p>
+                    Incorrect. Outcomes will not be equally likely to occur.
+                </p>
+            </feedback>
+        </choice>
+        <choice>
+            <statement><p>Negative Binomial</p></statement>
+            <feedback>
+                <p>
+                    Incorrect. A negative binomial random variable counts the number of trials until the rth success occurs, whereas we have a fixed sample size of <m>n=4</m>.
+                </p>
+            </feedback>
+        </choice>
+        <choice>
             <statement><p>Geometric</p></statement>
             <feedback>
                 <p>
-                    Incorrect. A geometric variable counts the number of trials until the first success occurs, whereas we have a fixed sample size of <m>n=4</m>.
+                    Incorrect. A geometric random variable counts the number of trials until the first success occurs, whereas we have a fixed sample size of <m>n=4</m>.
                 </p>
             </feedback>
         </choice>
@@ -518,7 +523,7 @@
     <!-- Part 2: Probability Calculation -->
     <task>
         <statement>
-            <p><strong>Part B:</strong> Find the probability that three or more GPS-enabled collars are selected.</p>
+            <p> Find the probability that three or more GPS-enabled collars are selected.</p>
         </statement>
 
     <choices>
@@ -539,48 +544,54 @@
             <statement><p><m>0.0714</m></p></statement>
             <feedback><p>Incorrect. This is only the probability of getting exactly 4 GPS collars: <m>P(Y = 4)</m>.</p></feedback>
         </choice>
+
+        <choice>
+            <statement><p><m>0.1190</m></p></statement>
+            <feedback><p>Incorrect. This is the probability of getting three or more traditional VHF radio collars.</p></feedback>
+        </choice>
+
+                <choice>
+            <statement><p><m>0.4752</m></p></statement>
+            <feedback><p>Incorrect. It looks like you're trying to use the binomial approximation, but the sample is too large relative to the population size for the estimation to be accurate.</p></feedback>
+        </choice>
+
     </choices>
 </task>
     <!-- Part 3: Expected Value and Standard Deviation -->
     <task>
         <statement>
-            <p><strong>Part C:</strong> What are the mean (<m>\mu</m>) and standard deviation (<m>\sigma</m>) for <m>Y</m>?</p>
-        </statement>
+            <p> What are the mean  and standard deviation  for <m>Y</m>? Use one decimal place in your answers.</p>
+        <p>
+      Expected Cost = 
+      <fillin  width="8"  name="mean" answer="2.4"/>  
+   </p>
+   <p>
+    Standard Deviation =   <fillin width="8"  name="sd" answer="0.8"/>
+    </p>
+  </statement>
+  
+        <evaluation>
+            <evaluate submit="mean"><test correct="yes">
+            <numcmp use-answer="yes"/>
+            </test></evaluate>
+             <evaluate submit="sd"><test correct="yes">
+            <numcmp use-answer="yes"/>
+            </test></evaluate>
+        </evaluation>
 
-    <choices>
-        <choice correct="yes">
-            <statement><p><m>\mu = 2.4</m>, <m>\sigma = 0.8000</m></p></statement>
-            <feedback>
-                <p>
-                    Correct! 
-                    The mean is calculated as: <m>\mu = n \left(\frac{K}{N}\right) = 4 \left(\frac{6}{10}\right) = 2.4</m>.
-                    The variance is: <m>\sigma^2 = n \left(\frac{K}{N}\right)\left(\frac{N-K}{N}\right)\left(\frac{N-n}{N-1}\right) = 4(0.6)(0.4)\left(\frac{6}{9}\right) = 0.64</m>.
-                    The standard deviation is: <m>\sigma = \sqrt{0.64} = 0.8000</m>.
-                </p>
-            </feedback>
-        </choice>
-        <choice>
-            <statement><p><m>\mu = 2.4</m>, <m>\sigma = 0.6400</m></p></statement>
-            <feedback><p>Incorrect. You found the variance (<m>\sigma^2</m>) instead of taking its square root for the standard deviation.</p></feedback>
-        </choice>
-        <choice>
-            <statement><p><m>\mu = 2.0</m>, <m>\sigma = 1.0000</m></p></statement>
-            <feedback><p>Incorrect. Please recheck the formulas using parameters <m>N=10</m>, <m>K=6</m>, and <m>n=4</m>.</p></feedback>
-        </choice>
-    </choices>
     </task>
 </exercise>
         
 
 
 <exercise label="ex-poisson-ecoli-outbreaks">
-    <title>Epidemiology Study: E. Coli Dynamics</title>
+    <title>Epidemiology Study: E. Coli </title>
     <introduction>
         <p>
             Increased medical research has focused on tracking severe illnesses caused by the organism <em>Escherichia coli</em> (O157:H7), a bacterium that can trigger intestinal hemorrhages and a critical breakdown of red blood cells. Historical epidemiology data shows that sporadic outbreaks of E.coli have occurred in Colorado at a rate of approximately 2.4 per 100,000 per year. 
         </p>
         <p>
-If this rate has not changed and if 100,000 cases from Colorado are reviewed for this year, what is the probability that 5 cases of E.coli will be observed? Complete the following questions to find the answer: 
+If this rate has not changed and if 100,000 cases from Colorado are reviewed for this year, what is the probability that 5 cases of E.coli will be observed? Complete the following questions to find the answer.
         </p>
     </introduction>
 
@@ -591,7 +602,7 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
                  Define a random variable <m>X</m> for this scenario and specify what type of random variable it is.
             </p>
         </statement>
-        <choices>
+        <choices randomize="yes">
             <choice>
                 <statement>
                     <p><m>X</m> represents the number of reviews required until the first E. coli case is found; it is a Geometric random variable.</p>
@@ -605,95 +616,72 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
                     <p><m>X</m> represents the proportion of infected individuals out of the 100,000 screened; it is a Uniform random variable.</p>
                 </statement>
                 <feedback>
-                    <p>Incorrect. Uniform random variables model experiments where every discrete outcome has an identical probability weight, or areas where probabilities are flat across an interval.</p>
+                    <p>Incorrect. Uniform random variables model experiments where every discrete outcome has an identical probability, which is not the case here.</p>
                 </feedback>
             </choice>
+            
             <choice correct="yes">
                 <statement>
-                    <p><m>X</m> represents the exact count of E. coli cases observed in the sample of 100,000 people over the year; it is a Poisson random variable.</p>
+                    <p><m>X</m> represents the number of E. coli cases observed over the course of a year for a sample of 100,000 people; it is a Poisson random variable.</p>
                 </statement>
                 <feedback>
-                    <p>Correct! Because we are tracking the number of occurrences of a rare event within a specified, fixed continuum of space and time (100,000 people over one year) with a known constant average rate, it is a Poisson process.</p>
+                    <p>Correct! Because we are tracking the number of occurrences of a rare, sporadically occurring  event during a continuous interval of time, with a known constant average rate of occurrence, it is a Poisson random variable.</p>
                 </feedback>
             </choice>
 <choice>
                 <statement>
-                    <p><m>X</m> represents whether a single randomly chosen case has an E. coli infection or not; it is a Binomial random variable with <m>n=1</m>.</p>
+                    <p><m>X</m> represents whether a single randomly chosen case has an E. coli infection or not; it is a Bernoulli random variable.</p>
                 </statement>
                 <feedback>
-                    <p>Incorrect. A single binary trial would be a Bernoulli trial, but we are aggregating counts across a vast population group.</p>
+                    <p>Incorrect. A single binary trial would be a Bernoulli trial, but we are aggregating counts across a large group of people.</p>
                 </feedback>
             </choice>
+           
             <choice>
                 <statement>
-                    <p><m>X</m> represents the number of positive E. coli cases out of exactly 5 selected files; it is a Hypergeometric random variable.</p>
+                    <p><m>X</m> represents the number of E. coli cases in a sample of 100,000 selected files; it is a Hypergeometric random variable.</p>
                 </statement>
                 <feedback>
-                    <p>Incorrect. While we are looking for 5 cases in the final step, <m>Z</m> itself must be capable of tracking any count of outbreaks across the entire 100,000-person continuum.</p>
+                    <p>Incorrect. The Hypergeometric distribution requires a fixed and known number of existing "successes" (<m>A</m>) in the total population before sampling begins.</p>
+                    
                 </feedback>
             </choice>
         </choices>
     </task>
 
-    <!-- Part B: PMF Identification (Multiple Choice) -->
+     Part B: PMF Identification (Multiple Choice) 
     <task xml:id="task-ecoli-pmf-selection">
         <statement>
             <p>
-                 Which of the following functions correctly specifies the probability mass function (PMF) for your random variable <m>X</m>?
+                 According to the given rate of occurrence, <m>\lambda</m>, we expect to see 2.4 cases of E. coli per 100,000 people per year. What is the variance for this?
             </p>
-        </statement>
-        <choices>
-            <choice correct="yes">
-                <statement>
-                    <p><m>p(x) = \frac{e^{-2.4} \cdot (2.4)^x}{x!}</m></p>
-                </statement>
-                <feedback>
-                    <p>Correct! The baseline rate is 2.4 per 100,000, and our sample group matches that unit size exactly (100,000 people). Therefore, the expected value parameter is <m>\lambda = 2.4</m>.</p>
-                </feedback>
-            </choice>
-            <choice>
-                <statement>
-                    <p><m>p(x) = \binom{100000}{x}(0.000024)^x(0.999976)^{100000-x}</m></p>
-                </statement>
-                <feedback>
-                    <p>Incorrect. While a Binomial distribution can model vast population sets, evaluating a binomial expansion with an <m>n</m> of 100,000 is mathematically inefficient and outside the scope of utilizing standard Poisson interval parameters directly.</p>
-                </feedback>
-            </choice>
-            <choice>
-                <statement>
-                    <p><m>p(x) = \frac{e^{-100000} \cdot (100000)^x}{x!}</m></p>
-                </statement>
-                <feedback>
-                    <p>Incorrect. You used the size of the population sample (<m>100,000</m>) as the expected arrival rate <m>\lambda</m>, instead of the actual average number of cases (<m>2.4</m>).</p>
-                </feedback>
-            </choice>
-            <choice>
-                <statement>
-                    <p><m>p(X) = (0.000024)(0.999976)^{x-1}</m></p>
-                </statement>
-                <feedback>
-                    <p>Incorrect. This matches a geometric waiting distribution style rather than a Poisson count distribution function.</p>
-                </feedback>
-            </choice>
-            <choice>
-                <statement>
-                    <p><m>p(x) = \frac{e^{-5} \cdot (5)^x}{x!}</m></p>
-                </statement>
-                <feedback>
-                    <p>Incorrect. You used the target value of interest (<m>x=5</m> cases) as the expected mean parameter <m>\lambda</m>. The average rate remains <m>2.4</m>.</p>
-                </feedback>
-            </choice>
-        </choices>
+            <p>
+                 <m>V(X)=</m>  <fillin width="8" answer="2.4"/>
+    </p>
+  </statement>
+  
+        <evaluation>
+            <evaluate >
+            <test correct="yes">
+            <numcmp use-answer="yes"/>
+            <feedback><p> Correct! The Poisson random variable has the property that <m>E(X)=V(X)=\lambda</m>.
+            </p>
+            </feedback>
+            </test></evaluate>
+        </evaluation>
+           
+     
+        
     </task>
 
     <!-- Part C: Target Calculation (Short Answer Text Field) -->
     <task xml:id="task-ecoli-calculation">
         <statement>
             <p>
-                 Now, calculate the probability that precisely 5 cases of E. coli will be observed. Write your answer as a decimal rounded to 4 decimal places.
+                 Now, calculate the probability that precisely 5 cases of E. coli will be observed. Write your answer as a decimal rounded to three decimal places.
             </p>
       <p>
-        <fillin width="8" answer="0.0602"/>
+        <fillin width="8" answer="0.060"/>
       </p>
     </statement>
   
@@ -703,16 +691,8 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
           <numcmp use-answer="yes"/>
           <feedback>
             <p>
-              Yes!  Using the Poisson probability mass function established in Part B with a target of <m>z = 5</m> and a mean rate of <m>\lambda = 2.4</m>:
-                <me>P(Z = 5) = \frac{e^{-2.4} \cdot (2.4)^5}{5!}</me>
-                Evaluating individual components:
-                <md>
-                    <mrow>e^{-2.4} \amp \approx 0.090718</mrow>
-                    <mrow>(2.4)^5 \amp = 79.62624</mrow>
-                    <mrow>5! \amp = 120</mrow>
-                </md>
-                Combine terms to find the final metric:
-                <me>P(Z = 5) = \frac{0.090718 \cdot 79.62624}{120} = \frac{7.2235}{120} \approx 0.0602</me>
+              Correct!  Using the Poisson probability distribution function with a rate parameter of <m>\lambda = 2.4</m>:
+                <me>P(Z = 5) = \frac{e^{-2.4} \cdot (2.4)^5}{5!} \approx 0.0602</me>
             </p>
           </feedback>
         </test>
@@ -727,21 +707,24 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
 
 
 <exercise xml:id="ex-medical-treatment-binomial-updated-p">
-    <title>Discrete Distributions: Clinical Trial Therapeutic Efficacy</title>
+    <title>Worthless Treatment?</title>
     <introduction>
         <p>
-            Historical epidemiological data demonstrates that <m>55\%</m> of all patients afflicted by a specific chronic inflammatory illness can successfully achieve temporary remission and recover naturally without any clinical intervention. 
+            Historical data demonstrates that <m>55\%</m> of all patients afflicted by a specific inflammatory illness can recover naturally without any clinical intervention. 
         </p>
         <p>
-            A biomedical research group develops an innovative targeted therapeutic treatment. They randomly select <m>10</m> diagnosed patients and administer the new treatment; <m>9</m> of these patients achieve full clinical remission shortly thereafter. To analyze whether the new therapy provides a statistically significant benefit, assume the baseline hypothesis that the treatment is completely ineffective and worthless.
+            A biomedical research group develops an innovative targeted therapeutic treatment for this illness. They randomly select <m>10</m> diagnosed patients and administer the new treatment; <m>9</m> of these patients recover shortly thereafter.
+        </p>
+        <p>
+            To analyze whether the new therapy provides a statistically significant benefit, assume the baseline hypothesis that the treatment is completely ineffective and worthless.
         </p>
     </introduction>
 
-    <!-- Part 1: Random Variable Classification (Multiple Choice) -->
+    <!-- Part 1: Random Variable Classification (Multiple Choice) 
     <task xml:id="task-trial-rv-type-v2">
         <statement>
             <p>
-                Let the random variable <m>Y</m> represent the total number of patients who successfully achieve remission out of the 10 selected. Under the assumption that the new treatment is completely ineffective, what type of random variable is <m>Y</m>?
+                Let the random variable <m>Y</m> represent the total number of patients who successfully recover out of the 10 selected. Under the assumption that the new treatment is completely ineffective, what type of random variable is <m>Y</m>?
             </p>
         </statement>
         <choices randomize="yes">
@@ -786,16 +769,16 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
                 </feedback>
             </choice>
         </choices>
-    </task>
+    </task> -->
 
     <!-- Part 2: Probability of At Least Nine (Fill-in) -->
     <task xml:id="task-trial-prob-at-least-nine-v2">
         <statement>
             <p>
-                Under the assumption that the new treatment is completely ineffective, compute the exact probability that at least <m>9</m> of the ten patients successfully achieve remission. Enter your answer as a decimal rounded to four decimal places.
+                Under the assumption that the new treatment is worthless, compute the probability that at least <m>9</m> of the ten patients will successfully recover. Enter your answer as a decimal rounded to three decimal places.
             </p>
             <p>
-        <fillin width="8" answer="0.0233"/>
+        <fillin width="8" answer="0.023"/>
       </p>
     </statement>
   
@@ -805,48 +788,25 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
           <numcmp use-answer="yes"/>
           <feedback>
             <p>
-              Correct! Four out of 8 outcomes in the sample space involve the second child being female.
+              Correct! Using the binomial probability distribution function with <m>n=10</m> and <m>p=0.55</m>, we have:
+              <me>P(Y = 9) = \binom{10}{9} (0.55)^9 (0.45)^1   \approx 0.02072</me>
+               <me>P(Y = 10) = \binom{10}{10} (0.55)^{10} (0.45)^0  \approx 0.00253</me>
+               Summing these individual probabilities yields:
+                <me>P(Y \ge 9) = 0.02072 + 0.00253 = 0.02325</me>
             </p>
           </feedback>
         </test>
         </evaluate>
         </evaluation>
-        <hint>
-            <p>
-                To find the probability of at least 9, calculate the sum of the two mutually exclusive target cases: <m>P(Y \ge 9) = P(Y = 9) + P(Y = 10)</m>. Apply the binomial formula <m>\binom{n}{y}p^y(1-p)^{n-y}</m> using <m>n = 10</m> and <m>p = 0.55</m> for both values.
-            </p>
-        </hint>
-      <!--  <solution>
-            <p>
-                We evaluate the cumulative tail probability using the binomial mass function:
-                <me>P(Y = y) = \binom{10}{y} (0.55)^y (0.45)^{10-y}</me>
-                <ul>
-                    <li>
-                        <p>
-                            For exactly 9 recoveries (<m>y = 9</m>):
-                            <me>P(Y = 9) = \binom{10}{9} (0.55)^9 (0.45)^1 = 10 \times 0.0046049 \times 0.45 \approx 0.02072</me>
-                        </p>
-                    </li>
-                    <li>
-                        <p>
-                            For exactly 10 recoveries (<m>y = 10</m>):
-                            <me>P(Y = 10) = \binom{10}{10} (0.55)^{10} (0.45)^0 = 1 \times 0.0025327 \times 1 \approx 0.00253</me>
-                        </p>
-                    </li>
-                </ul>
-                Summing these individual probabilities together yields:
-                <me>P(Y \ge 9) = 0.02072 + 0.00253 = 0.02325 \implies \text{Recalculating precise values: } 0.0233 \text{ for exact match}</me>
-                Let's double-check the arithmetic via formula: <m>10 \cdot (0.55)^9 \cdot 0.45 + (0.55)^{10} = 0.020722 + 0.002533 = 0.023255 \approx 0.0233</m>.
-            </p>
-            
-        </solution>-->
+     
+      
 </task>
 
     <!-- Part 3: Expected Value (Fill-in) -->
     <task xml:id="task-trial-expectation-v2">
         <statement>
             <p>
-                If the therapeutic treatment is absolutely ineffective, how many of the 10 selected patients would you expect to achieve remission naturally? Enter your answer as a decimal value.
+                Still assuming that the new treatment is worthless, how many of the 10  patients would you expect to recover naturally? Enter your answer as a decimal value.
             </p>
     <p>
         <fillin width="8" answer="5.5"/>
@@ -859,19 +819,18 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
           <numcmp use-answer="yes"/>
           <feedback>
             <p>
-               Yes! Using the mean formula for a binomial random variable where <m>n = 10</m> and <m>p = 0.55</m>:
+               Correct! Using the expected value formula for a binomial random variable, we get: 
                 <me>E(Y) = n \cdot p = 10 \times 0.55 = 5.5</me>
-                We would expect an average of <m>5.5</m> patients to achieve remission on their own.
             </p>
           </feedback>
         </test>
         </evaluate>
         </evaluation>
-        <hint>
+      <!--   <hint>
             <p>
                 The expected value (mean) of a binomial distribution simplifies down directly to the product formula: <m>E(Y) = n \cdot p</m>.
             </p>
-        </hint>
+        </hint> -->
        
     </task>
 
@@ -879,42 +838,44 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
     <task xml:id="task-trial-statistical-conclusion-v2">
         <statement>
             <p>
-                Based on your calculations for the expectation and tail probability, do you think it is reasonable to conclude that the new medical treatment is actually ineffective, or is that baseline assumption likely incorrect?
+                Based on your answers to parts (a) and (b), do you think it is reasonable to conclude that the new medical treatment is actually ineffective or worthless, or is that baseline assumption likely incorrect?
+            </p>
+            <p>
+                The baseline assumption that the treatment is worthless is...
             </p>
         </statement>
         <choices randomize="yes">
             <choice correct="yes">
                 <statement>
-                    The baseline assumption that the treatment is ineffective is <bold>likely incorrect</bold>. Observing 9 patient recoveries is higher than the natural expected average of 5.5, and the probability of getting 9 or more recoveries completely by chance is low (<m>P \approx 0.0233</m>), indicating the therapy is highly likely to be genuinely effective.
+                     ...likely incorrect. Observing 9 patient recoveries is higher than the expected number of 5.5, and the probability of getting 9 or more recoveries completely by chance is low (<m>P \approx 0.023</m>), indicating the therapy is highly likely to be genuinely effective.
                 </statement>
                 <feedback>
                     <p>
-                        Correct! This aligns with standard alpha significance testing thresholds (typically <m>\alpha = 0.05</m>). Because a tail probability of <m>2.33\%</m> falls below the <m>5\%</m> significance benchmark, researchers would reject the baseline hypothesis and determine that the new treatment provides a statistically significant improvement over natural background recovery rates.
+                        Correct! This aligns with standard hypothesis testing practices. Because the "tail probability" of <m>2.33\%</m> falls below the <m>5\%</m> significance benchmark, researchers would reject the baseline hypothesis and determine that the new treatment provides a statistically significant improvement over natural background recovery rates.
                     </p>
                 </feedback>
             </choice>
             <choice>
                 <statement>
-                    The baseline assumption that the treatment is ineffective is <bold>correct</bold>. Since the tail probability of <m>0.0233</m> is greater than zero, it remains entirely possible that this surge in patient recoveries was an ordinary random fluctuation.
+                    ...correct. Since the probability of <m>0.0233</m> is greater than zero, it remains entirely possible that this surge in patient recoveries was an ordinary random fluctuation.
                 </statement>
                 <feedback>
                     <p>
-                        Incorrect. While it is not physically impossible to get 9 or 10 recoveries by pure luck, landing below the conventional <m>5\%</m> threshold gives enough mathematical confidence to support efficacy in medical research.
+                        Incorrect. While it is not impossible to get 9 or 10 recoveries by pure luck, it is very unlikely. Since the probability lands below the conventional <m>5\%</m> significance level for hypothesis testing. It provides enough mathematical evidence to support the idea that the new treatment is an improvement over natural recovery.
                     </p>
                 </feedback>
             </choice>
             <choice>
                 <statement>
-                    The baseline assumption is correct, because an expected value of 5.5 naturally rounds up to 6, and an observation of 9 is close enough to 6 to be ignored as background variance.
+                    ...correct, because an expected value of 5.5 naturally rounds up to 6, and an observation of 9 is close enough to 6 to be ignored as background variance.
                     </statement>
-                    </choice>
-                    <choice>
-                        <statement>
+                    <feedback>
                             <p>
                                 Incorrect. A difference of several patients out of a small group of 10 creates an entirely distinct distribution profile, moving far beyond ordinary background variance limits.
                             </p>
-                        </statement>
+                        </feedback>
                     </choice>
+                    
                     </choices>
                     </task>
                     </exercise>
@@ -922,7 +883,574 @@ If this rate has not changed and if 100,000 cases from Colorado are reviewed for
 
 
 
+<exercise xml:id="ex-geometric-survey-honesty">
+  <title>Cybersecurity Compliance Survey</title>
+  <introduction>
+    <p>
+      In responding to an anonymous workplace survey on a sensitive compliance topic (such as <q>Have you ever bypassed company cybersecurity protocols to save time?</q>), many employees prefer not to answer in the affirmative.
+    </p>
+    <p>
+      Suppose that 80% of employees have never bypassed the protocols, and all of those individuals will truthfully answer <q>no.</q> The remaining 20% of employees have bypassed the protocols, and 70% of those individuals will lie and answer <q>no.</q>
+    </p>
+   
+  </introduction>
 
+  <task>
+    <statement>
+        <p>
+      Assuming respondents are selected independently and at random, what is the probability that four employees will say <q>no</q> before you find an affirmative response?
+    </p>
+    </statement>
+  
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>0.0468</m></p>
+      </statement>
+      <feedback>
+        <p>
+          Correct! The probability of a <q>no</q> response is <m>(0.8)(1)+(0.20)(0.70) = 0.94</m>, which means the probability of an affirmative response (a  <q>yes</q>) is <m>1 - 0.94 = 0.06</m>.
+        </p>
+        <p>
+          Using the geometric distribution, the probability is: <m>(0.94)^4(0.06) \approx 0.0468</m>.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>0.0498</m></p>
+      </statement>
+      <feedback>
+        <p>
+          Not quite. This calculation uses <m>(0.94)^3(0.06)</m>, which finds the probability that the <em>fourth</em> person responds <q>yes</q> (meaning only three people said <q>no</q> beforehand).
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>0.0573</m></p>
+      </statement>
+      <feedback>
+        <p>
+          Check how you calculated the probability of an affirmative response. If 70% of the 20% who bypassed protocols lie, then only 30% of that group will truthfully say <q>yes,</q> giving <m>p = (0.20)(0.30) = 0.06</m> rather than <m>0.14</m>.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>0.0819</m></p>
+      </statement>
+      <feedback>
+        <p>
+          Not quite. This uses <m>p = 0.20</m> as the probability of a <q>yes</q> response, which ignores the fact that 70% of those who bypassed the protocols will lie and say <q>no.</q>
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>0.7807</m></p>
+      </statement>
+      <feedback>
+        <p>
+          This value, <m>(0.94)^4</m>, is the probability that the first four respondents all say <q>no,</q> without requiring the fifth respondent to say <q>yes.</q>
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+  <hint>
+    <p>
+      Use a tree diagram and the Law of Total Probability to find the overall probability that a randomly chosen employee answers <q>no</q>.
+    </p>
+  </hint>
+  <!-- <solution>
+    <p>
+      Let <m>B</m> be the event that an employee has bypassed cybersecurity protocols, and let <m>Y</m> be the event that an employee answers <q>yes</q> on the survey. From the problem statement:
+    </p>
+    <ul>
+      <li><p><m>P(B) = 0.20</m> and <m>P(B^c) = 0.80</m></p></li>
+      <li><p><m>P(Y \mid B^c) = 0</m></p></li>
+      <li><p><m>P(Y \mid B) = 1 - 0.70 = 0.30</m></p></li>
+    </ul>
+    <p>
+      By the Law of Total Probability, the probability that a randomly selected respondent answers <q>yes</q> is:
+      <me>p = P(Y) = P(Y \mid B)P(B) + P(Y \mid B^c)P(B^c) = (0.30)(0.20) + (0)(0.80) = 0.06.</me>
+      Consequently, the probability that a respondent says <q>no</q> is <m>1 - p = 0.94</m>.
+    </p>
+    <p>
+      Let <m>X</m> be the number of <q>no</q> responses observed before the first <q>yes</q> response. Since respondents are independent, <m>X \sim \text{Geometric}(p = 0.06)</m> on the support <m>\{0, 1, 2, \dots\}</m>. Thus, the probability of observing four <q>no</q> responses followed by a <q>yes</q> response on the fifth person is:
+      <me>P(X = 4) = (0.94)^4(0.06) \approx 0.0468.</me>
+    </p>
+  </solution>-->
+  </task>
+
+  <task xml:id="ex-geometric-survey-honesty-b">
+    <statement>
+      <p>
+        On average, how many employees must be surveyed in total to obtain the first affirmative response?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>16.67</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Correct! With <m>p = 0.06</m>, the expected total number of people surveyed  will be <m>E(X) = \frac{1 }{p} = \frac{1}{0.06} \approx 16.67</m>. 
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>15.67</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Almost! This is the expected number of <q>no</q> responses <em>before</em> the first affirmative answer. Remember to include the respondent who gives the affirmative answer in your total count.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>5.00</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Not quite. This uses <m>p = 0.20</m> (the true proportion of employees who bypassed protocols) rather than <m>p = 0.06</m> (the proportion who will actually answer <q>yes</q>).
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>7.14</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Check your value of <m>p</m>. This calculation uses <m>p = 0.14</m>, which is the proportion of employees who bypassed protocols and <em>lied</em>, rather than those who told the truth.
+          </p>
+        </feedback>
+      </choice>
+         <choice>
+        <statement>
+          <p><m>1.06</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Check your value of <m>p</m>. This calculation uses <m>p = 0.94</m>, which is the proportion of employees who answer <q>no</q>, instead of <q>yes</q>.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+    <!--<hint>
+      <p>
+        If <m>X</m> represents the number of <q>no</q> responses before the first <q>yes,</q> then the total number of employees surveyed is <m>X + 1</m>. Use linearity of expectation and the mean of a geometric random variable.
+      </p>
+    </hint>
+    <solution>
+      <p>
+        Let <m>X</m> be the number of <q>no</q> responses before the first <q>yes</q> response, so <m>X \sim \text{Geometric}(p = 0.06)</m> with support <m>\{0, 1, 2, \dots\}</m>. The expected number of <q>no</q> responses before the first affirmative answer is:
+        <me>E(X) = \frac{1 - p}{p} = \frac{0.94}{0.06} \approx 15.67.</me>
+      </p>
+      <p>
+        Because we must also count the employee who provides the first <q>yes</q> response, the total number of employees surveyed is <m>T = X + 1</m>. By linearity of expectation:
+        <me>E(T) = E(X) + 1 = \frac{1 - p}{p} + 1 = \frac{1}{p} = \frac{1}{0.06} \approx 16.67 \text{ employees.}</me>
+      </p>
+    </solution>-->
+  </task>
+</exercise>
+
+
+
+<exercise xml:id="ex-poisson-rocky-mountain-seedlings">
+  <title>Forest Regeneration</title>
+  <introduction>
+    <p>
+      Following wildfire, the heat opens the serotinous cones of lodgepole pines, releasing seeds across large montane slopes at a mean density of approximately three seedlings per square yard. Assume that seedlings establish randomly and independently across the slope.
+    </p>
+  </introduction>
+
+  <task xml:id="ex-poisson-rocky-mountain-seedlings-a">
+    <statement>
+      <p>
+        A forest ecologist randomly locates a <m>1\text{-square yard}</m> sampling quadrat on the slope. What is the probability that there are exactly four seedlings inside this quadrat?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>0.1680</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Correct! Using the probability distribution function for a Poisson random variable with <m>\lambda=3</m>, the probability of observing four seedlings is <me>P(Z = 4) = \frac{e^{-3} \cdot 3^4}{4!} = \approx 0.1680</me>.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>0.8153</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the cumulative probability <m>P(Z \le 4)</m> (four or fewer seedlings), rather than the probability of observing <em>exactly</em> four seedlings.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>0.1954</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. Check your parameters. This calculation swaps <m>\lambda</m> and <m>z</m>! 
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>0.1494</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the probability of finding one seedling, instead of four.
+          </p>
+        </feedback>
+      </choice>
+      
+      <choice>
+        <statement>
+          <p><m>0.3528</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the probability there are at least four seedlings, <m>P(X \ge 4)</m>, rather than <m>P(X = 4)</m>.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+    <!--<hint>
+      <p>
+        Let <m>X</m> represent the number of seedlings in a <m>1\text{-square yard}</m> quadrat. Since the average rate is <m>\lambda = 3</m> seedlings per square yard, model <m>X</m> with a Poisson distribution and evaluate <m>P(X = 4)</m>.
+      </p>
+    </hint>
+    <solution>
+      <p>
+        Let <m>X</m> be the number of lodgepole pine seedlings in a randomly selected <m>1\text{-square yard}</m> quadrat. Since seedlings establish randomly at a constant mean density of <m>\lambda = 3</m> per square yard, <m>X \sim \text{Poisson}(\lambda = 3)</m>.
+      </p>
+      <p>
+        Using the Poisson probability mass function, the probability of finding exactly <m>4</m> seedlings is:
+        <me>P(X = 4) = \frac{e^{-3} \cdot 3^4}{4!} = \frac{81e^{-3}}{24} \approx 0.1680.</me>
+      </p>
+    </solution> -->
+  </task>
+
+  <task xml:id="ex-poisson-rocky-mountain-seedlings-b">
+    <statement>
+      <p>
+        The ecologist places three, independent, non-overlapping <m>1\text{-square yard}</m> sampling quadrats across the slope.  What is the probability that  these three quadrats contain less than three seedlings in total?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>0.0062</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Correct! The rate for three square yards is <m>\lambda=3\times 3=9</m>, so the probability that three square yards will have 0, 1, or 2 seedlings will be: 
+            <me>P(Z\lt 3) = \frac{e^{-9} 9^0}{0!} + \frac{e^{-9} 9^1}{1!} + \frac{e^{-9} 9^2}{2!}</me>
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>0.0212</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Not quite. This is the probability that there are at most three seedlings, instead of strictly less than 3.
+          </p>
+        </feedback>
+      </choice>
+
+<choice>
+        <statement>
+          <p><m>0.4232</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the probability that there are less than three seedlings in a single quadrat, but we are looking at the total seedling in three quadrats for this problem.
+          </p>
+        </feedback>
+      </choice>
+
+
+      <choice>
+        <statement>
+          <p><m>0.0758</m> </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the probability that each quadrat has less than three seedlings, rather than there being less than three in total.
+          </p>
+        </feedback>
+      </choice>
+
+      <choice>
+        <statement>
+          <p><m>0.0150</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the probability of there being exactly three seedlings, instead of less than three.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+    
+  </task>
+</exercise>
+
+
+<exercise xml:id="ex-hypergeometric-rubber-ducks">
+  <title>Surprise Rubber Ducks </title>
+  <introduction>
+    <p>
+      A quirky soap maker hides miniature squeaky rubber ducks inside a few bath bombs in every batch of <m>12</m>. Before packaging the batch, a quality-control inspector randomly grabs <m>3</m> bath bombs to test in a giant tub.
+    </p>
+    <p>
+      Suppose that the probability that exactly one of the tested bath bombs contains a rubber duck is twice the probability that none of the tested bath bombs contain a rubber duck.
+    </p>
+  </introduction>
+
+  <task xml:id="ex-hypergeometric-rubber-ducks-a">
+    <statement>
+      <p>
+        How many of the <m>12</m> bath bombs in the batch have rubber ducks hidden inside?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>4</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Correct!  Let <m>A</m> denote the total number of bath bombs containing rubber ducks out of <m>A+B = 12</m> (so <m> B=12-A</m>), and let <m>X</m> be the number of ducks discovered among the <m>n = 3</m> tested bath bombs. Then <m>X</m> is Hypergeometric.
+          </p>
+
+          <p>
+            Setting <m>P(X = 1) = 2P(X = 0)</m> gives:
+          </p>
+          <p>
+            <me>\frac{\binom{A}{1}\binom{12-A}{2}}{\binom{12}{3}} = 2 \cdot \frac{\binom{A}{0}\binom{12-A}{3}}{\binom{12}{3}}</me>.
+          </p>
+          <p>
+            Canceling the denominators and simplifying the numerators yields: <me>A \cdot \frac{(12 - A)!}{2!(10-A)!} = 2 \cdot \frac{(12 - A)!}{3!(9-A)!}.</me>
+          </p>
+          <p>Then,
+            <me>\frac{A}{2} = \frac{10 - A}{3}.</me>
+          </p>
+          <p>Therefore, <m>A = 4</m>.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>8</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. <m>B=8</m> is the number of <em>duck-free</em> bath bombs. Check which variable you solved for in your equation.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>6</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect! If <m>A = 6</m>, then there are <m>6</m> bath bombs with ducks and <m>6</m> without, which makes <m>P(X = 1) \neq 2P(X = 0)</m>.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>3</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. Check your formula for expanding <m>\binom{12 - A}{2}</m> and <m>\binom{12 - A}{3}</m>.
+          </p>
+        </feedback>
+      </choice>
+            <choice>
+        <statement>
+          <p><m>2</m></p>
+        </statement>
+        <feedback>
+         <p>
+            Incorrect! If <m>A =2</m>, then there are <m>2</m> bath bombs with ducks and <m>10</m> without, which makes <m>P(X = 1) \neq 2P(X = 0)</m>.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+   
+  </task>
+
+  <task xml:id="ex-hypergeometric-rubber-ducks-b">
+    <statement>
+      <p>
+        What is the probability that exactly <m>2</m> of the <m>3</m> tested bath bombs contain rubber ducks? Write your answer as a decimal rounded to three decimal places.
+      </p>
+    <p>
+        <fillin width="8" answer="0.218"/>
+      </p>
+    </statement>
+  
+    <evaluation>
+      <evaluate>
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct!  
+        The probability that a random sample of <m>n = 3</m> tested bath bombs contains <m>2</m> rubber ducks is:
+        <me>P(X = 2) = \frac{\binom{4}{2}\binom{8}{1}}{\binom{12}{3}} \approx 0.2182.</me>
+      </p>
+          </feedback>
+        </test>
+        </evaluate>
+        </evaluation>
+
+  </task>
+</exercise>
+
+
+<exercise xml:id="ex-binomial-expectation-health-wellness">
+  <title>Wellness Incentives</title>
+  <introduction>
+    <p>
+      A health insurance provider is implementing a new preventive wellness incentive program. In each month, if an enrolled member meets their monthly physical activity and health-tracking target, they receive a <m>\$5</m> cash-back credit toward their deductible.
+    </p>
+    <p>
+      Based on baseline health assessments, members are grouped into two engagement tiers: active-tier members and standard-tier members. In any given month, the probability of meeting the monthly target is <m>0.90</m> for active-tier members and <m>0.70</m> for standard-tier members. Assume monthly outcomes are independent across the year.
+    </p>
+  </introduction>
+
+  <task xml:id="ex-binomial-expectation-health-wellness-a">
+    <statement>
+      <p>
+        Over the course of one year, in how many months would you expect an active-tier member to receive the <m>\$5</m> wellness credit? Write your answer as a decimal rounded to one decimal place.
+      </p>
+     <p>
+       Months = <fillin width="8" answer="10.8"/>
+      </p>
+    </statement>
+  
+    <evaluation>
+      <evaluate>
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct!  
+        Modeling the number of qualifying months as <m>X_A \sim \text{Binomial}(n = 12, p = 0.90)</m> gives an expected value of <m>E(X_A) = np = 12(0.90) = 10.8</m> months. Write your answer as a decimal rounded to one decimal place.
+      </p>
+          </feedback>
+        </test>
+        </evaluate>
+        </evaluation>
+  </task>
+
+  <task xml:id="ex-binomial-expectation-health-wellness-b">
+    <statement>
+      <p>
+        Over the course of one year (<m>12</m> months), in how many months would you expect a standard-tier member to receive the <m>\$5</m> wellness credit?</p>
+           <p>
+      Months =  <fillin width="8" answer="8.4"/>
+      </p>
+    </statement>
+  
+    <evaluation>
+      <evaluate>
+        <test correct="yes">
+          <numcmp use-answer="yes"/>
+          <feedback>
+            <p>
+              Correct!  
+        Letting <m>X_S \sim \text{Binomial}(n = 12, p = 0.70)</m>, the expected number of qualifying months is <m>E(X_S) = np = 12(0.70) = 8.4</m> months.
+      </p>
+          </feedback>
+        </test>
+        </evaluate>
+        </evaluation>
+  </task>
+       
+
+
+  <task xml:id="ex-binomial-expectation-health-wellness-c">
+    <statement>
+      <p>
+        Among <m>1,000</m> members enrolled in this wellness program, <m>200</m> are in the active tier and <m>800</m> are in the standard tier. What is the insurer's total expected wellness credit payout across all <m>1,000</m> members in one year?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>\$44,400</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Correct! Active-tier members earn an expected <m>200 \times 10.8 \times \$5 = \$10,800</m>, and standard-tier members earn an expected <m>800 \times 8.4 \times \$5 = \$33,600</m>. Summing the two  gives us <m> \$44,400</m>.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>\$51,600</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. Careful with the group sizes! It looks like you swapped the counts by assigning <m>800</m> members to the active tier  and <m>200</m> members to the standard tier.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>\$8,880</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is the total expected number of months. Remember to multiply by the <m>\$5</m> credit!
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>\$48,000</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This averages the expected number of months for the two groups, giving <m>9.6</m> months per member, rather than weighting by the <m>200</m> active-tier and <m>800</m> standard-tier members.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>\$10,800</m></p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. This is only the amount that active-tier members earned.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+
+  </task>
+</exercise>
 
 
                       

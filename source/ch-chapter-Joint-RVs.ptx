@@ -4,16 +4,20 @@
   <title>Jointly Distributed Random Variables</title>
 
   <introduction>
+
+        <p> Note: This is a work in progress. These problems sets are still being developed and edits.  Solutions need to be checked for accuracy and clarity.
+      </p>
+
     <p> The problem sets provided here will give you practice with ... </p>
 
       <p> Each problem set contains two types of problems: interactive exercises and non-interactive ("written") exercises. You will be able to check your answers and get immediate feedback on the interactive portion.
       </p>
 
-      <p> Note: This is a work in progress. These problems sets are still being edited and solutions checked for accuracy and clarity.
-      </p>
+
   </introduction>
 
   <!-- include sections -->
   <xi:include href="sec-section-discrete-joint.ptx" /> 
+  <xi:include href="sec-section-continuous-joint.ptx" /> 
 
 </chapter>
